@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.30 – 2026-11-28
+
+- Plik przeciągnięty na inny plik tworzy grupę – oba pliki trafiają do niej, a grupa staje w miejscu pliku docelowego.
+- Nowe okno „Utwórz z AI” dla plików: przed generowaniem wybierasz język wyniku, poziom, zakres materiału (ściąga, fiszki, test, luki, pary), jego ilość, model AI i miejsce wyniku – grupa obok plików albo nowa przestrzeń. Bez konta skopiujesz prompt do dowolnego czatu AI i wkleisz odpowiedź w tym samym oknie.
+- Podsumowanie z pliku albo grupy plików (menu kafelka, okno pliku, okno „Pliki”): streszczenie (krótkie, średnie albo szczegółowe), harmonogram jako wykres Gantta, wydarzenia do kalendarza oraz podział ról i obowiązków – zaznaczasz, co ma powstać.
+- Harmonogram z podsumowania tworzy nową przestrzeń Gantta albo grupę Gantta obok plików – z etapami, zadaniami w dniach roboczych, powiązaniami i kamieniem milowym; datę początku projektu możesz podać sam.
+- Aplikacja na Maca rzadziej prosi o dostęp do pęku kluczy po aktualizacji.
+
 ## 0.2.29 – 2026-11-28
 
 - Pliki na tablicy: przeciągnij plik z dysku na tablicę – powstaje kafelek „Plik” z miniaturą; kilka plików naraz albo folder trafia do nowej grupy, plik upuszczony na grupę – do niej. Pliki dodasz też z palety („Plik”).

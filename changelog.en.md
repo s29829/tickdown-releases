@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.30 – 2026-11-28
+
+- Dropping a file onto another file creates a group – both files go into it and the group takes the target file’s place.
+- New “Create with AI” window for files: before generating you choose the output language, level, scope (cheat sheet, flashcards, test, gaps, pairs), amount of material, the AI model and where the result goes – a group next to the files or a new space. Without an account you can copy the prompt into any AI chat and paste the answer in the same window.
+- Summary from a file or a group of files (tile menu, file window, “Files” window): a summary (short, medium or detailed), a schedule as a Gantt chart, calendar events, and roles and responsibilities – you tick what should be created.
+- The schedule from a summary creates a new Gantt space or a Gantt group next to the files – with phases, tasks in working days, links and a milestone; you can set the project start date yourself.
+- The Mac app asks for keychain access less often after an update.
+
 ## 0.2.29 – 2026-11-28
 
 - Files on the board: drag a file from your disk onto the board – a "File" tile with a thumbnail appears; several files at once or a folder go into a new group, a file dropped on a group goes into it. You can also add files from the palette ("File").
