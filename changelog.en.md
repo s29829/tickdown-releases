@@ -1,5 +1,16 @@
 # TickDown – changelog
 
+## 0.2.29 – 2026-11-28
+
+- Files on the board: drag a file from your disk onto the board – a "File" tile with a thumbnail appears; several files at once or a folder go into a new group, a file dropped on a group goes into it. You can also add files from the palette ("File").
+- Click a file tile to preview it: images, video, audio, text and code (with search), PDF (pages and search), Word (.docx and .doc), Excel and CSV (sheets as a table), PowerPoint (every slide, approximately), OpenDocument files and the contents of ZIP archives.
+- From the preview, save the file to Downloads or open it in your own app (desktop app; TickDown does not open programs or scripts).
+- On the Mac, thumbnails and previews also for older formats (.ppt, .xls) and Keynote, Pages and Numbers files – via the system Quick Look.
+- Files on your TickDown account: they go to the server and are available on all your devices – another device downloads a file only when you open it. Limits depend on your account type (the largest file and file storage – Account settings).
+- A file works like any other item: a row on a Gantt chart, an item on a to-do list (click to preview), and a note or a list next to the file – on the right of a 4×2 tile, in the preview window or as a separate tile.
+- The "Files" window: all files from your spaces and the Trash in one place – sort by name, size or structure, search, see how much space they take; move, group, add to a list or delete the selected ones.
+- Learning with AI from files: create study material from PDFs, documents and presentations (the file tile menu or the "Files" window).
+
 ## 0.2.28 – 2026-11-28
 
 - Undo / Redo: ⌘Z and ⇧⌘Z (also in the Edit menu) undo and redo the last 10 changes on your boards – moving, deleting, editing, adding items.

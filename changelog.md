@@ -1,5 +1,16 @@
 # TickDown – historia zmian
 
+## 0.2.29 – 2026-11-28
+
+- Pliki na tablicy: przeciągnij plik z dysku na tablicę – powstaje kafelek „Plik” z miniaturą; kilka plików naraz albo folder trafia do nowej grupy, plik upuszczony na grupę – do niej. Pliki dodasz też z palety („Plik”).
+- Podgląd pliku po kliknięciu kafelka: obrazki, wideo, dźwięk, tekst i kod (z wyszukiwaniem), PDF (strony i wyszukiwanie), Word (.docx i .doc), Excel i CSV (arkusze jako tabela), PowerPoint (każdy slajd w przybliżeniu), dokumenty OpenDocument i spis plików ZIP.
+- Z okna podglądu plik zapiszesz w Pobranych albo otworzysz w swoim programie (aplikacja na komputer; programów i skryptów TickDown nie otwiera).
+- Na Macu miniatury i podgląd także dla starszych formatów (.ppt, .xls), plików Keynote, Pages i Numbers – przez systemowy Szybki podgląd.
+- Pliki na koncie TickDown: trafiają na serwer i są dostępne na każdym Twoim urządzeniu – na innym urządzeniu plik pobiera się dopiero przy otwarciu. Limity zależą od typu konta (największy plik i miejsce na pliki – Ustawienia konta).
+- Plik jak każdy element: wiersz wykresu Gantta, pozycja na liście do zrobienia (kliknięcie otwiera podgląd), przy pliku notatka albo lista – w kafelku 4×2 po prawej, w oknie podglądu albo jako osobny kafelek.
+- Okno „Pliki”: wszystkie pliki z przestrzeni i Kosza w jednym miejscu – sortowanie po nazwie, rozmiarze i strukturze, wyszukiwanie, ile miejsca zajmują; zaznaczone przeniesiesz, zgrupujesz, dodasz do listy albo usuniesz.
+- Nauka z AI z plików: z PDF, dokumentów i prezentacji utworzysz materiał do nauki (menu kafelka pliku lub okno „Pliki”).
+
 ## 0.2.28 – 2026-11-28
 
 - Cofnij / Ponów: ⌘Z i ⇧⌘Z (także w menu Edycja) cofają i przywracają ostatnie 10 zmian na tablicach – przeniesienie, usunięcie, edycję, nowe elementy.
