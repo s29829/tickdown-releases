@@ -7,7 +7,7 @@
 <meta name="description" content="Historia zmian aplikacji TickDown – nowe funkcje i poprawki w kolejnych wersjach.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="alternate" type="text/markdown" href="changelog.md">
-<link rel="stylesheet" href="site.css?v=2a92ddf75f">
+<link rel="stylesheet" href="site.css?v=7b09bcf6fb">
 <script src="site.js?v=0c40ab5b87" defer></script>
 </head>
 <body>
@@ -22,9 +22,9 @@
     </div>
     <nav class="links">
       <a class="opt" href="./#funkcje" data-en="Features">Funkcje</a>
-      <a class="opt" href="./#projekty" data-en="Projects">Projekty</a>
       <a class="opt" href="./#pobierz" data-en="Download">Pobierz</a>
-      <a class="opt" href="./#glosuj" data-en="Vote">Głosuj</a>
+      <a class="opt" href="changelog.html" aria-current="page" data-en="Changelog">Zmiany</a>
+      <a class="opt online" href="https://tickdown.kurde.click/" target="_blank" rel="noopener" data-en="Use online">Online</a>
       <button class="lang" id="lang" type="button" aria-label="Język / Language"><span data-l="pl"><svg class="flag" viewBox="0 0 16 10" aria-hidden="true"><rect width="16" height="5" fill="#fff"/><rect y="5" width="16" height="5" fill="#dc143c"/></svg>PL</span><span data-l="en"><svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="gb-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#gb-t)" stroke="#c8102e" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/></svg>EN</span></button>
     </nav>
   </div>
@@ -34,8 +34,37 @@
     <h1 data-en="Changelog">Historia zmian</h1>
     <p class="sub" data-en="New features and fixes in each version. Also as <a href=&quot;changelog.en.md&quot;>Markdown</a> and <a href=&quot;changelog.json&quot;>JSON</a>.">
       Nowe funkcje i poprawki w kolejnych wersjach. Także jako <a href="changelog.md">Markdown</a> i <a href="changelog.json">JSON</a>.</p>
+    <article class="release" id="v0.2.28">
+      <div><h2>0.2.28</h2><time datetime="2026-11-28">2026-11-28</time></div>
+      <ul class="cl-pl" lang="pl">
+        <li>Cofnij / Ponów: ⌘Z i ⇧⌘Z (także w menu Edycja) cofają i przywracają ostatnie 10 zmian na tablicach – przeniesienie, usunięcie, edycję, nowe elementy.</li>
+        <li>Kopie zapasowe: przestrzenie wyeksportujesz do pliku <code>.tickdown</code> (opcjonalnie zaszyfrowanego hasłem) i wczytasz z powrotem – jako dodatek albo w miejsce obecnych.</li>
+        <li>Migawki: konto TickDown zapisuje kopie stanu na serwerze; w Ustawieniach konta zobaczysz, co się zmieniło, i przywrócisz całość, wybrane przestrzenie albo kopię obok.</li>
+        <li>Kosz opróżnia się sam według typu konta – najpierw elementy najstarsze.</li>
+        <li>Pomysły: nowa zakładka w Ustawieniach – zgłoś pomysł na układ, nowy rodzaj kafelka albo treść, dołącz swój układ, oddaj gwiazdkę cudzym pomysłom i wypróbuj załączony układ u siebie.</li>
+        <li>Listy do zrobienia: lista wewnętrzna – pozycja może być osobną listą (postęp n/m, kliknięcie przenosi do niej); kafelek upuszczony na listę staje się pozycją-linkiem; nowa lista ma trzy punkty startowe.</li>
+        <li>Termin pozycji listy wybierzesz w nowym dymku z dużym kalendarzem miesiąca – wybór zapisuje się sam.</li>
+        <li>Kalendarz wszystkich przestrzeni: przyciski przestrzeni u góry pokazują lub ukrywają wydarzenia wybranych przestrzeni.</li>
+        <li>Wykres Gantta ma więcej wielkości kafelka (od 3×2 do 5×4).</li>
+        <li>„Kopiuj jako” → „Obrazek” (aplikacja na macOS): kafelek trafia do schowka jako obraz PNG.</li>
+        <li>Inspiracja: opisy autorów mogą być poprawiane bez czekania na nową wersję aplikacji.</li>
+      </ul>
+      <ul class="cl-en" lang="en">
+        <li>Undo / Redo: ⌘Z and ⇧⌘Z (also in the Edit menu) undo and redo the last 10 changes on your boards – moving, deleting, editing, adding items.</li>
+        <li>Backups: export spaces to a <code>.tickdown</code> file (optionally encrypted with a password) and load them back – added to or replacing the current ones.</li>
+        <li>Snapshots: your TickDown account keeps copies of its state on the server; in Account settings you can see what changed and restore everything, chosen spaces or a copy alongside.</li>
+        <li>The Trash empties itself according to your account type – oldest items first.</li>
+        <li>Ideas: a new Settings tab – suggest a layout, a new tile kind or content, attach your own layout, star other people's ideas and try an attached layout yourself.</li>
+        <li>To-do lists: nested lists – an item can be a separate list (n/m progress, click to jump to it); a tile dropped on a list becomes a link item; a new list starts with three items.</li>
+        <li>Pick a list item's due date in a new popup with a large month calendar – your choice saves itself.</li>
+        <li>Calendar of all spaces: space buttons at the top show or hide events from chosen spaces.</li>
+        <li>Gantt chart tiles get more sizes (from 3×2 to 5×4).</li>
+        <li>&quot;Copy as&quot; → &quot;Image&quot; (Mac app): the tile goes to the clipboard as a PNG image.</li>
+        <li>Credits: author descriptions can be corrected without waiting for a new app version.</li>
+      </ul>
+    </article>
     <article class="release" id="v0.2.27">
-      <div><h2>0.2.27</h2><time datetime="2026-11-27">2026-11-27</time></div>
+      <div><h2>0.2.27</h2><time datetime="2026-11-27">2026-11-27</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.27">macOS ↓</a></div>
       <ul class="cl-pl" lang="pl">
         <li>Kalendarz: nowy przycisk „Kalendarz” w panelu bocznym (pod „Ekran główny”, który ma teraz ikonę domku) otwiera kalendarz wszystkich przestrzeni na cały ekran. Domyślnie widok tygodnia; doszedł widok roku – 12 miesięcy na jednym ekranie, dni z wydarzeniami oznaczone kropką, kliknięcie dnia lub miesiąca otwiera jego widok. Widok roku mają też duże kafelki kalendarza (6×2 i większe).</li>
         <li>Ekran główny pokazuje już tylko przestrzenie. Duże kafelki: liczby obok mniejszego podglądu tablicy; małe kafelki: najbliższy koniec i postęp list; widok listy: statystyki przestrzeni w jednej linii.</li>

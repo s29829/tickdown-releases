@@ -1,5 +1,19 @@
 # TickDown – changelog
 
+## 0.2.28 – 2026-11-28
+
+- Undo / Redo: ⌘Z and ⇧⌘Z (also in the Edit menu) undo and redo the last 10 changes on your boards – moving, deleting, editing, adding items.
+- Backups: export spaces to a `.tickdown` file (optionally encrypted with a password) and load them back – added to or replacing the current ones.
+- Snapshots: your TickDown account keeps copies of its state on the server; in Account settings you can see what changed and restore everything, chosen spaces or a copy alongside.
+- The Trash empties itself according to your account type – oldest items first.
+- Ideas: a new Settings tab – suggest a layout, a new tile kind or content, attach your own layout, star other people's ideas and try an attached layout yourself.
+- To-do lists: nested lists – an item can be a separate list (n/m progress, click to jump to it); a tile dropped on a list becomes a link item; a new list starts with three items.
+- Pick a list item's due date in a new popup with a large month calendar – your choice saves itself.
+- Calendar of all spaces: space buttons at the top show or hide events from chosen spaces.
+- Gantt chart tiles get more sizes (from 3×2 to 5×4).
+- "Copy as" → "Image" (Mac app): the tile goes to the clipboard as a PNG image.
+- Credits: author descriptions can be corrected without waiting for a new app version.
+
 ## 0.2.27 – 2026-11-27
 
 - Calendar: a new "Calendar" button in the sidebar (below "Home", which now has a house icon) opens the calendar of all spaces full screen. Week view by default; there is a new year view – 12 months on one screen, days with events marked with a dot, click a day or a month to open it. Large calendar tiles (6×2 and bigger) get the year view too.

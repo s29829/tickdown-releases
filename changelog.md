@@ -1,5 +1,19 @@
 # TickDown – historia zmian
 
+## 0.2.28 – 2026-11-28
+
+- Cofnij / Ponów: ⌘Z i ⇧⌘Z (także w menu Edycja) cofają i przywracają ostatnie 10 zmian na tablicach – przeniesienie, usunięcie, edycję, nowe elementy.
+- Kopie zapasowe: przestrzenie wyeksportujesz do pliku `.tickdown` (opcjonalnie zaszyfrowanego hasłem) i wczytasz z powrotem – jako dodatek albo w miejsce obecnych.
+- Migawki: konto TickDown zapisuje kopie stanu na serwerze; w Ustawieniach konta zobaczysz, co się zmieniło, i przywrócisz całość, wybrane przestrzenie albo kopię obok.
+- Kosz opróżnia się sam według typu konta – najpierw elementy najstarsze.
+- Pomysły: nowa zakładka w Ustawieniach – zgłoś pomysł na układ, nowy rodzaj kafelka albo treść, dołącz swój układ, oddaj gwiazdkę cudzym pomysłom i wypróbuj załączony układ u siebie.
+- Listy do zrobienia: lista wewnętrzna – pozycja może być osobną listą (postęp n/m, kliknięcie przenosi do niej); kafelek upuszczony na listę staje się pozycją-linkiem; nowa lista ma trzy punkty startowe.
+- Termin pozycji listy wybierzesz w nowym dymku z dużym kalendarzem miesiąca – wybór zapisuje się sam.
+- Kalendarz wszystkich przestrzeni: przyciski przestrzeni u góry pokazują lub ukrywają wydarzenia wybranych przestrzeni.
+- Wykres Gantta ma więcej wielkości kafelka (od 3×2 do 5×4).
+- „Kopiuj jako” → „Obrazek” (aplikacja na macOS): kafelek trafia do schowka jako obraz PNG.
+- Inspiracja: opisy autorów mogą być poprawiane bez czekania na nową wersję aplikacji.
+
 ## 0.2.27 – 2026-11-27
 
 - Kalendarz: nowy przycisk „Kalendarz” w panelu bocznym (pod „Ekran główny”, który ma teraz ikonę domku) otwiera kalendarz wszystkich przestrzeni na cały ekran. Domyślnie widok tygodnia; doszedł widok roku – 12 miesięcy na jednym ekranie, dni z wydarzeniami oznaczone kropką, kliknięcie dnia lub miesiąca otwiera jego widok. Widok roku mają też duże kafelki kalendarza (6×2 i większe).
