@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.31 – 2026-11-29
+
+- “Create with AI”: a new “Send whole files” option – PDFs and images go to the model as originals, so the AI also sees page layout, tables, charts and scans. Off by default; the window warns about higher usage.
+- AI generation on the server now also supports OpenAI (ChatGPT) models – alongside Claude and Gemini.
+- Fixed reading text from PDFs: a correctly read document no longer ends with an error message.
+
 ## 0.2.30 – 2026-11-28
 
 - Dropping a file onto another file creates a group – both files go into it and the group takes the target file’s place.

@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.31 – 2026-11-29
+
+- „Utwórz z AI”: nowa opcja „Wyślij całe pliki” – PDF-y i obrazy trafiają do modelu w oryginale, więc AI widzi też układ stron, tabele, wykresy i skany. Domyślnie wyłączona; okno uprzedza o większym zużyciu.
+- Generowanie z AI na serwerze obsługuje teraz także modele OpenAI (ChatGPT) – obok Claude i Gemini.
+- Naprawiono odczyt tekstu z PDF-ów: poprawnie odczytany dokument nie kończy się już komunikatem o błędzie.
+
 ## 0.2.30 – 2026-11-28
 
 - Plik przeciągnięty na inny plik tworzy grupę – oba pliki trafiają do niej, a grupa staje w miejscu pliku docelowego.

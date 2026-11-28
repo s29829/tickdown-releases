@@ -34,8 +34,21 @@
     <h1 data-en="Changelog">Historia zmian</h1>
     <p class="sub" data-en="New features and fixes in each version. Also as <a href=&quot;changelog.en.md&quot;>Markdown</a> and <a href=&quot;changelog.json&quot;>JSON</a>.">
       Nowe funkcje i poprawki w kolejnych wersjach. Także jako <a href="changelog.md">Markdown</a> i <a href="changelog.json">JSON</a>.</p>
+    <article class="release" id="v0.2.31">
+      <div><h2>0.2.31</h2><time datetime="2026-11-29">2026-11-29</time></div>
+      <ul class="cl-pl" lang="pl">
+        <li>„Utwórz z AI”: nowa opcja „Wyślij całe pliki” – PDF-y i obrazy trafiają do modelu w oryginale, więc AI widzi też układ stron, tabele, wykresy i skany. Domyślnie wyłączona; okno uprzedza o większym zużyciu.</li>
+        <li>Generowanie z AI na serwerze obsługuje teraz także modele OpenAI (ChatGPT) – obok Claude i Gemini.</li>
+        <li>Naprawiono odczyt tekstu z PDF-ów: poprawnie odczytany dokument nie kończy się już komunikatem o błędzie.</li>
+      </ul>
+      <ul class="cl-en" lang="en">
+        <li>“Create with AI”: a new “Send whole files” option – PDFs and images go to the model as originals, so the AI also sees page layout, tables, charts and scans. Off by default; the window warns about higher usage.</li>
+        <li>AI generation on the server now also supports OpenAI (ChatGPT) models – alongside Claude and Gemini.</li>
+        <li>Fixed reading text from PDFs: a correctly read document no longer ends with an error message.</li>
+      </ul>
+    </article>
     <article class="release" id="v0.2.30">
-      <div><h2>0.2.30</h2><time datetime="2026-11-28">2026-11-28</time></div>
+      <div><h2>0.2.30</h2><time datetime="2026-11-28">2026-11-28</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.30">macOS ↓</a></div>
       <ul class="cl-pl" lang="pl">
         <li>Plik przeciągnięty na inny plik tworzy grupę – oba pliki trafiają do niej, a grupa staje w miejscu pliku docelowego.</li>
         <li>Nowe okno „Utwórz z AI” dla plików: przed generowaniem wybierasz język wyniku, poziom, zakres materiału (ściąga, fiszki, test, luki, pary), jego ilość, model AI i miejsce wyniku – grupa obok plików albo nowa przestrzeń. Bez konta skopiujesz prompt do dowolnego czatu AI i wkleisz odpowiedź w tym samym oknie.</li>
