@@ -1,5 +1,17 @@
 # TickDown – changelog
 
+## 0.2.32 – 2026-11-29
+
+- The “Event” tile has a new layout: a smaller illustration, below it a large countdown to the start (while it is on – to the end), and buttons underneath: mute the alert, done (the event leaves the calendar and can be restored), change the date in a calendar popup (like on a list item) and stack.
+- Event stacks: “Gather” collects all events on the board into an automatic stack – the nearest on top, past and done ones at the bottom, and new events on that board join it on their own. An event dropped onto another one makes a separate stack.
+- An event stack tile shows 2–3 illustrations with arrows – the chosen event grows and shows its date, countdown and buttons below.
+- Stack settings (events and sticky notes): a table with icon, name, date and a checkbox – checked ones are in the stack, unchecked ones stay outside; “Gather all” and “Spread”. Sticky notes also get a “Gather” icon.
+- AI generation: right after “Generate” a “Generating with AI” tile appears next to the files with time and progress; the finished material takes its place, and a failure can be retried from the tile.
+- The Mac app installs updates by itself – “Install” in the new version notice downloads it and restarts the app (works from this version on).
+- New Settings → Notifications and alerts tab: alert volume and repeats, plus quiet hours (no sound and no system notifications).
+- Icons: a new “Colourful” style (colour emoji) next to single-colour icons and white icons on a coloured background, plus a custom icon colour.
+- Account settings are now organised in tabs: Usage (with a comparison of account types), E-mail and password (change your password and e-mail address, a backup address for account recovery), Files (used space by file type), plus Google Calendar and User ideas. Keyboard shortcuts have their own tab in Settings.
+
 ## 0.2.31 – 2026-11-29
 
 - “Create with AI”: a new “Send whole files” option – PDFs and images go to the model as originals, so the AI also sees page layout, tables, charts and scans. Off by default; the window warns about higher usage.

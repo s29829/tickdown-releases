@@ -1,22 +1,22 @@
 {
-  "tag_name": "v0.2.30",
-  "published_at": "2026-11-28T21:10:02Z",
-  "html_url": "https://github.com/s29829/tickdown-releases/releases/tag/v0.2.30",
+  "tag_name": "v0.2.31",
+  "published_at": "2026-11-28T23:22:05Z",
+  "html_url": "https://github.com/s29829/tickdown-releases/releases/tag/v0.2.31",
   "assets": [
     {
       "name": "SHA256SUMS.txt",
       "size": 196,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.30/SHA256SUMS.txt"
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.31/SHA256SUMS.txt"
     },
     {
-      "name": "TickDown_0.2.30_universal.app.zip",
-      "size": 7955692,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.30/TickDown_0.2.30_universal.app.zip"
+      "name": "TickDown_0.2.31_universal.app.zip",
+      "size": 7964569,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.31/TickDown_0.2.31_universal.app.zip"
     },
     {
-      "name": "TickDown_0.2.30_universal.dmg",
-      "size": 8184953,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.30/TickDown_0.2.30_universal.dmg"
+      "name": "TickDown_0.2.31_universal.dmg",
+      "size": 8194620,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.31/TickDown_0.2.31_universal.dmg"
     }
   ]
 }

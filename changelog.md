@@ -1,5 +1,17 @@
 # TickDown – historia zmian
 
+## 0.2.32 – 2026-11-29
+
+- Kafelek „Wydarzenie” w nowym układzie: mniejsza ilustracja, pod nią duże odliczanie do początku (w trakcie – do końca), a niżej przyciski: wycisz alarm, zrealizowane (wydarzenie znika z kalendarza, można je przywrócić), zmiana terminu w dymku z kalendarzem (jak przy pozycji listy) i stos.
+- Stosy wydarzeń: „Złóż w stos” zbiera wszystkie wydarzenia z tablicy w stos automatyczny – najbliższe na wierzchu, minione i zrealizowane na spodzie, a nowe wydarzenia z tej tablicy dołączają same. Wydarzenie upuszczone na inne tworzy osobny stos.
+- Kafelek stosu wydarzeń pokazuje 2–3 ilustracje ze strzałkami – wybrane wydarzenie się powiększa, pod nim widać jego termin, odliczanie i przyciski.
+- Ustawienia stosu (wydarzenia i karteczki): tabela z ikoną, nazwą, terminem i polem wyboru – zaznaczone są w stosie, odznaczone zostają poza nim; „Złóż wszystkie” i „Rozłóż”. Karteczki też mają ikonkę „Złóż w stos”.
+- Generowanie z AI: od razu po „Wygeneruj” obok plików pojawia się kafelek „Generowanie AI” z czasem i postępem; gotowy materiał zajmuje jego miejsce, a błąd można ponowić z kafelka.
+- Aplikacja na Maca instaluje aktualizacje sama – „Zainstaluj” w powiadomieniu o nowej wersji pobiera ją i uruchamia aplikację ponownie (działa od tej wersji wzwyż).
+- Nowa zakładka Ustawienia → Powiadomienia i alarmy: głośność i powtórzenia dźwięku alarmu oraz ciche godziny (bez dźwięku i powiadomień systemowych).
+- Ikony: nowy styl „Kolorowe” (kolorowe emoji) obok jednokolorowych i białych na kolorowym tle, do tego własny kolor ikon.
+- Ustawienia konta uporządkowane w zakładki: Zużycie (z porównaniem typów kont), E-mail i hasło (zmiana hasła i adresu e-mail, adres zapasowy do odzyskiwania konta), Pliki (zajęte miejsce wg typów plików), a także Kalendarz Google i Pomysły użytkowników. Skróty klawiszowe mają własną zakładkę w Ustawieniach.
+
 ## 0.2.31 – 2026-11-29
 
 - „Utwórz z AI”: nowa opcja „Wyślij całe pliki” – PDF-y i obrazy trafiają do modelu w oryginale, więc AI widzi też układ stron, tabele, wykresy i skany. Domyślnie wyłączona; okno uprzedza o większym zużyciu.

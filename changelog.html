@@ -34,8 +34,33 @@
     <h1 data-en="Changelog">Historia zmian</h1>
     <p class="sub" data-en="New features and fixes in each version. Also as <a href=&quot;changelog.en.md&quot;>Markdown</a> and <a href=&quot;changelog.json&quot;>JSON</a>.">
       Nowe funkcje i poprawki w kolejnych wersjach. Także jako <a href="changelog.md">Markdown</a> i <a href="changelog.json">JSON</a>.</p>
+    <article class="release" id="v0.2.32">
+      <div><h2>0.2.32</h2><time datetime="2026-11-29">2026-11-29</time></div>
+      <ul class="cl-pl" lang="pl">
+        <li>Kafelek „Wydarzenie” w nowym układzie: mniejsza ilustracja, pod nią duże odliczanie do początku (w trakcie – do końca), a niżej przyciski: wycisz alarm, zrealizowane (wydarzenie znika z kalendarza, można je przywrócić), zmiana terminu w dymku z kalendarzem (jak przy pozycji listy) i stos.</li>
+        <li>Stosy wydarzeń: „Złóż w stos” zbiera wszystkie wydarzenia z tablicy w stos automatyczny – najbliższe na wierzchu, minione i zrealizowane na spodzie, a nowe wydarzenia z tej tablicy dołączają same. Wydarzenie upuszczone na inne tworzy osobny stos.</li>
+        <li>Kafelek stosu wydarzeń pokazuje 2–3 ilustracje ze strzałkami – wybrane wydarzenie się powiększa, pod nim widać jego termin, odliczanie i przyciski.</li>
+        <li>Ustawienia stosu (wydarzenia i karteczki): tabela z ikoną, nazwą, terminem i polem wyboru – zaznaczone są w stosie, odznaczone zostają poza nim; „Złóż wszystkie” i „Rozłóż”. Karteczki też mają ikonkę „Złóż w stos”.</li>
+        <li>Generowanie z AI: od razu po „Wygeneruj” obok plików pojawia się kafelek „Generowanie AI” z czasem i postępem; gotowy materiał zajmuje jego miejsce, a błąd można ponowić z kafelka.</li>
+        <li>Aplikacja na Maca instaluje aktualizacje sama – „Zainstaluj” w powiadomieniu o nowej wersji pobiera ją i uruchamia aplikację ponownie (działa od tej wersji wzwyż).</li>
+        <li>Nowa zakładka Ustawienia → Powiadomienia i alarmy: głośność i powtórzenia dźwięku alarmu oraz ciche godziny (bez dźwięku i powiadomień systemowych).</li>
+        <li>Ikony: nowy styl „Kolorowe” (kolorowe emoji) obok jednokolorowych i białych na kolorowym tle, do tego własny kolor ikon.</li>
+        <li>Ustawienia konta uporządkowane w zakładki: Zużycie (z porównaniem typów kont), E-mail i hasło (zmiana hasła i adresu e-mail, adres zapasowy do odzyskiwania konta), Pliki (zajęte miejsce wg typów plików), a także Kalendarz Google i Pomysły użytkowników. Skróty klawiszowe mają własną zakładkę w Ustawieniach.</li>
+      </ul>
+      <ul class="cl-en" lang="en">
+        <li>The “Event” tile has a new layout: a smaller illustration, below it a large countdown to the start (while it is on – to the end), and buttons underneath: mute the alert, done (the event leaves the calendar and can be restored), change the date in a calendar popup (like on a list item) and stack.</li>
+        <li>Event stacks: “Gather” collects all events on the board into an automatic stack – the nearest on top, past and done ones at the bottom, and new events on that board join it on their own. An event dropped onto another one makes a separate stack.</li>
+        <li>An event stack tile shows 2–3 illustrations with arrows – the chosen event grows and shows its date, countdown and buttons below.</li>
+        <li>Stack settings (events and sticky notes): a table with icon, name, date and a checkbox – checked ones are in the stack, unchecked ones stay outside; “Gather all” and “Spread”. Sticky notes also get a “Gather” icon.</li>
+        <li>AI generation: right after “Generate” a “Generating with AI” tile appears next to the files with time and progress; the finished material takes its place, and a failure can be retried from the tile.</li>
+        <li>The Mac app installs updates by itself – “Install” in the new version notice downloads it and restarts the app (works from this version on).</li>
+        <li>New Settings → Notifications and alerts tab: alert volume and repeats, plus quiet hours (no sound and no system notifications).</li>
+        <li>Icons: a new “Colourful” style (colour emoji) next to single-colour icons and white icons on a coloured background, plus a custom icon colour.</li>
+        <li>Account settings are now organised in tabs: Usage (with a comparison of account types), E-mail and password (change your password and e-mail address, a backup address for account recovery), Files (used space by file type), plus Google Calendar and User ideas. Keyboard shortcuts have their own tab in Settings.</li>
+      </ul>
+    </article>
     <article class="release" id="v0.2.31">
-      <div><h2>0.2.31</h2><time datetime="2026-11-29">2026-11-29</time></div>
+      <div><h2>0.2.31</h2><time datetime="2026-11-29">2026-11-29</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.31">macOS ↓</a></div>
       <ul class="cl-pl" lang="pl">
         <li>„Utwórz z AI”: nowa opcja „Wyślij całe pliki” – PDF-y i obrazy trafiają do modelu w oryginale, więc AI widzi też układ stron, tabele, wykresy i skany. Domyślnie wyłączona; okno uprzedza o większym zużyciu.</li>
         <li>Generowanie z AI na serwerze obsługuje teraz także modele OpenAI (ChatGPT) – obok Claude i Gemini.</li>

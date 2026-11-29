@@ -1,5 +1,31 @@
 [
   {
+    "version": "0.2.32",
+    "date": "2026-11-29",
+    "items": [
+      "Kafelek „Wydarzenie” w nowym układzie: mniejsza ilustracja, pod nią duże odliczanie do początku (w trakcie – do końca), a niżej przyciski: wycisz alarm, zrealizowane (wydarzenie znika z kalendarza, można je przywrócić), zmiana terminu w dymku z kalendarzem (jak przy pozycji listy) i stos.",
+      "Stosy wydarzeń: „Złóż w stos” zbiera wszystkie wydarzenia z tablicy w stos automatyczny – najbliższe na wierzchu, minione i zrealizowane na spodzie, a nowe wydarzenia z tej tablicy dołączają same. Wydarzenie upuszczone na inne tworzy osobny stos.",
+      "Kafelek stosu wydarzeń pokazuje 2–3 ilustracje ze strzałkami – wybrane wydarzenie się powiększa, pod nim widać jego termin, odliczanie i przyciski.",
+      "Ustawienia stosu (wydarzenia i karteczki): tabela z ikoną, nazwą, terminem i polem wyboru – zaznaczone są w stosie, odznaczone zostają poza nim; „Złóż wszystkie” i „Rozłóż”. Karteczki też mają ikonkę „Złóż w stos”.",
+      "Generowanie z AI: od razu po „Wygeneruj” obok plików pojawia się kafelek „Generowanie AI” z czasem i postępem; gotowy materiał zajmuje jego miejsce, a błąd można ponowić z kafelka.",
+      "Aplikacja na Maca instaluje aktualizacje sama – „Zainstaluj” w powiadomieniu o nowej wersji pobiera ją i uruchamia aplikację ponownie (działa od tej wersji wzwyż).",
+      "Nowa zakładka Ustawienia → Powiadomienia i alarmy: głośność i powtórzenia dźwięku alarmu oraz ciche godziny (bez dźwięku i powiadomień systemowych).",
+      "Ikony: nowy styl „Kolorowe” (kolorowe emoji) obok jednokolorowych i białych na kolorowym tle, do tego własny kolor ikon.",
+      "Ustawienia konta uporządkowane w zakładki: Zużycie (z porównaniem typów kont), E-mail i hasło (zmiana hasła i adresu e-mail, adres zapasowy do odzyskiwania konta), Pliki (zajęte miejsce wg typów plików), a także Kalendarz Google i Pomysły użytkowników. Skróty klawiszowe mają własną zakładkę w Ustawieniach."
+    ],
+    "items_en": [
+      "The “Event” tile has a new layout: a smaller illustration, below it a large countdown to the start (while it is on – to the end), and buttons underneath: mute the alert, done (the event leaves the calendar and can be restored), change the date in a calendar popup (like on a list item) and stack.",
+      "Event stacks: “Gather” collects all events on the board into an automatic stack – the nearest on top, past and done ones at the bottom, and new events on that board join it on their own. An event dropped onto another one makes a separate stack.",
+      "An event stack tile shows 2–3 illustrations with arrows – the chosen event grows and shows its date, countdown and buttons below.",
+      "Stack settings (events and sticky notes): a table with icon, name, date and a checkbox – checked ones are in the stack, unchecked ones stay outside; “Gather all” and “Spread”. Sticky notes also get a “Gather” icon.",
+      "AI generation: right after “Generate” a “Generating with AI” tile appears next to the files with time and progress; the finished material takes its place, and a failure can be retried from the tile.",
+      "The Mac app installs updates by itself – “Install” in the new version notice downloads it and restarts the app (works from this version on).",
+      "New Settings → Notifications and alerts tab: alert volume and repeats, plus quiet hours (no sound and no system notifications).",
+      "Icons: a new “Colourful” style (colour emoji) next to single-colour icons and white icons on a coloured background, plus a custom icon colour.",
+      "Account settings are now organised in tabs: Usage (with a comparison of account types), E-mail and password (change your password and e-mail address, a backup address for account recovery), Files (used space by file type), plus Google Calendar and User ideas. Keyboard shortcuts have their own tab in Settings."
+    ]
+  },
+  {
     "version": "0.2.31",
     "date": "2026-11-29",
     "items": [
