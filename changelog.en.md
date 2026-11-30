@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.33 – 2026-11-30
+
+- A new occasional box – Christmas: pick an animation (Santa, dancing reindeer, the Grinch) with a background matching the animation or in your theme colours, and a countdown to Christmas Eve or Christmas Day; at Christmas the tile sends its wishes. 1×1 and 2×2 – animation with a countdown, 4×2 – animation and a Christmas to-do list. Until Christmas the app reminds you about it with a window where you can add it to a board of your choice right away.
+- New notebooks: “Calculations” (each line is a calculation with its result next to it – variables, percentages, sums, times like 17:30 − 8:15 and dates like “today + 14 days”) and a “Calculator” with a keypad and a tape of recent results.
+- A new “Data” notebook for CSV, JSON, XML, YAML, TOML, INI and .env files: validates them (errors with line numbers), formats them to a standard, converts between formats, previews them as a table or a tree and saves them to a file.
+- Data file previews on the “File” tile: JSON, YAML, TOML, XML and INI as an expandable tree with search, CSV, TSV and iCalendar as a table with sorting and a filter.
+- Markdown like in Notion: formatting as you type, a “/” menu, heading shortcuts, tables with row and column editing, and collapsible headings.
+- Menu bar on the Mac: new menu layouts – tiles of the nearest timers or “Today” with the task list from working hours, with a choice of tile style (list, two columns, large tile).
+- After switching to a lower account type, extra snapshots disappear only at the time of the next full snapshot, and Account settings show when that will happen.
+
 ## 0.2.32 – 2026-11-29
 
 - The “Event” tile has a new layout: a smaller illustration, below it a large countdown to the start (while it is on – to the end), and buttons underneath: mute the alert, done (the event leaves the calendar and can be restored), change the date in a calendar popup (like on a list item) and stack.

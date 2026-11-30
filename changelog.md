@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.33 – 2026-11-30
+
+- Nowy box okazjonalny – świąteczny: animacja do wyboru (Mikołaj, tańczące renifery, Grinch) z tłem pasującym do animacji albo w kolorach motywu i odliczanie do Wigilii lub Bożego Narodzenia; w święta kafelek składa życzenia. Format 1×1 i 2×2 – animacja z licznikiem, 4×2 – animacja i lista przygotowań do świąt. Do świąt aplikacja przypomni o nim oknem, w którym można od razu dodać go do wybranej tablicy.
+- Nowe notatniki: „Obliczenia” (każdy wiersz to obliczenie z wynikiem obok – zmienne, procenty, suma, czas jak 17:30 − 8:15 i daty jak „dziś + 14 dni”) oraz „Kalkulator” z klawiaturą i taśmą ostatnich wyników.
+- Nowy notatnik „Dane” dla plików CSV, JSON, XML, YAML, TOML, INI i .env: sprawdza poprawność (błędy z numerem wiersza), formatuje według standardu, zamienia między formatami, pokazuje podgląd jako tabelę albo drzewo i zapisuje do pliku.
+- Podgląd plików z danymi na kafelku „Plik”: JSON, YAML, TOML, XML i INI jako rozwijane drzewo z wyszukiwaniem, CSV, TSV i iCalendar jako tabela z sortowaniem i filtrem.
+- Markdown jak w Notion: formatowanie w trakcie pisania, menu „/”, skróty klawiszowe nagłówków, tabele z edycją wierszy i kolumn oraz zwijane nagłówki.
+- Pasek menu na Macu: nowe układy menu – kafelki najbliższych liczników albo „Dziś” z listą zadań z godzin pracy, do wyboru styl kafelków (lista, dwie kolumny, duży kafelek).
+- Migawki po zmianie typu konta na niższy znikają dopiero w terminie kolejnej migawki pełnej, a w Ustawieniach konta widać, kiedy to nastąpi.
+
 ## 0.2.32 – 2026-11-29
 
 - Kafelek „Wydarzenie” w nowym układzie: mniejsza ilustracja, pod nią duże odliczanie do początku (w trakcie – do końca), a niżej przyciski: wycisz alarm, zrealizowane (wydarzenie znika z kalendarza, można je przywrócić), zmiana terminu w dymku z kalendarzem (jak przy pozycji listy) i stos.
