@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.35 – 2026-11-30
+
+- The “Inspiration” of the “Allowance per period” counter now also credits the author of the idea – the teasing counter (10 a day, but 30 a month) that started it all.
+
 ## 0.2.34 – 2026-11-30
 
 - A new “Allowance per period” counter: how many times a day, week, month or year – e.g. 3 stretches a day or 4 smiles a week. Your own topic, icon, amount and frequency, plus an optional second total limit (e.g. 10 teasing remarks a day, but 30 a month). Tapping an icon on the tile uses one up, tapping a used one gives it back; link a list and every new item uses one up by itself. 15 ready-made suggestions to start with – sports, office and everyday life.

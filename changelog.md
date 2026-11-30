@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.35 – 2026-11-30
+
+- „Inspiracja” licznika „Limit na okres” wymienia teraz także autora pomysłu – licznika złośliwości (10 dziennie, ale 30 w miesiącu), od którego wszystko się zaczęło.
+
 ## 0.2.34 – 2026-11-30
 
 - Nowy licznik „Limit na okres”: ile razy na dzień, tydzień, miesiąc albo rok – np. 3 rozciągania dziennie albo 4 uśmiechy na tydzień. Własny temat, ikonka, ilość i częstość, a do tego opcjonalny drugi limit łączny (np. 10 złośliwości dziennie, ale 30 w miesiącu). Kliknięcie ikonki na kafelku zużywa jedną sztukę, kliknięcie zużytej ją oddaje; po powiązaniu z listą każda nowa pozycja zdejmuje jedną sztukę sama. Na start 15 gotowych propozycji – sportowych, biurowych i z życia codziennego.
