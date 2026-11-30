@@ -1,8 +1,16 @@
 # TickDown – changelog
 
+## 0.2.34 – 2026-11-30
+
+- A new “Allowance per period” counter: how many times a day, week, month or year – e.g. 3 stretches a day or 4 smiles a week. Your own topic, icon, amount and frequency, plus an optional second total limit (e.g. 10 teasing remarks a day, but 30 a month). Tapping an icon on the tile uses one up, tapping a used one gives it back; link a list and every new item uses one up by itself. 15 ready-made suggestions to start with – sports, office and everyday life.
+- Account settings → Beta info: the version number, what's new and update checks in one place. On the Mac you can set up a permanent app signature once – after an update the system no longer asks again for keychain access.
+- Google Calendar touches the keychain less often (refreshing access no longer saves it every time), so there are fewer system prompts after an update.
+- Restarting after an update on the Mac waits until the previous version has closed – two versions never run at once.
+- In the tile and space menus the “Copy as” submenu arrow is now on the right.
+
 ## 0.2.33 – 2026-11-30
 
-- A new occasional box – Christmas: pick an animation (Santa, dancing reindeer, the Grinch) with a background matching the animation or in your theme colours, and a countdown to Christmas Eve or Christmas Day; at Christmas the tile sends its wishes. 1×1 and 2×2 – animation with a countdown, 4×2 – animation and a Christmas to-do list. Until Christmas the app reminds you about it with a window where you can add it to a board of your choice right away.
+- A new occasional box – Christmas: pick an animation (Santa, dancing reindeer, the Green Grump) with a background matching the animation or in your theme colours, and a countdown to Christmas Eve or Christmas Day; at Christmas the tile sends its wishes. 1×1 and 2×2 – animation with a countdown, 4×2 – animation and a Christmas to-do list. Until Christmas the app reminds you about it with a window where you can add it to a board of your choice right away.
 - New notebooks: “Calculations” (each line is a calculation with its result next to it – variables, percentages, sums, times like 17:30 − 8:15 and dates like “today + 14 days”) and a “Calculator” with a keypad and a tape of recent results.
 - A new “Data” notebook for CSV, JSON, XML, YAML, TOML, INI and .env files: validates them (errors with line numbers), formats them to a standard, converts between formats, previews them as a table or a tree and saves them to a file.
 - Data file previews on the “File” tile: JSON, YAML, TOML, XML and INI as an expandable tree with search, CSV, TSV and iCalendar as a table with sorting and a filter.

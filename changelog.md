@@ -1,8 +1,16 @@
 # TickDown – historia zmian
 
+## 0.2.34 – 2026-11-30
+
+- Nowy licznik „Limit na okres”: ile razy na dzień, tydzień, miesiąc albo rok – np. 3 rozciągania dziennie albo 4 uśmiechy na tydzień. Własny temat, ikonka, ilość i częstość, a do tego opcjonalny drugi limit łączny (np. 10 złośliwości dziennie, ale 30 w miesiącu). Kliknięcie ikonki na kafelku zużywa jedną sztukę, kliknięcie zużytej ją oddaje; po powiązaniu z listą każda nowa pozycja zdejmuje jedną sztukę sama. Na start 15 gotowych propozycji – sportowych, biurowych i z życia codziennego.
+- Ustawienia konta → Beta info: numer wersji, co nowego i sprawdzanie aktualizacji w jednym miejscu. Na Macu można raz ustawić stały podpis aplikacji – wtedy po aktualizacji system nie pyta ponownie o dostęp do pęku kluczy.
+- Kalendarz Google rzadziej sięga do pęku kluczy (odświeżanie dostępu nie zapisuje go za każdym razem), więc po aktualizacji jest mniej pytań systemu.
+- Ponowne uruchomienie po aktualizacji na Macu czeka, aż poprzednia wersja się zamknie – nigdy nie działają dwie naraz.
+- W menu kafelka i przestrzeni strzałka podmenu „Kopiuj jako” jest teraz po prawej stronie.
+
 ## 0.2.33 – 2026-11-30
 
-- Nowy box okazjonalny – świąteczny: animacja do wyboru (Mikołaj, tańczące renifery, Grinch) z tłem pasującym do animacji albo w kolorach motywu i odliczanie do Wigilii lub Bożego Narodzenia; w święta kafelek składa życzenia. Format 1×1 i 2×2 – animacja z licznikiem, 4×2 – animacja i lista przygotowań do świąt. Do świąt aplikacja przypomni o nim oknem, w którym można od razu dodać go do wybranej tablicy.
+- Nowy box okazjonalny – świąteczny: animacja do wyboru (Mikołaj, tańczące renifery, Zielony zrzęda) z tłem pasującym do animacji albo w kolorach motywu i odliczanie do Wigilii lub Bożego Narodzenia; w święta kafelek składa życzenia. Format 1×1 i 2×2 – animacja z licznikiem, 4×2 – animacja i lista przygotowań do świąt. Do świąt aplikacja przypomni o nim oknem, w którym można od razu dodać go do wybranej tablicy.
 - Nowe notatniki: „Obliczenia” (każdy wiersz to obliczenie z wynikiem obok – zmienne, procenty, suma, czas jak 17:30 − 8:15 i daty jak „dziś + 14 dni”) oraz „Kalkulator” z klawiaturą i taśmą ostatnich wyników.
 - Nowy notatnik „Dane” dla plików CSV, JSON, XML, YAML, TOML, INI i .env: sprawdza poprawność (błędy z numerem wiersza), formatuje według standardu, zamienia między formatami, pokazuje podgląd jako tabelę albo drzewo i zapisuje do pliku.
 - Podgląd plików z danymi na kafelku „Plik”: JSON, YAML, TOML, XML i INI jako rozwijane drzewo z wyszukiwaniem, CSV, TSV i iCalendar jako tabela z sortowaniem i filtrem.
