@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.36 – 2026-12-01
+
+- Shared spaces: the work list of a working-hours timer (and the topics of a week timer) now reaches the team. Everyone except the owner first sees the team list greyed out and chooses “Use this list” or “My own list” – you can change it later with the switch in the list header. Late arrivals, overtime, history and reports are available to every team member and stay personal; only items you ticked off yourself go to your history.
+- Shared spaces: “Due” tiles (from list item due dates) and file thumbnails no longer disappear for other people.
+- Phone: a new bottom menu – Home, Space (on first start a “mobile” space with a to-do list is created), Learning (modules from all spaces), Calendar and Settings. The Small / Medium / Large level of detail shows 4, 3 or 2 tiles across the screen; below the last tile there is always an “Add new” row.
+- The screen layout (home screen, sidebar, grid, level of detail) is remembered in your account separately for phone, browser and app – a second phone or computer of the same kind looks the same right away.
+
 ## 0.2.35 – 2026-11-30
 
 - The “Inspiration” of the “Allowance per period” counter now also credits the author of the idea – the teasing counter (10 a day, but 30 a month) that started it all.

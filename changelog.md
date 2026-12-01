@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.36 – 2026-12-01
+
+- Wspólne przestrzenie: lista prac licznika czasu pracy (i tematy licznika tygodnia) przechodzi teraz do zespołu. Każda osoba poza właścicielem najpierw widzi listę zespołu wyszarzoną i wybiera „Użyj tej listy” albo „Własna lista” – zmienisz to później przełącznikiem w nagłówku listy. Spóźnienia, nadgodziny, historia i raporty są dostępne dla każdego członka zespołu i pozostają osobiste; do historii trafiają tylko pozycje, które odhaczyłeś sam.
+- Wspólne przestrzenie: kafelki „Termin” (z terminów pozycji list) i miniatury plików nie znikają już u innych osób.
+- Telefon: nowe menu na dole – Start, Przestrzeń (przy pierwszym uruchomieniu powstaje przestrzeń „mobile” z listą do zrobienia), Nauka (moduły ze wszystkich przestrzeni), Kalendarz i Ustawienia. Poziom detali Małe / Średnie / Duże pokazuje 4, 3 albo 2 kafelki w szerokości ekranu; pod ostatnim kafelkiem zawsze jest wiersz „Dodaj nowy”.
+- Układ ekranu (ekran główny, panel boczny, siatka, poziom detali) jest zapamiętywany na koncie osobno dla telefonu, przeglądarki i aplikacji – drugi telefon czy komputer tego samego rodzaju od razu wygląda tak samo.
+
 ## 0.2.35 – 2026-11-30
 
 - „Inspiracja” licznika „Limit na okres” wymienia teraz także autora pomysłu – licznika złośliwości (10 dziennie, ale 30 w miesiącu), od którego wszystko się zaczęło.
