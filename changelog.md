@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.2.37 – 2026-12-01
+
+- Listy wymienne mają jeden przełącznik w stałym miejscu: lista zespołu / moja (wspólne przestrzenie), W tygodniu / Weekend (licznik tygodnia) oraz – w oknie listy – Wszystkie / Dziś / Później i Wszystkie / W tygodniu / Weekend. Nowa pozycja trafia do wybranej części listy, a przełącznik nie przesuwa się przy zmianie listy.
+- Nauka – nowy notatnik „Ułóż”: zdanie ze słów albo kroki procesu we właściwej kolejności (kliknięciem albo klawiszami 1–9).
+- Nauka – kurs w rundach: po przejściu całej ścieżki widać wynik; poniżej progu zaliczenia (domyślnie 85%) zaczyna się kolejna runda, po wymaganej liczbie zaliczonych rund kurs jest opanowany. Próg, liczbę rund, poziom i pomijane rodzaje ćwiczeń ustawisz w nowym oknie ustawień kursu (także z okna lekcji).
+- Nauka – „Nowy z AI” / „Poziom wyżej”: nowy moduł generowany na podstawie obecnego – łatwiejszy, na tym samym poziomie albo trudniejszy.
+- Paczki nauki: ściąga całego kursu (sesja „Podsumowanie” na końcu ścieżki) i „Wiadomość dnia” – krótka ciekawostka zmieniana raz na dobę.
+- Nauka z klawiatury: w teście litery a–d wybierają odpowiedź, Enter zatwierdza i przechodzi dalej; w parach – litera i cyfra.
+
 ## 0.2.36 – 2026-12-01
 
 - Wspólne przestrzenie: lista prac licznika czasu pracy (i tematy licznika tygodnia) przechodzi teraz do zespołu. Każda osoba poza właścicielem najpierw widzi listę zespołu wyszarzoną i wybiera „Użyj tej listy” albo „Własna lista” – zmienisz to później przełącznikiem w nagłówku listy. Spóźnienia, nadgodziny, historia i raporty są dostępne dla każdego członka zespołu i pozostają osobiste; do historii trafiają tylko pozycje, które odhaczyłeś sam.

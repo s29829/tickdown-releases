@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.2.37",
+    "date": "2026-12-01",
+    "items": [
+      "Listy wymienne mają jeden przełącznik w stałym miejscu: lista zespołu / moja (wspólne przestrzenie), W tygodniu / Weekend (licznik tygodnia) oraz – w oknie listy – Wszystkie / Dziś / Później i Wszystkie / W tygodniu / Weekend. Nowa pozycja trafia do wybranej części listy, a przełącznik nie przesuwa się przy zmianie listy.",
+      "Nauka – nowy notatnik „Ułóż”: zdanie ze słów albo kroki procesu we właściwej kolejności (kliknięciem albo klawiszami 1–9).",
+      "Nauka – kurs w rundach: po przejściu całej ścieżki widać wynik; poniżej progu zaliczenia (domyślnie 85%) zaczyna się kolejna runda, po wymaganej liczbie zaliczonych rund kurs jest opanowany. Próg, liczbę rund, poziom i pomijane rodzaje ćwiczeń ustawisz w nowym oknie ustawień kursu (także z okna lekcji).",
+      "Nauka – „Nowy z AI” / „Poziom wyżej”: nowy moduł generowany na podstawie obecnego – łatwiejszy, na tym samym poziomie albo trudniejszy.",
+      "Paczki nauki: ściąga całego kursu (sesja „Podsumowanie” na końcu ścieżki) i „Wiadomość dnia” – krótka ciekawostka zmieniana raz na dobę.",
+      "Nauka z klawiatury: w teście litery a–d wybierają odpowiedź, Enter zatwierdza i przechodzi dalej; w parach – litera i cyfra."
+    ],
+    "items_en": [
+      "Interchangeable lists have one switch that stays in place: team list / mine (shared spaces), Weekdays / Weekend (week timer) and – in the list window – All / Today / Later and All / Weekdays / Weekend. A new item goes to the selected part of the list, and the switch no longer moves when you change lists.",
+      "Learning – new “Arrange” notebook: put words into a sentence or process steps into the right order (click or keys 1–9).",
+      "Learning – courses in rounds: after the whole path you see your score; below the pass mark (85% by default) another round starts, and after the required number of passed rounds the course is mastered. Set the pass mark, rounds, level and skipped exercise types in the new course settings window (also from the lesson window).",
+      "Learning – “New with AI” / “Level up”: a new module generated from the current one – easier, at the same level or harder.",
+      "Learning packs: a cheat sheet for the whole course (a “Summary” session at the end of the path) and “Fact of the day” – a short tip that changes once a day.",
+      "Learning with the keyboard: in a quiz, letters a–d pick an answer, Enter confirms and moves on; in pairs – a letter and a digit."
+    ]
+  },
+  {
     "version": "0.2.36",
     "date": "2026-12-01",
     "items": [

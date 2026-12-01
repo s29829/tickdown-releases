@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.2.37 – 2026-12-01
+
+- Interchangeable lists have one switch that stays in place: team list / mine (shared spaces), Weekdays / Weekend (week timer) and – in the list window – All / Today / Later and All / Weekdays / Weekend. A new item goes to the selected part of the list, and the switch no longer moves when you change lists.
+- Learning – new “Arrange” notebook: put words into a sentence or process steps into the right order (click or keys 1–9).
+- Learning – courses in rounds: after the whole path you see your score; below the pass mark (85% by default) another round starts, and after the required number of passed rounds the course is mastered. Set the pass mark, rounds, level and skipped exercise types in the new course settings window (also from the lesson window).
+- Learning – “New with AI” / “Level up”: a new module generated from the current one – easier, at the same level or harder.
+- Learning packs: a cheat sheet for the whole course (a “Summary” session at the end of the path) and “Fact of the day” – a short tip that changes once a day.
+- Learning with the keyboard: in a quiz, letters a–d pick an answer, Enter confirms and moves on; in pairs – a letter and a digit.
+
 ## 0.2.36 – 2026-12-01
 
 - Shared spaces: the work list of a working-hours timer (and the topics of a week timer) now reaches the team. Everyone except the owner first sees the team list greyed out and chooses “Use this list” or “My own list” – you can change it later with the switch in the list header. Late arrivals, overtime, history and reports are available to every team member and stay personal; only items you ticked off yourself go to your history.
