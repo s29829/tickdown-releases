@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.40 – 2026-12-02
+
+- Wspólne przestrzenie: po dołączeniu nie ma już pytania o sposób połączenia listy prac – od razu są dwie listy, „Zespół” i „Moja”, z przełącznikiem w nagłówku.
+- Przy pozycji listy prac: strzałka w dół / w górę przenosi ją do drugiej części listy (Czas pracy ↔ Czas wolny, W tygodniu ↔ Weekend), a we wspólnej przestrzeni strzałka w prawo przenosi ją z listy zespołu na Twoją, w lewo – z Twojej na listę zespołu.
+- Rozmiar czcionki (mała / średnia / duża) osobno dla list, list przy czasie pracy i tygodniu, notatek oraz danych, obliczeń i podglądu plików. Zmienisz go ikonką „Aa” na kafelku (dla całego typu w tej przestrzeni), w ustawieniach przestrzeni albo w Ustawieniach → Wygląd – dla całej aplikacji lub wybranej przestrzeni.
+- Kafelek Markdown bez paska przycisków formatowania – formatujesz skrótami (⌘B, ⌘I, ⌘K), w trakcie pisania i menu „/”.
+- Puste pole tablicy reaguje tylko na napis „+ Dodaj nowy”, a nie na kliknięcie w dowolne miejsce pola.
+
 ## 0.2.39 – 2026-12-02
 
 - Historia boxu: w ustawieniach każdego boxu nowa zakładka „Historia” z poprzednimi wersjami – podgląd różnic, przywrócenie albo kopia jako nowy box obok. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania, po dużej zmianie naraz i po zmianie na innym urządzeniu. Liczba wersji zależy od typu konta (Standard 2, Rozszerzona 5, Zaufana 10); możesz ją zmniejszyć w Ustawieniach konta → Migawki.

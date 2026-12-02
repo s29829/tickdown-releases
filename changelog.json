@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.40",
+    "date": "2026-12-02",
+    "items": [
+      "Wspólne przestrzenie: po dołączeniu nie ma już pytania o sposób połączenia listy prac – od razu są dwie listy, „Zespół” i „Moja”, z przełącznikiem w nagłówku.",
+      "Przy pozycji listy prac: strzałka w dół / w górę przenosi ją do drugiej części listy (Czas pracy ↔ Czas wolny, W tygodniu ↔ Weekend), a we wspólnej przestrzeni strzałka w prawo przenosi ją z listy zespołu na Twoją, w lewo – z Twojej na listę zespołu.",
+      "Rozmiar czcionki (mała / średnia / duża) osobno dla list, list przy czasie pracy i tygodniu, notatek oraz danych, obliczeń i podglądu plików. Zmienisz go ikonką „Aa” na kafelku (dla całego typu w tej przestrzeni), w ustawieniach przestrzeni albo w Ustawieniach → Wygląd – dla całej aplikacji lub wybranej przestrzeni.",
+      "Kafelek Markdown bez paska przycisków formatowania – formatujesz skrótami (⌘B, ⌘I, ⌘K), w trakcie pisania i menu „/”.",
+      "Puste pole tablicy reaguje tylko na napis „+ Dodaj nowy”, a nie na kliknięcie w dowolne miejsce pola."
+    ],
+    "items_en": [
+      "Shared spaces: after joining you are no longer asked how to connect the work list – there are two lists right away, “Team” and “Mine”, with a switch in the header.",
+      "On a work list item: the down / up arrow moves it to the other part of the list (Work time ↔ Free time, Weekdays ↔ Weekend), and in a shared space the right arrow moves it from the team list to yours, the left arrow – from yours to the team list.",
+      "Font size (small / medium / large) separately for lists, lists of working-hours and week timers, notes, and data, calculations and file previews. Change it with the “Aa” icon on a tile (for the whole type in that space), in space settings, or in Settings → Look – for the whole app or a chosen space.",
+      "The Markdown tile no longer has a formatting toolbar – format with shortcuts (⌘B, ⌘I, ⌘K), while typing and with the “/” menu.",
+      "An empty board cell only reacts to the “+ Add new” label, not to a click anywhere in the cell."
+    ]
+  },
+  {
     "version": "0.2.39",
     "date": "2026-12-02",
     "items": [

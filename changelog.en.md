@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.40 – 2026-12-02
+
+- Shared spaces: after joining you are no longer asked how to connect the work list – there are two lists right away, “Team” and “Mine”, with a switch in the header.
+- On a work list item: the down / up arrow moves it to the other part of the list (Work time ↔ Free time, Weekdays ↔ Weekend), and in a shared space the right arrow moves it from the team list to yours, the left arrow – from yours to the team list.
+- Font size (small / medium / large) separately for lists, lists of working-hours and week timers, notes, and data, calculations and file previews. Change it with the “Aa” icon on a tile (for the whole type in that space), in space settings, or in Settings → Look – for the whole app or a chosen space.
+- The Markdown tile no longer has a formatting toolbar – format with shortcuts (⌘B, ⌘I, ⌘K), while typing and with the “/” menu.
+- An empty board cell only reacts to the “+ Add new” label, not to a click anywhere in the cell.
+
 ## 0.2.39 – 2026-12-02
 
 - Box history: every box’s settings have a new “History” tab with previous versions – preview the differences, restore one or copy it as a new box next to it. A new version starts after a pause in editing, every 10 minutes of writing, after a big change at once and after a change on another device. The number of versions depends on the account type (Standard 2, Extended 5, Trusted 10); you can lower it in Account settings → Snapshots.
