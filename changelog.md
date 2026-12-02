@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.38 – 2026-12-02
+
+- Nowa przestrzeń „Notes” – miejsce na kilka list i notatek pod ręką, przygotowane do korzystania na telefonie. Na start ma cztery moduły: listę do zrobienia, zakupy, karteczkę i notatkę. Na komputerze jej tablica to wyśrodkowana kolumna czterech kafelków – tak jak na telefonie. Dawna przestrzeń „mobile” nazywa się teraz Notes.
+- Panel boczny: pod „Kalendarzem” nowy przycisk „Notes” (gdy przestrzeni jeszcze nie ma – tworzy ją). Oba przyciski możesz ukryć w Ustawieniach → Ogólne → Panel boczny.
+- Licznik czasu pracy: lista dzieli się teraz na „Czas pracy” i „Czas wolny” (zamiast Dziś / Później); pierwsza jest część pasująca do bieżącej pory i do niej trafiają nowe pozycje.
+- Synchronizacja: gdy z urządzenia znika naraz kilka elementów albo cała przestrzeń bez przejścia przez Kosz (np. po nadpisaniu danych starszą kopią), aplikacja pyta, czy usunąć je też z konta, czy przywrócić – zamiast od razu kasować je na wszystkich urządzeniach.
+
 ## 0.2.37 – 2026-12-01
 
 - Listy wymienne mają jeden przełącznik w stałym miejscu: lista zespołu / moja (wspólne przestrzenie), W tygodniu / Weekend (licznik tygodnia) oraz – w oknie listy – Wszystkie / Dziś / Później i Wszystkie / W tygodniu / Weekend. Nowa pozycja trafia do wybranej części listy, a przełącznik nie przesuwa się przy zmianie listy.

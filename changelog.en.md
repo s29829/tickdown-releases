@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.38 – 2026-12-02
+
+- New “Notes” space – a place for a few lists and notes at hand, made for use on your phone. It starts with four modules: a to-do list, shopping, a sticky note and a note. On a computer its board is a centred column of four tiles – just like on the phone. The former “mobile” space is now called Notes.
+- Sidebar: a new “Notes” button below “Calendar” (creates the space if it doesn’t exist yet). You can hide both buttons in Settings → General → Sidebar.
+- Working-hours timer: the list is now split into “Work time” and “Free time” (instead of Today / Later); the part matching the current time comes first and new items go there.
+- Sync: when several items or a whole space disappear from a device at once without going through the Trash (e.g. after data was overwritten by an older copy), the app asks whether to delete them from your account too or restore them – instead of removing them on all devices right away.
+
 ## 0.2.37 – 2026-12-01
 
 - Interchangeable lists have one switch that stays in place: team list / mine (shared spaces), Weekdays / Weekend (week timer) and – in the list window – All / Today / Later and All / Weekdays / Weekend. A new item goes to the selected part of the list, and the switch no longer moves when you change lists.

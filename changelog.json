@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.38",
+    "date": "2026-12-02",
+    "items": [
+      "Nowa przestrzeń „Notes” – miejsce na kilka list i notatek pod ręką, przygotowane do korzystania na telefonie. Na start ma cztery moduły: listę do zrobienia, zakupy, karteczkę i notatkę. Na komputerze jej tablica to wyśrodkowana kolumna czterech kafelków – tak jak na telefonie. Dawna przestrzeń „mobile” nazywa się teraz Notes.",
+      "Panel boczny: pod „Kalendarzem” nowy przycisk „Notes” (gdy przestrzeni jeszcze nie ma – tworzy ją). Oba przyciski możesz ukryć w Ustawieniach → Ogólne → Panel boczny.",
+      "Licznik czasu pracy: lista dzieli się teraz na „Czas pracy” i „Czas wolny” (zamiast Dziś / Później); pierwsza jest część pasująca do bieżącej pory i do niej trafiają nowe pozycje.",
+      "Synchronizacja: gdy z urządzenia znika naraz kilka elementów albo cała przestrzeń bez przejścia przez Kosz (np. po nadpisaniu danych starszą kopią), aplikacja pyta, czy usunąć je też z konta, czy przywrócić – zamiast od razu kasować je na wszystkich urządzeniach."
+    ],
+    "items_en": [
+      "New “Notes” space – a place for a few lists and notes at hand, made for use on your phone. It starts with four modules: a to-do list, shopping, a sticky note and a note. On a computer its board is a centred column of four tiles – just like on the phone. The former “mobile” space is now called Notes.",
+      "Sidebar: a new “Notes” button below “Calendar” (creates the space if it doesn’t exist yet). You can hide both buttons in Settings → General → Sidebar.",
+      "Working-hours timer: the list is now split into “Work time” and “Free time” (instead of Today / Later); the part matching the current time comes first and new items go there.",
+      "Sync: when several items or a whole space disappear from a device at once without going through the Trash (e.g. after data was overwritten by an older copy), the app asks whether to delete them from your account too or restore them – instead of removing them on all devices right away."
+    ]
+  },
+  {
     "version": "0.2.37",
     "date": "2026-12-01",
     "items": [
