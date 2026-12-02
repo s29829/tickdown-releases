@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.41 – 2026-12-02
+
+- Historia boxu we wspólnych przestrzeniach: okno boxu → „Historia” pokazuje do 20 poprzednich wersji z 30 dni, a przy każdej – kto ją zapisał. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania i po zmianie przez inną osobę. Przywrócić wersję albo zrobić z niej nowy box może osoba z prawem edycji.
+
 ## 0.2.40 – 2026-12-02
 
 - Wspólne przestrzenie: po dołączeniu nie ma już pytania o sposób połączenia listy prac – od razu są dwie listy, „Zespół” i „Moja”, z przełącznikiem w nagłówku.

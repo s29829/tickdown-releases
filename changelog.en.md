@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.41 – 2026-12-02
+
+- Box history in shared spaces: box window → “History” shows up to 20 previous versions from the last 30 days, each with who saved it. A new version starts after a pause in editing, every 10 minutes of writing and after a change by another person. People who can edit can restore a version or turn it into a new box.
+
 ## 0.2.40 – 2026-12-02
 
 - Shared spaces: after joining you are no longer asked how to connect the work list – there are two lists right away, “Team” and “Mine”, with a switch in the header.

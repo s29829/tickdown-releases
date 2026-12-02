@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.2.41",
+    "date": "2026-12-02",
+    "items": [
+      "Historia boxu we wspólnych przestrzeniach: okno boxu → „Historia” pokazuje do 20 poprzednich wersji z 30 dni, a przy każdej – kto ją zapisał. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania i po zmianie przez inną osobę. Przywrócić wersję albo zrobić z niej nowy box może osoba z prawem edycji."
+    ],
+    "items_en": [
+      "Box history in shared spaces: box window → “History” shows up to 20 previous versions from the last 30 days, each with who saved it. A new version starts after a pause in editing, every 10 minutes of writing and after a change by another person. People who can edit can restore a version or turn it into a new box."
+    ]
+  },
+  {
     "version": "0.2.40",
     "date": "2026-12-02",
     "items": [
