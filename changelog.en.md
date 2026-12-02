@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.2.39 – 2026-12-02
+
+- Box history: every box’s settings have a new “History” tab with previous versions – preview the differences, restore one or copy it as a new box next to it. A new version starts after a pause in editing, every 10 minutes of writing, after a big change at once and after a change on another device. The number of versions depends on the account type (Standard 2, Extended 5, Trusted 10); you can lower it in Account settings → Snapshots.
+- Safer sync: a write based on an older version (e.g. from a tab left open for days) no longer overwrites newer changes in your account – the app first downloads the newer version and merges the changes.
+- Several TickDown tabs in one browser no longer undo each other’s entries.
+- Empty board cell: clicking anywhere in the cell opens the “Add new” window, not just clicking the label.
+- List font size (small / medium / large) – for the whole app or for a chosen space; quick change with the “Aa” icon in a list tile’s menu.
+- Shared spaces: move work-list items between the team list and your own list with an arrow.
+
 ## 0.2.38 – 2026-12-02
 
 - New “Notes” space – a place for a few lists and notes at hand, made for use on your phone. It starts with four modules: a to-do list, shopping, a sticky note and a note. On a computer its board is a centred column of four tiles – just like on the phone. The former “mobile” space is now called Notes.

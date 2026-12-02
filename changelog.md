@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.2.39 – 2026-12-02
+
+- Historia boxu: w ustawieniach każdego boxu nowa zakładka „Historia” z poprzednimi wersjami – podgląd różnic, przywrócenie albo kopia jako nowy box obok. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania, po dużej zmianie naraz i po zmianie na innym urządzeniu. Liczba wersji zależy od typu konta (Standard 2, Rozszerzona 5, Zaufana 10); możesz ją zmniejszyć w Ustawieniach konta → Migawki.
+- Bezpieczniejsza synchronizacja: zapis oparty na starszej wersji (np. z karty otwartej od kilku dni) nie nadpisze już nowszych zmian na koncie – aplikacja najpierw pobiera nowszą wersję i łączy zmiany.
+- Kilka kart TickDown w jednej przeglądarce nie cofa już sobie nawzajem wpisów.
+- Puste pole tablicy: kliknięcie w dowolne miejsce pola otwiera okno „Dodaj nowy”, nie tylko kliknięcie w napis.
+- Rozmiar czcionki list (mała / średnia / duża) – dla całej aplikacji albo dla wybranej przestrzeni; szybka zmiana ikonką „Aa” w menu kafelka listy.
+- Wspólne przestrzenie: pozycje listy prac przeniesiesz strzałką między listą zespołu a swoją listą.
+
 ## 0.2.38 – 2026-12-02
 
 - Nowa przestrzeń „Notes” – miejsce na kilka list i notatek pod ręką, przygotowane do korzystania na telefonie. Na start ma cztery moduły: listę do zrobienia, zakupy, karteczkę i notatkę. Na komputerze jej tablica to wyśrodkowana kolumna czterech kafelków – tak jak na telefonie. Dawna przestrzeń „mobile” nazywa się teraz Notes.

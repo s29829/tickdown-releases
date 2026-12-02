@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.2.39",
+    "date": "2026-12-02",
+    "items": [
+      "Historia boxu: w ustawieniach każdego boxu nowa zakładka „Historia” z poprzednimi wersjami – podgląd różnic, przywrócenie albo kopia jako nowy box obok. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania, po dużej zmianie naraz i po zmianie na innym urządzeniu. Liczba wersji zależy od typu konta (Standard 2, Rozszerzona 5, Zaufana 10); możesz ją zmniejszyć w Ustawieniach konta → Migawki.",
+      "Bezpieczniejsza synchronizacja: zapis oparty na starszej wersji (np. z karty otwartej od kilku dni) nie nadpisze już nowszych zmian na koncie – aplikacja najpierw pobiera nowszą wersję i łączy zmiany.",
+      "Kilka kart TickDown w jednej przeglądarce nie cofa już sobie nawzajem wpisów.",
+      "Puste pole tablicy: kliknięcie w dowolne miejsce pola otwiera okno „Dodaj nowy”, nie tylko kliknięcie w napis.",
+      "Rozmiar czcionki list (mała / średnia / duża) – dla całej aplikacji albo dla wybranej przestrzeni; szybka zmiana ikonką „Aa” w menu kafelka listy.",
+      "Wspólne przestrzenie: pozycje listy prac przeniesiesz strzałką między listą zespołu a swoją listą."
+    ],
+    "items_en": [
+      "Box history: every box’s settings have a new “History” tab with previous versions – preview the differences, restore one or copy it as a new box next to it. A new version starts after a pause in editing, every 10 minutes of writing, after a big change at once and after a change on another device. The number of versions depends on the account type (Standard 2, Extended 5, Trusted 10); you can lower it in Account settings → Snapshots.",
+      "Safer sync: a write based on an older version (e.g. from a tab left open for days) no longer overwrites newer changes in your account – the app first downloads the newer version and merges the changes.",
+      "Several TickDown tabs in one browser no longer undo each other’s entries.",
+      "Empty board cell: clicking anywhere in the cell opens the “Add new” window, not just clicking the label.",
+      "List font size (small / medium / large) – for the whole app or for a chosen space; quick change with the “Aa” icon in a list tile’s menu.",
+      "Shared spaces: move work-list items between the team list and your own list with an arrow."
+    ]
+  },
+  {
     "version": "0.2.38",
     "date": "2026-12-02",
     "items": [
