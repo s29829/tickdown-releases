@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.44 – 2026-12-03
+
+- Nowa zakładka „Praca” w oknie „Dodaj nowy”: Karta pracy – zadanie jak w zespole IT, marketingu czy projektowania. Ma osobę odpowiedzialną, osoby powiązane, opis, priorytet, termin i oś czasu: otwarcie, każda zmiana, kolejne wpisy, termin i zamknięcie. Status zmienisz jednym kliknięciem na kafelku. 10 gotowych schematów z szablonem opisu: nowa funkcja, błąd, dług techniczny, wydanie, incydent, kampania, artykuł, media społecznościowe, projekt UI / UX i identyfikacja wizualna.
+- Lista osób przestrzeni: osoby, z którymi udostępniasz przestrzeń, pojawiają się na niej same, pozostałe dopisujesz (imię, rola, e-mail). Karty pracy wybierają osoby z tej listy, a przy każdej osobie widać liczbę jej otwartych kart. Kopia listy zabiera tylko osoby dopisane.
+- Kanban: kafelek z zadaniami w kolumnach – dowolne elementy przestrzeni i jej grup. Karty przeciąga się między kolumnami i łączy w grupy (te same co na wykresie Gantta); odhaczona lista, zrealizowane wydarzenie czy zamknięta karta pracy same trafiają do „Zrobione”. Kolumny, limity WIP i układ ustawisz w oknie Kanbana.
+- Okno edytora notatników (karteczka, notatka, Markdown, „Dane”, arkusz obliczeń) – dwuklik w kafelek: numery wierszy, znajdź i zamień, wcięcia, ukryte znaki, podgląd obok, cofnij / ponów, pasek stanu.
+- Markdown na kafelku edytuje się jak zwykły tekst sformatowany – formatowanie skrótami, w trakcie pisania (np. „# ” to nagłówek) i z menu „/”; kod Markdown – w oknie edytora.
+- Kafelek pliku pokazuje początek treści (tekst, kod, Markdown, tabele CSV, JSON, YAML, XML); podgląd pliku Markdown ma zakładki Podgląd / Tekst.
+- Ikonka „Aa” zmienia wielkość czcionki od razu dla całego typu kafelków.
+
 ## 0.2.43 – 2026-12-03
 
 - Ustawienia → Diagnostyka: dziennik diagnostyczny pomagający ustalić, dlaczego znikają pozycje list (listy do zrobienia, zakupy, „Czas pracy” / „Czas wolny”, „W tygodniu” / „Weekend”) przy pracy na kilku urządzeniach. Zapisuje każde zniknięcie pozycji z przyczyną (zmiana na tym urządzeniu, wersja z konta i urządzenie, które ją zapisało, rozliczenie listy, cofnięcie), wysyłkę wersji z mniejszą liczbą pozycji i konflikty. Dziennik zostaje na urządzeniu; można go skopiować albo zapisać do pliku.

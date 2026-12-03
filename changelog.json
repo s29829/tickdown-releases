@@ -1,5 +1,27 @@
 [
   {
+    "version": "0.2.44",
+    "date": "2026-12-03",
+    "items": [
+      "Nowa zakładka „Praca” w oknie „Dodaj nowy”: Karta pracy – zadanie jak w zespole IT, marketingu czy projektowania. Ma osobę odpowiedzialną, osoby powiązane, opis, priorytet, termin i oś czasu: otwarcie, każda zmiana, kolejne wpisy, termin i zamknięcie. Status zmienisz jednym kliknięciem na kafelku. 10 gotowych schematów z szablonem opisu: nowa funkcja, błąd, dług techniczny, wydanie, incydent, kampania, artykuł, media społecznościowe, projekt UI / UX i identyfikacja wizualna.",
+      "Lista osób przestrzeni: osoby, z którymi udostępniasz przestrzeń, pojawiają się na niej same, pozostałe dopisujesz (imię, rola, e-mail). Karty pracy wybierają osoby z tej listy, a przy każdej osobie widać liczbę jej otwartych kart. Kopia listy zabiera tylko osoby dopisane.",
+      "Kanban: kafelek z zadaniami w kolumnach – dowolne elementy przestrzeni i jej grup. Karty przeciąga się między kolumnami i łączy w grupy (te same co na wykresie Gantta); odhaczona lista, zrealizowane wydarzenie czy zamknięta karta pracy same trafiają do „Zrobione”. Kolumny, limity WIP i układ ustawisz w oknie Kanbana.",
+      "Okno edytora notatników (karteczka, notatka, Markdown, „Dane”, arkusz obliczeń) – dwuklik w kafelek: numery wierszy, znajdź i zamień, wcięcia, ukryte znaki, podgląd obok, cofnij / ponów, pasek stanu.",
+      "Markdown na kafelku edytuje się jak zwykły tekst sformatowany – formatowanie skrótami, w trakcie pisania (np. „# ” to nagłówek) i z menu „/”; kod Markdown – w oknie edytora.",
+      "Kafelek pliku pokazuje początek treści (tekst, kod, Markdown, tabele CSV, JSON, YAML, XML); podgląd pliku Markdown ma zakładki Podgląd / Tekst.",
+      "Ikonka „Aa” zmienia wielkość czcionki od razu dla całego typu kafelków."
+    ],
+    "items_en": [
+      "New “Work” tab in the “Add new” window: the Work card – a task as in an IT, marketing or design team. It has an owner, related people, a description, priority, a due date and a timeline: opened, every change, follow-up entries, due date and closed. Change the status with one click on the tile. 10 ready templates with a description outline: new feature, bug, tech debt, release, incident, campaign, article, social media, UI / UX design and branding.",
+      "People list of a space: people you share the space with appear on it by themselves, you add the others (name, role, e-mail). Work cards pick people from this list, and each person shows the number of their open cards. A copy of the list takes only the added people.",
+      "Kanban: a tile with tasks in columns – any items of the space and its groups. Drag cards between columns and combine them into groups (the same as on the Gantt chart); a ticked list, a completed event or a closed work card moves to “Done” by itself. Set columns, WIP limits and the layout in the Kanban window.",
+      "Notepad editor window (sticky note, note, Markdown, “Data”, calculation sheet) – double-click the tile: line numbers, find and replace, indentation, hidden characters, side preview, undo / redo, status bar.",
+      "Markdown on the tile is edited like formatted text – with shortcuts, while typing (e.g. “# ” makes a heading) and from the “/” menu; Markdown source – in the editor window.",
+      "The file tile shows the beginning of the content (text, code, Markdown, CSV tables, JSON, YAML, XML); the Markdown file preview has Preview / Text tabs.",
+      "The “Aa” icon changes the font size for the whole tile type at once."
+    ]
+  },
+  {
     "version": "0.2.43",
     "date": "2026-12-03",
     "items": [

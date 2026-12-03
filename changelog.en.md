@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.44 – 2026-12-03
+
+- New “Work” tab in the “Add new” window: the Work card – a task as in an IT, marketing or design team. It has an owner, related people, a description, priority, a due date and a timeline: opened, every change, follow-up entries, due date and closed. Change the status with one click on the tile. 10 ready templates with a description outline: new feature, bug, tech debt, release, incident, campaign, article, social media, UI / UX design and branding.
+- People list of a space: people you share the space with appear on it by themselves, you add the others (name, role, e-mail). Work cards pick people from this list, and each person shows the number of their open cards. A copy of the list takes only the added people.
+- Kanban: a tile with tasks in columns – any items of the space and its groups. Drag cards between columns and combine them into groups (the same as on the Gantt chart); a ticked list, a completed event or a closed work card moves to “Done” by itself. Set columns, WIP limits and the layout in the Kanban window.
+- Notepad editor window (sticky note, note, Markdown, “Data”, calculation sheet) – double-click the tile: line numbers, find and replace, indentation, hidden characters, side preview, undo / redo, status bar.
+- Markdown on the tile is edited like formatted text – with shortcuts, while typing (e.g. “# ” makes a heading) and from the “/” menu; Markdown source – in the editor window.
+- The file tile shows the beginning of the content (text, code, Markdown, CSV tables, JSON, YAML, XML); the Markdown file preview has Preview / Text tabs.
+- The “Aa” icon changes the font size for the whole tile type at once.
+
 ## 0.2.43 – 2026-12-03
 
 - Settings → Diagnostics: a diagnostic log that helps find out why list items disappear (to-do lists, shopping, “Work time” / “Free time”, “Weekdays” / “Weekend”) when using several devices. It records every disappearing item with its cause (change on this device, account version and the device that wrote it, list settlement, undo), sending a version with fewer items, and conflicts. The log stays on the device; it can be copied or saved to a file.
