@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.45 – 2026-12-03
+
+- Voice note – a new tile in the “Notebooks” tab of the “Add new” window and in the palette: short recordings from the microphone in one box. Record with the red button on the tile, play back, rename (click the name), delete and download as an audio file – in the recorded format (M4A / WebM), MP3 or WAV. A new recording gets the date and time in its name.
+- Recording length and the number of recordings depend on the account type: Trial – 10 s, 2 per box, 10 per account; Standard – 30 s, 5, 20; Extended – 1 min, 10, 50; Trusted – 5 min, 20, 100. Recordings in the Trash count too. The limits are shown in Account settings → Usage.
+- Recordings sync with the account like files. On macOS the app asks for microphone access at the first recording.
+
 ## 0.2.44 – 2026-12-03
 
 - New “Work” tab in the “Add new” window: the Work card – a task as in an IT, marketing or design team. It has an owner, related people, a description, priority, a due date and a timeline: opened, every change, follow-up entries, due date and closed. Change the status with one click on the tile. 10 ready templates with a description outline: new feature, bug, tech debt, release, incident, campaign, article, social media, UI / UX design and branding.

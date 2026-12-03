@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.45 – 2026-12-03
+
+- Notatka głosowa – nowy kafelek w zakładce „Notatniki” okna „Dodaj nowy” i w palecie: krótkie nagrania z mikrofonu w jednym boxie. Nagrywasz czerwonym przyciskiem na kafelku, odsłuchujesz, zmieniasz nazwę (kliknięcie w nazwę), usuwasz i pobierasz jako plik audio – w formacie nagrania (M4A / WebM), MP3 albo WAV. Nowe nagranie dostaje w nazwie datę i godzinę.
+- Długość nagrania i liczba nagrań zależą od typu konta: Próbna – 10 s, 2 w boxie, 10 na koncie; Standard – 30 s, 5, 20; Rozszerzona – 1 min, 10, 50; Zaufana – 5 min, 20, 100. Nagrania w Koszu też się liczą. Limity widać w Ustawieniach konta → Zużycie.
+- Nagrania synchronizują się z kontem tak jak pliki. Aplikacja na macOS przy pierwszym nagraniu zapyta o dostęp do mikrofonu.
+
 ## 0.2.44 – 2026-12-03
 
 - Nowa zakładka „Praca” w oknie „Dodaj nowy”: Karta pracy – zadanie jak w zespole IT, marketingu czy projektowania. Ma osobę odpowiedzialną, osoby powiązane, opis, priorytet, termin i oś czasu: otwarcie, każda zmiana, kolejne wpisy, termin i zamknięcie. Status zmienisz jednym kliknięciem na kafelku. 10 gotowych schematów z szablonem opisu: nowa funkcja, błąd, dług techniczny, wydanie, incydent, kampania, artykuł, media społecznościowe, projekt UI / UX i identyfikacja wizualna.
