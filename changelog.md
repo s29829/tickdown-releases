@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.42 – 2026-12-03
+
+- Czas pracy i Tydzień / weekend: układ kafelka zależy od wielkości – 1×1 i 2×2 to sam zegar (lista pod ikonką na pasku), 4×2 – zegar po lewej i lista po prawej, 2×4 – zegar u góry i lista pod spodem. Nowy licznik czasu pracy ma od razu 4×2 z listą, także przy zegarze analogowym ze schematów.
+- Logowanie z wyborem „Scal”: historia pracy i lista prac z komputera nie znikają już, gdy ta sama przestrzeń jest na koncie – wpisy z obu stron łączą się w jedną listę i jedną historię.
+- Telefon: przycisk przestrzeni w menu na dole pokazuje jej nazwę, np. „Notes”.
+
 ## 0.2.41 – 2026-12-02
 
 - Historia boxu we wspólnych przestrzeniach: okno boxu → „Historia” pokazuje do 20 poprzednich wersji z 30 dni, a przy każdej – kto ją zapisał. Nowa wersja powstaje po przerwie w edycji, co 10 minut pisania i po zmianie przez inną osobę. Przywrócić wersję albo zrobić z niej nowy box może osoba z prawem edycji.

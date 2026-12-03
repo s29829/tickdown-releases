@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.42 – 2026-12-03
+
+- Work hours and Week / weekend: the tile layout follows its size – 1×1 and 2×2 show just the clock (the list is behind an icon on the bar), 4×2 shows the clock on the left and the list on the right, 2×4 the clock on top and the list below. A new work-hours counter starts as 4×2 with the list, also with the analog clock from the templates.
+- Signing in with “Merge”: work history and the work list from the computer no longer disappear when the same space exists on the account – entries from both sides are joined into one list and one history.
+- Phone: the space button in the bottom menu shows the space name, e.g. “Notes”.
+
 ## 0.2.41 – 2026-12-02
 
 - Box history in shared spaces: box window → “History” shows up to 20 previous versions from the last 30 days, each with who saved it. A new version starts after a pause in editing, every 10 minutes of writing and after a change by another person. People who can edit can restore a version or turn it into a new box.
