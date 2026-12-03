@@ -34,8 +34,19 @@
     <h1 data-en="Changelog">Historia zmian</h1>
     <p class="sub" data-en="New features and fixes in each version. Also as <a href=&quot;changelog.en.md&quot;>Markdown</a> and <a href=&quot;changelog.json&quot;>JSON</a>.">
       Nowe funkcje i poprawki w kolejnych wersjach. Także jako <a href="changelog.md">Markdown</a> i <a href="changelog.json">JSON</a>.</p>
+    <article class="release" id="v0.2.43">
+      <div><h2>0.2.43</h2><time datetime="2026-12-03">2026-12-03</time></div>
+      <ul class="cl-pl" lang="pl">
+        <li>Ustawienia → Diagnostyka: dziennik diagnostyczny pomagający ustalić, dlaczego znikają pozycje list (listy do zrobienia, zakupy, „Czas pracy” / „Czas wolny”, „W tygodniu” / „Weekend”) przy pracy na kilku urządzeniach. Zapisuje każde zniknięcie pozycji z przyczyną (zmiana na tym urządzeniu, wersja z konta i urządzenie, które ją zapisało, rozliczenie listy, cofnięcie), wysyłkę wersji z mniejszą liczbą pozycji i konflikty. Dziennik zostaje na urządzeniu; można go skopiować albo zapisać do pliku.</li>
+        <li>Okno zmian do decyzji: przy każdej pozycji zwijana sekcja „Diagnostyka” – wersje na urządzeniu i na koncie, urządzenie, które zapisało wersję z konta, liczby pozycji list i pozycje brakujące po każdej stronie, z kopiowaniem.</li>
+      </ul>
+      <ul class="cl-en" lang="en">
+        <li>Settings → Diagnostics: a diagnostic log that helps find out why list items disappear (to-do lists, shopping, “Work time” / “Free time”, “Weekdays” / “Weekend”) when using several devices. It records every disappearing item with its cause (change on this device, account version and the device that wrote it, list settlement, undo), sending a version with fewer items, and conflicts. The log stays on the device; it can be copied or saved to a file.</li>
+        <li>Changes to decide window: each entry has a collapsible “Diagnostics” section – device and account versions, the device that wrote the account version, list item counts and items missing on each side, with copying.</li>
+      </ul>
+    </article>
     <article class="release" id="v0.2.42">
-      <div><h2>0.2.42</h2><time datetime="2026-12-03">2026-12-03</time></div>
+      <div><h2>0.2.42</h2><time datetime="2026-12-03">2026-12-03</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.42">macOS ↓</a></div>
       <ul class="cl-pl" lang="pl">
         <li>Czas pracy i Tydzień / weekend: układ kafelka zależy od wielkości – 1×1 i 2×2 to sam zegar (lista pod ikonką na pasku), 4×2 – zegar po lewej i lista po prawej, 2×4 – zegar u góry i lista pod spodem. Nowy licznik czasu pracy ma od razu 4×2 z listą, także przy zegarze analogowym ze schematów.</li>
         <li>Logowanie z wyborem „Scal”: historia pracy i lista prac z komputera nie znikają już, gdy ta sama przestrzeń jest na koncie – wpisy z obu stron łączą się w jedną listę i jedną historię.</li>

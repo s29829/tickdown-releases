@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.43 – 2026-12-03
+
+- Settings → Diagnostics: a diagnostic log that helps find out why list items disappear (to-do lists, shopping, “Work time” / “Free time”, “Weekdays” / “Weekend”) when using several devices. It records every disappearing item with its cause (change on this device, account version and the device that wrote it, list settlement, undo), sending a version with fewer items, and conflicts. The log stays on the device; it can be copied or saved to a file.
+- Changes to decide window: each entry has a collapsible “Diagnostics” section – device and account versions, the device that wrote the account version, list item counts and items missing on each side, with copying.
+
 ## 0.2.42 – 2026-12-03
 
 - Work hours and Week / weekend: the tile layout follows its size – 1×1 and 2×2 show just the clock (the list is behind an icon on the bar), 4×2 shows the clock on the left and the list on the right, 2×4 the clock on top and the list below. A new work-hours counter starts as 4×2 with the list, also with the analog clock from the templates.

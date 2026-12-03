@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.43 – 2026-12-03
+
+- Ustawienia → Diagnostyka: dziennik diagnostyczny pomagający ustalić, dlaczego znikają pozycje list (listy do zrobienia, zakupy, „Czas pracy” / „Czas wolny”, „W tygodniu” / „Weekend”) przy pracy na kilku urządzeniach. Zapisuje każde zniknięcie pozycji z przyczyną (zmiana na tym urządzeniu, wersja z konta i urządzenie, które ją zapisało, rozliczenie listy, cofnięcie), wysyłkę wersji z mniejszą liczbą pozycji i konflikty. Dziennik zostaje na urządzeniu; można go skopiować albo zapisać do pliku.
+- Okno zmian do decyzji: przy każdej pozycji zwijana sekcja „Diagnostyka” – wersje na urządzeniu i na koncie, urządzenie, które zapisało wersję z konta, liczby pozycji list i pozycje brakujące po każdej stronie, z kopiowaniem.
+
 ## 0.2.42 – 2026-12-03
 
 - Czas pracy i Tydzień / weekend: układ kafelka zależy od wielkości – 1×1 i 2×2 to sam zegar (lista pod ikonką na pasku), 4×2 – zegar po lewej i lista po prawej, 2×4 – zegar u góry i lista pod spodem. Nowy licznik czasu pracy ma od razu 4×2 z listą, także przy zegarze analogowym ze schematów.

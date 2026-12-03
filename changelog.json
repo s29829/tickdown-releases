@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.43",
+    "date": "2026-12-03",
+    "items": [
+      "Ustawienia → Diagnostyka: dziennik diagnostyczny pomagający ustalić, dlaczego znikają pozycje list (listy do zrobienia, zakupy, „Czas pracy” / „Czas wolny”, „W tygodniu” / „Weekend”) przy pracy na kilku urządzeniach. Zapisuje każde zniknięcie pozycji z przyczyną (zmiana na tym urządzeniu, wersja z konta i urządzenie, które ją zapisało, rozliczenie listy, cofnięcie), wysyłkę wersji z mniejszą liczbą pozycji i konflikty. Dziennik zostaje na urządzeniu; można go skopiować albo zapisać do pliku.",
+      "Okno zmian do decyzji: przy każdej pozycji zwijana sekcja „Diagnostyka” – wersje na urządzeniu i na koncie, urządzenie, które zapisało wersję z konta, liczby pozycji list i pozycje brakujące po każdej stronie, z kopiowaniem."
+    ],
+    "items_en": [
+      "Settings → Diagnostics: a diagnostic log that helps find out why list items disappear (to-do lists, shopping, “Work time” / “Free time”, “Weekdays” / “Weekend”) when using several devices. It records every disappearing item with its cause (change on this device, account version and the device that wrote it, list settlement, undo), sending a version with fewer items, and conflicts. The log stays on the device; it can be copied or saved to a file.",
+      "Changes to decide window: each entry has a collapsible “Diagnostics” section – device and account versions, the device that wrote the account version, list item counts and items missing on each side, with copying."
+    ]
+  },
+  {
     "version": "0.2.42",
     "date": "2026-12-03",
     "items": [
