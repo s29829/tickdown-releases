@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.49 – 2026-12-04
+
+- Pliki: zaznaczanie kilku kafelków „Plik” (⌘ / Shift + kliknięcie) i menu dla zaznaczonych – przenieś, kopiuj, okno „Pliki”, nauka z AI, do Kosza.
+- Menu kafelka: nowe podmenu „Przenieś do” i „Kopiuj do” (przestrzenie i foldery, „Więcej…” – okno wyboru); okno „Pliki” – przycisk „Kopiuj do…”.
+- Folder: grupa 1×1 wygląda jak ikonka folderu z liczbą elementów i szybkim wyborem koloru.
+- Ustawienia konta → Zużycie: czytelniejsze paski (wartości równo z nazwami, limity bez paska w osobnej grupie) i nowa kolumna „Kopie, historia i zapis” – wszystkie limity typu konta są teraz widoczne.
+- Nauka z AI z plików PDF: zamiast ogólnego „Nie udało się wygenerować paczki” aplikacja pokazuje powód od dostawcy modelu oraz osobne komunikaty dla nieprzyjętego pliku i za dużego materiału.
+
 ## 0.2.48 – 2026-12-04
 
 - Kliknięcie nazwy konta w panelu bocznym (na telefonie – Ustawienia → konto) otwiera Ustawienia konta. Kolejne konta są tam zakładkami na górze: kliknięcie przełącza konto, „＋ Dodaj konto” dodaje następne.

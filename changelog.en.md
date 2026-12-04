@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.49 – 2026-12-04
+
+- Files: select several File tiles (⌘ / Shift + click) and use a menu for the selection – move, copy, the Files window, learning with AI, Trash.
+- Tile menu: new “Move to” and “Copy to” submenus (spaces and folders, “More…” opens a picker); the Files window gets a “Copy to…” button.
+- Folder: a 1×1 group looks like a folder icon with the item count and quick colour choice.
+- Account settings → Usage: clearer bars (values aligned with labels, limits without a bar in their own group) and a new “Backups, history and saving” column – every account-type limit is now visible.
+- Learning with AI from PDF files: instead of the generic “Could not generate the pack”, the app shows the model provider’s reason and separate messages for a rejected file and for material that is too large.
+
 ## 0.2.48 – 2026-12-04
 
 - Clicking the account name in the sidebar (on a phone – Settings → account) opens Account settings. Further accounts are tabs at the top: a click switches the account, “＋ Add account” adds another one.

@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.49",
+    "date": "2026-12-04",
+    "items": [
+      "Pliki: zaznaczanie kilku kafelków „Plik” (⌘ / Shift + kliknięcie) i menu dla zaznaczonych – przenieś, kopiuj, okno „Pliki”, nauka z AI, do Kosza.",
+      "Menu kafelka: nowe podmenu „Przenieś do” i „Kopiuj do” (przestrzenie i foldery, „Więcej…” – okno wyboru); okno „Pliki” – przycisk „Kopiuj do…”.",
+      "Folder: grupa 1×1 wygląda jak ikonka folderu z liczbą elementów i szybkim wyborem koloru.",
+      "Ustawienia konta → Zużycie: czytelniejsze paski (wartości równo z nazwami, limity bez paska w osobnej grupie) i nowa kolumna „Kopie, historia i zapis” – wszystkie limity typu konta są teraz widoczne.",
+      "Nauka z AI z plików PDF: zamiast ogólnego „Nie udało się wygenerować paczki” aplikacja pokazuje powód od dostawcy modelu oraz osobne komunikaty dla nieprzyjętego pliku i za dużego materiału."
+    ],
+    "items_en": [
+      "Files: select several File tiles (⌘ / Shift + click) and use a menu for the selection – move, copy, the Files window, learning with AI, Trash.",
+      "Tile menu: new “Move to” and “Copy to” submenus (spaces and folders, “More…” opens a picker); the Files window gets a “Copy to…” button.",
+      "Folder: a 1×1 group looks like a folder icon with the item count and quick colour choice.",
+      "Account settings → Usage: clearer bars (values aligned with labels, limits without a bar in their own group) and a new “Backups, history and saving” column – every account-type limit is now visible.",
+      "Learning with AI from PDF files: instead of the generic “Could not generate the pack”, the app shows the model provider’s reason and separate messages for a rejected file and for material that is too large."
+    ]
+  },
+  {
     "version": "0.2.48",
     "date": "2026-12-04",
     "items": [
