@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.47",
+    "date": "2026-12-04",
+    "items": [
+      "Wersję web możesz zainstalować jako aplikację: Ustawienia → Ogólne → „Zainstaluj aplikację” (na telefonie – Ustawienia w menu na dole). TickDown otwiera się wtedy we własnym oknie z ikoną na ekranie głównym albo w Docku, bez paska adresu, także bez internetu. Na iPhonie i iPadzie aplikacja podpowiada: Udostępnij → „Do ekranu początkowego”; w Safari na Macu: Plik → „Dodaj do Docka”.",
+      "Zainstalowana aplikacja aktualizuje się sama, tak jak strona – nowa wersja pobiera się w tle, a dymek proponuje odświeżenie.",
+      "Pasek systemu na telefonie przyjmuje kolor tła wybranego motywu.",
+      "Poprawka: na telefonie pozycje w arkuszu ustawień (Ustawienia aplikacji, Ustawienia konta, Wyloguj) znów działają."
+    ],
+    "items_en": [
+      "You can install the web version as an app: Settings → General → “Install app” (on a phone – Settings in the bottom menu). TickDown then opens in its own window with an icon on the home screen or in the Dock, without an address bar, also offline. On iPhone and iPad the app shows how: Share → “Add to Home Screen”; in Safari on a Mac: File → “Add to Dock”.",
+      "The installed app updates itself, just like the website – a new version downloads in the background and a pop-up offers to reload.",
+      "The system bar on a phone takes the background colour of the chosen theme.",
+      "Fix: on a phone the items in the settings sheet (App settings, Account settings, Sign out) work again."
+    ]
+  },
+  {
     "version": "0.2.46",
     "date": "2026-12-04",
     "items": [

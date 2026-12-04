@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.47 – 2026-12-04
+
+- Wersję web możesz zainstalować jako aplikację: Ustawienia → Ogólne → „Zainstaluj aplikację” (na telefonie – Ustawienia w menu na dole). TickDown otwiera się wtedy we własnym oknie z ikoną na ekranie głównym albo w Docku, bez paska adresu, także bez internetu. Na iPhonie i iPadzie aplikacja podpowiada: Udostępnij → „Do ekranu początkowego”; w Safari na Macu: Plik → „Dodaj do Docka”.
+- Zainstalowana aplikacja aktualizuje się sama, tak jak strona – nowa wersja pobiera się w tle, a dymek proponuje odświeżenie.
+- Pasek systemu na telefonie przyjmuje kolor tła wybranego motywu.
+- Poprawka: na telefonie pozycje w arkuszu ustawień (Ustawienia aplikacji, Ustawienia konta, Wyloguj) znów działają.
+
 ## 0.2.46 – 2026-12-04
 
 - Praca bez internetu w wersji web: po pierwszym wejściu aplikacja zapisuje swoje pliki w przeglądarce i otwiera się bez sieci – także po zamknięciu przeglądarki i odświeżeniu strony. Możesz dalej pracować i uczyć się, a zmiany zostaną wysłane na konto po powrocie internetu.

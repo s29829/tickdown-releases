@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.47 – 2026-12-04
+
+- You can install the web version as an app: Settings → General → “Install app” (on a phone – Settings in the bottom menu). TickDown then opens in its own window with an icon on the home screen or in the Dock, without an address bar, also offline. On iPhone and iPad the app shows how: Share → “Add to Home Screen”; in Safari on a Mac: File → “Add to Dock”.
+- The installed app updates itself, just like the website – a new version downloads in the background and a pop-up offers to reload.
+- The system bar on a phone takes the background colour of the chosen theme.
+- Fix: on a phone the items in the settings sheet (App settings, Account settings, Sign out) work again.
+
 ## 0.2.46 – 2026-12-04
 
 - Offline work in the web version: after the first visit the app stores its files in the browser and opens without a network – also after closing the browser and reloading the page. You can keep working and learning, and changes are sent to the account when the internet is back.
