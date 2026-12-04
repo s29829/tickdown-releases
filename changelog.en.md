@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.46 – 2026-12-04
+
+- Offline work in the web version: after the first visit the app stores its files in the browser and opens without a network – also after closing the browser and reloading the page. You can keep working and learning, and changes are sent to the account when the internet is back.
+- A new app version on the server installs in the background – a “new version” pop-up offers to reload.
+- The status bar shows the connection state: “Offline”, the number of changes waiting to be sent, or sending; on a phone – a small pill above the bottom menu.
+- Learning on two devices (e.g. a phone and a computer without internet) no longer loses progress: completed sessions, scores, rounds and test attempts from both devices merge after syncing, and an ongoing lesson doesn't get mixed with the other one.
+- PDF and Office previews, saving recordings as MP3 and the built-in courses also work offline.
+
 ## 0.2.45 – 2026-12-03
 
 - Voice note – a new tile in the “Notebooks” tab of the “Add new” window and in the palette: short recordings from the microphone in one box. Record with the red button on the tile, play back, rename (click the name), delete and download as an audio file – in the recorded format (M4A / WebM), MP3 or WAV. A new recording gets the date and time in its name.

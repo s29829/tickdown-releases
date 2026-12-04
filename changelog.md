@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.46 – 2026-12-04
+
+- Praca bez internetu w wersji web: po pierwszym wejściu aplikacja zapisuje swoje pliki w przeglądarce i otwiera się bez sieci – także po zamknięciu przeglądarki i odświeżeniu strony. Możesz dalej pracować i uczyć się, a zmiany zostaną wysłane na konto po powrocie internetu.
+- Nowa wersja aplikacji na serwerze instaluje się w tle – dymek „Jest nowa wersja” proponuje odświeżenie.
+- Pasek statusu pokazuje stan połączenia: „Offline”, liczbę zmian czekających na wysłanie albo wysyłanie; na telefonie – mała plakietka nad menu na dole.
+- Nauka na dwóch urządzeniach (np. telefon i komputer bez internetu) nie gubi już postępu: ukończone sesje, wyniki, rundy i podejścia do testów z obu urządzeń łączą się po synchronizacji, a trwająca lekcja nie miesza się z drugą.
+- Podglądy PDF i dokumentów Office, zapis nagrań do MP3 oraz wbudowane kursy działają także bez sieci.
+
 ## 0.2.45 – 2026-12-03
 
 - Notatka głosowa – nowy kafelek w zakładce „Notatniki” okna „Dodaj nowy” i w palecie: krótkie nagrania z mikrofonu w jednym boxie. Nagrywasz czerwonym przyciskiem na kafelku, odsłuchujesz, zmieniasz nazwę (kliknięcie w nazwę), usuwasz i pobierasz jako plik audio – w formacie nagrania (M4A / WebM), MP3 albo WAV. Nowe nagranie dostaje w nazwie datę i godzinę.
