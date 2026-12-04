@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.2.48 – 2026-12-04
+
+- Kliknięcie nazwy konta w panelu bocznym (na telefonie – Ustawienia → konto) otwiera Ustawienia konta. Kolejne konta są tam zakładkami na górze: kliknięcie przełącza konto, „＋ Dodaj konto” dodaje następne.
+- W Ustawieniach konta nowe kategorie: „Wyloguj” oraz „Ekran główny” – tu wybierasz, czy przycisk „Ekran główny” pokazuje wszystkie przestrzenie, czy od razu wybraną. Ekran główny domyślnie pokazuje kafelki wszystkich przestrzeni.
+- Na telefonie ekran główny ma dwa widoki: małe kafelki (domyślnie) i lista.
+- Na telefonie obok nazwy przestrzeni u góry jest ikonka palety – zmiana wyglądu przestrzeni (styl, motyw, czcionka).
+- Kalendarz na telefonie zajmuje cały ekran, bez opisu i ramki; przestrzenie wybierasz w jednym wierszu ikon zamiast kilku linii.
+- Nauka na telefonie: okno lekcji na cały ekran, a na dole menu nauki – postęp lekcji, powrót do aplikacji, ustawienia, „Później”, „Pomiń” i „Dalej”. Poprawka nieczytelnego, pionowego tekstu w trakcie lekcji.
+
 ## 0.2.47 – 2026-12-04
 
 - Wersję web możesz zainstalować jako aplikację: Ustawienia → Ogólne → „Zainstaluj aplikację” (na telefonie – Ustawienia w menu na dole). TickDown otwiera się wtedy we własnym oknie z ikoną na ekranie głównym albo w Docku, bez paska adresu, także bez internetu. Na iPhonie i iPadzie aplikacja podpowiada: Udostępnij → „Do ekranu początkowego”; w Safari na Macu: Plik → „Dodaj do Docka”.

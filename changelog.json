@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.2.48",
+    "date": "2026-12-04",
+    "items": [
+      "Kliknięcie nazwy konta w panelu bocznym (na telefonie – Ustawienia → konto) otwiera Ustawienia konta. Kolejne konta są tam zakładkami na górze: kliknięcie przełącza konto, „＋ Dodaj konto” dodaje następne.",
+      "W Ustawieniach konta nowe kategorie: „Wyloguj” oraz „Ekran główny” – tu wybierasz, czy przycisk „Ekran główny” pokazuje wszystkie przestrzenie, czy od razu wybraną. Ekran główny domyślnie pokazuje kafelki wszystkich przestrzeni.",
+      "Na telefonie ekran główny ma dwa widoki: małe kafelki (domyślnie) i lista.",
+      "Na telefonie obok nazwy przestrzeni u góry jest ikonka palety – zmiana wyglądu przestrzeni (styl, motyw, czcionka).",
+      "Kalendarz na telefonie zajmuje cały ekran, bez opisu i ramki; przestrzenie wybierasz w jednym wierszu ikon zamiast kilku linii.",
+      "Nauka na telefonie: okno lekcji na cały ekran, a na dole menu nauki – postęp lekcji, powrót do aplikacji, ustawienia, „Później”, „Pomiń” i „Dalej”. Poprawka nieczytelnego, pionowego tekstu w trakcie lekcji."
+    ],
+    "items_en": [
+      "Clicking the account name in the sidebar (on a phone – Settings → account) opens Account settings. Further accounts are tabs at the top: a click switches the account, “＋ Add account” adds another one.",
+      "New categories in Account settings: “Sign out” and “Home screen” – choose whether the “Home” button shows all spaces or the chosen space straight away. By default Home shows tiles of all spaces.",
+      "On a phone Home has two views: small tiles (default) and a list.",
+      "On a phone there is a palette icon next to the space name at the top – change the space’s look (style, theme, font).",
+      "The calendar on a phone fills the whole screen, without the description and frame; spaces are picked in a single row of icons instead of several lines.",
+      "Learning on a phone: the lesson window fills the screen, with a learning menu at the bottom – lesson progress, back to the app, settings, “Later”, “Skip” and “Next”. Fixed unreadable vertical text during a lesson."
+    ]
+  },
+  {
     "version": "0.2.47",
     "date": "2026-12-04",
     "items": [

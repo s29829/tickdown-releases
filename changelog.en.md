@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.2.48 – 2026-12-04
+
+- Clicking the account name in the sidebar (on a phone – Settings → account) opens Account settings. Further accounts are tabs at the top: a click switches the account, “＋ Add account” adds another one.
+- New categories in Account settings: “Sign out” and “Home screen” – choose whether the “Home” button shows all spaces or the chosen space straight away. By default Home shows tiles of all spaces.
+- On a phone Home has two views: small tiles (default) and a list.
+- On a phone there is a palette icon next to the space name at the top – change the space’s look (style, theme, font).
+- The calendar on a phone fills the whole screen, without the description and frame; spaces are picked in a single row of icons instead of several lines.
+- Learning on a phone: the lesson window fills the screen, with a learning menu at the bottom – lesson progress, back to the app, settings, “Later”, “Skip” and “Next”. Fixed unreadable vertical text during a lesson.
+
 ## 0.2.47 – 2026-12-04
 
 - You can install the web version as an app: Settings → General → “Install app” (on a phone – Settings in the bottom menu). TickDown then opens in its own window with an icon on the home screen or in the Dock, without an address bar, also offline. On iPhone and iPad the app shows how: Share → “Add to Home Screen”; in Safari on a Mac: File → “Add to Dock”.
