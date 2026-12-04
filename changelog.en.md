@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.50 – 2026-12-04
+
+- Learning with AI from files: fixed generating from larger files (e.g. a lecture PDF) – the server rejected material longer than about fifteen thousand characters.
+- Clearer generation errors: material too large, no network or the server’s response code instead of the generic “Could not generate the pack”.
+
 ## 0.2.49 – 2026-12-04
 
 - Files: select several File tiles (⌘ / Shift + click) and use a menu for the selection – move, copy, the Files window, learning with AI, Trash.

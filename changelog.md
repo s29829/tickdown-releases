@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.50 – 2026-12-04
+
+- Nauka z AI z plików: naprawione generowanie z większych plików (np. PDF z wykładem) – serwer odrzucał materiał dłuższy niż kilkanaście tysięcy znaków.
+- Czytelniejsze komunikaty błędów generowania: za duży materiał, brak sieci albo numer odpowiedzi serwera zamiast ogólnego „Nie udało się wygenerować paczki”.
+
 ## 0.2.49 – 2026-12-04
 
 - Pliki: zaznaczanie kilku kafelków „Plik” (⌘ / Shift + kliknięcie) i menu dla zaznaczonych – przenieś, kopiuj, okno „Pliki”, nauka z AI, do Kosza.
