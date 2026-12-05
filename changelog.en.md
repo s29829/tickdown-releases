@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.52 – 2026-12-05
+
+- Learn space: a new “Learn” button in the sidebar below “Notes”. Add learning modules and groups of modules on its board; above the board you see the learning modules from all other spaces – click one to open it in its space. The button can be hidden in Settings → General.
+- To-do lists – archive: the down arrow next to an item moves it (with its sub-items) to a collapsible “Archive” below the list. From the archive you can restore or delete an item, turn the whole archive into a new list or delete everything at once. Archived items don’t count towards the list progress.
+- Wider space tabs and more room between the tabs and the tiles / list switch.
+
 ## 0.2.51 – 2026-12-05
 
 - Space as a list: a tiles / list switch next to the tab bar. The list shows a tree (folders expand with an arrow), sorts by custom order, name, type or content, and each row has the box colour, the palette icon and the same icons as the tile (settings, history, Trash).

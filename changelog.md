@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.52 – 2026-12-05
+
+- Przestrzeń Nauka: nowy przycisk „Nauka” w panelu bocznym pod „Notes”. Na jej tablicy dodajesz moduły nauki i grupy z modułami, a nad tablicą widać moduły nauki ze wszystkich pozostałych przestrzeni – kliknięcie otwiera moduł w jego przestrzeni. Przycisk można ukryć w Ustawieniach → Ogólne.
+- Listy do zrobienia – archiwum: strzałka w dół przy pozycji odkłada ją (z podpunktami) do zwijanego „Archiwum” pod listą. Z archiwum pozycję można przywrócić, usunąć, utworzyć z całego archiwum nową listę albo usunąć wszystko naraz. Pozycje w archiwum nie liczą się do postępu listy.
+- Szersze zakładki przestrzeni i więcej miejsca między zakładkami a przełącznikiem kafelki / lista.
+
 ## 0.2.51 – 2026-12-05
 
 - Przestrzeń jako lista: przełącznik kafelki / lista za paskiem zakładek. Lista pokazuje drzewo (foldery rozwijane strzałką), sortuje po własnej kolejności, nazwie, typie albo zawartości, a każdy wiersz ma kolor boxu, ikonkę palety i te same ikonki co kafelek (ustawienia, historia, Kosz).

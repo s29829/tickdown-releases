@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.52",
+    "date": "2026-12-05",
+    "items": [
+      "Przestrzeń Nauka: nowy przycisk „Nauka” w panelu bocznym pod „Notes”. Na jej tablicy dodajesz moduły nauki i grupy z modułami, a nad tablicą widać moduły nauki ze wszystkich pozostałych przestrzeni – kliknięcie otwiera moduł w jego przestrzeni. Przycisk można ukryć w Ustawieniach → Ogólne.",
+      "Listy do zrobienia – archiwum: strzałka w dół przy pozycji odkłada ją (z podpunktami) do zwijanego „Archiwum” pod listą. Z archiwum pozycję można przywrócić, usunąć, utworzyć z całego archiwum nową listę albo usunąć wszystko naraz. Pozycje w archiwum nie liczą się do postępu listy.",
+      "Szersze zakładki przestrzeni i więcej miejsca między zakładkami a przełącznikiem kafelki / lista."
+    ],
+    "items_en": [
+      "Learn space: a new “Learn” button in the sidebar below “Notes”. Add learning modules and groups of modules on its board; above the board you see the learning modules from all other spaces – click one to open it in its space. The button can be hidden in Settings → General.",
+      "To-do lists – archive: the down arrow next to an item moves it (with its sub-items) to a collapsible “Archive” below the list. From the archive you can restore or delete an item, turn the whole archive into a new list or delete everything at once. Archived items don’t count towards the list progress.",
+      "Wider space tabs and more room between the tabs and the tiles / list switch."
+    ]
+  },
+  {
     "version": "0.2.51",
     "date": "2026-12-05",
     "items": [
