@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.51 – 2026-12-05
+
+- Space as a list: a tiles / list switch next to the tab bar. The list shows a tree (folders expand with an arrow), sorts by custom order, name, type or content, and each row has the box colour, the palette icon and the same icons as the tile (settings, history, Trash).
+- List: drag rows to reorder, drop into a folder or pull items out of a subfolder one level up – also onto the path above the board and the sidebar.
+- Dominant colour on tiles: a strip in the box colour, placed according to the space style (left, top or right).
+- 1×1 folder: name at the top left, folder tab on the right, room for colours at the bottom. A new group starts as a 1×1 folder, a group of several dropped files as 2×1.
+- Files: the tile appears right after dropping, with an upload progress bar, a “Waiting to upload” note and a “Retry” button when the upload fails; a group shows the progress of the files inside.
+- Files: sharper thumbnails matched to the tile size and proportions; when there is no good thumbnail – a file type icon. Choose thumbnail or icon per tile, per space or for the whole app. A tooltip with the full file name.
+- Account settings → Usage: today’s “Learn with AI” requests and the daily limit.
+
 ## 0.2.50 – 2026-12-04
 
 - Learning with AI from files: fixed generating from larger files (e.g. a lecture PDF) – the server rejected material longer than about fifteen thousand characters.

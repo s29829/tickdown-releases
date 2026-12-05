@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.51 – 2026-12-05
+
+- Przestrzeń jako lista: przełącznik kafelki / lista za paskiem zakładek. Lista pokazuje drzewo (foldery rozwijane strzałką), sortuje po własnej kolejności, nazwie, typie albo zawartości, a każdy wiersz ma kolor boxu, ikonkę palety i te same ikonki co kafelek (ustawienia, historia, Kosz).
+- Lista: przeciąganie wierszy – zmiana kolejności, wrzucanie do folderu, wyciąganie z podfolderu poziom wyżej, także na ścieżkę nad tablicą i do panelu bocznego.
+- Kolor dominujący widoczny na kafelkach: pasek w kolorze boxu, ułożony zależnie od stylu przestrzeni (z lewej, u góry albo z prawej).
+- Folder 1×1: nazwa u góry z lewej, zakładka folderu z prawej, miejsce na kolory na dole. Nowa grupa powstaje jako folder 1×1, grupa z kilku przeciągniętych plików – 2×1.
+- Pliki: kafelek pojawia się od razu po przeciągnięciu, z paskiem postępu wysyłki, informacją „Czeka na wysłanie” i przyciskiem „Ponów”, gdy wysyłka się nie uda; grupa pokazuje postęp plików w środku.
+- Pliki: ostrzejsze miniatury dopasowane do wielkości i proporcji kafelka; gdy dobrej miniatury nie ma – ikona rodzaju pliku. Do wyboru miniatura albo ikona – dla kafelka, przestrzeni albo całej aplikacji. Dymek z pełną nazwą pliku.
+- Ustawienia konta → Zużycie: liczba dzisiejszych zapytań „Nauka z AI” i dzienny limit.
+
 ## 0.2.50 – 2026-12-04
 
 - Nauka z AI z plików: naprawione generowanie z większych plików (np. PDF z wykładem) – serwer odrzucał materiał dłuższy niż kilkanaście tysięcy znaków.
