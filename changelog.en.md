@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.53 – 2026-12-06
+
+- New “Table” tile (Notebooks): columns and rows edited right on the tile, drag rows and columns, sorting and swapping columns with rows. A totals row calculates the sum, average, minimum, maximum, median or count. Import and export: CSV, TSV, JSON, Markdown, HTML and Excel (import also ODS); paste a range from a spreadsheet straight into the cells.
+- Phone: tap the space icon or name at the top to open a list of spaces and switch quickly – as a list with icons and names or as board thumbnails.
+- Phone: at the end of the space header there is a tiles / list switch (the list view now works on the phone too) and a “Files” icon that opens the files window.
+- Every space always keeps one empty row with “+ Add new” below the last tile – also with many tiles on a computer.
+- Fix: with many tabs the tab bar no longer overlaps the tiles / list switch and the mini window switch.
+
 ## 0.2.52 – 2026-12-05
 
 - Learn space: a new “Learn” button in the sidebar below “Notes”. Add learning modules and groups of modules on its board; above the board you see the learning modules from all other spaces – click one to open it in its space. The button can be hidden in Settings → General.

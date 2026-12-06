@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.53",
+    "date": "2026-12-06",
+    "items": [
+      "Nowy kafelek „Tabela” (Notatniki): kolumny i wiersze edytowane wprost na kafelku, przeciąganie wierszy i kolumn, sortowanie i zamiana kolumn z wierszami. Wiersz podsumowania liczy sumę, średnią, minimum, maksimum, medianę albo liczbę wartości. Import i eksport: CSV, TSV, JSON, Markdown, HTML i Excel (import także ODS); wklejanie fragmentu arkusza wprost do komórek.",
+      "Telefon: dotknięcie ikony lub nazwy przestrzeni u góry otwiera listę przestrzeni do szybkiego przełączenia – jako lista z ikonami i nazwami albo jako miniatury tablic.",
+      "Telefon: na końcu nagłówka przestrzeni przełącznik kafelki / lista (widok listy działa teraz także na telefonie) i ikonka „Pliki”, która otwiera okno z plikami.",
+      "Na każdej przestrzeni pod ostatnim kafelkiem zawsze zostaje jeden pusty wiersz z „+ Dodaj nowy” – także przy wielu kafelkach na komputerze.",
+      "Poprawka: przy wielu zakładkach pasek zakładek nie nachodzi już na przełącznik kafelki / lista i przełącznik okna mini."
+    ],
+    "items_en": [
+      "New “Table” tile (Notebooks): columns and rows edited right on the tile, drag rows and columns, sorting and swapping columns with rows. A totals row calculates the sum, average, minimum, maximum, median or count. Import and export: CSV, TSV, JSON, Markdown, HTML and Excel (import also ODS); paste a range from a spreadsheet straight into the cells.",
+      "Phone: tap the space icon or name at the top to open a list of spaces and switch quickly – as a list with icons and names or as board thumbnails.",
+      "Phone: at the end of the space header there is a tiles / list switch (the list view now works on the phone too) and a “Files” icon that opens the files window.",
+      "Every space always keeps one empty row with “+ Add new” below the last tile – also with many tiles on a computer.",
+      "Fix: with many tabs the tab bar no longer overlaps the tiles / list switch and the mini window switch."
+    ]
+  },
+  {
     "version": "0.2.52",
     "date": "2026-12-05",
     "items": [

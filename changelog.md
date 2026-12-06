@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.53 – 2026-12-06
+
+- Nowy kafelek „Tabela” (Notatniki): kolumny i wiersze edytowane wprost na kafelku, przeciąganie wierszy i kolumn, sortowanie i zamiana kolumn z wierszami. Wiersz podsumowania liczy sumę, średnią, minimum, maksimum, medianę albo liczbę wartości. Import i eksport: CSV, TSV, JSON, Markdown, HTML i Excel (import także ODS); wklejanie fragmentu arkusza wprost do komórek.
+- Telefon: dotknięcie ikony lub nazwy przestrzeni u góry otwiera listę przestrzeni do szybkiego przełączenia – jako lista z ikonami i nazwami albo jako miniatury tablic.
+- Telefon: na końcu nagłówka przestrzeni przełącznik kafelki / lista (widok listy działa teraz także na telefonie) i ikonka „Pliki”, która otwiera okno z plikami.
+- Na każdej przestrzeni pod ostatnim kafelkiem zawsze zostaje jeden pusty wiersz z „+ Dodaj nowy” – także przy wielu kafelkach na komputerze.
+- Poprawka: przy wielu zakładkach pasek zakładek nie nachodzi już na przełącznik kafelki / lista i przełącznik okna mini.
+
 ## 0.2.52 – 2026-12-05
 
 - Przestrzeń Nauka: nowy przycisk „Nauka” w panelu bocznym pod „Notes”. Na jej tablicy dodajesz moduły nauki i grupy z modułami, a nad tablicą widać moduły nauki ze wszystkich pozostałych przestrzeni – kliknięcie otwiera moduł w jego przestrzeni. Przycisk można ukryć w Ustawieniach → Ogólne.
