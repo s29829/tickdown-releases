@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.54 – 2026-12-06
+
+- Nowy kafelek „Studia” (liczniki): plan zajęć studiów stacjonarnych i zaocznych. Zajęcia z godzinami, salą i prowadzącym, powtarzane co tydzień (lub co 2–4 tygodnie) w wybrane dni między datami albo w wybrane weekendy zjazdów. Egzaminy i kolokwia jako osobne terminy albo jako oznaczenie konkretnych zajęć.
+- Kafelek „Studia” w czasie zajęć: 1×1 – bieżące zajęcia z odliczaniem do końca albo godzinami (zamiana po najechaniu lub w ustawieniach), 2×1 – bieżące i kolejne zajęcia, 2×2 – plan dnia albo bieżące zajęcia z listą do zrobienia, 4×2 – tydzień zajęć i listy „Studia” / „Poza studiami”. Poza dniem zajęć – data albo czas do najbliższych zajęć; na 2×2 i 4×2 także czas do najbliższego egzaminu lub kolokwium.
+- Zajęcia, egzaminy i kolokwia mogą pojawiać się w kalendarzu przestrzeni – wybór przy dodawaniu kafelka i później w jego ustawieniach. Nowa przestrzeń z zestawów „Nauka” (uczeń, student, egzaminy, języki) dostaje od razu kafelek studiów z kalendarzem.
+- Powiadomienia o początku zajęć, przerwie i końcu dnia zajęć.
+
 ## 0.2.53 – 2026-12-06
 
 - Nowy kafelek „Tabela” (Notatniki): kolumny i wiersze edytowane wprost na kafelku, przeciąganie wierszy i kolumn, sortowanie i zamiana kolumn z wierszami. Wiersz podsumowania liczy sumę, średnią, minimum, maksimum, medianę albo liczbę wartości. Import i eksport: CSV, TSV, JSON, Markdown, HTML i Excel (import także ODS); wklejanie fragmentu arkusza wprost do komórek.

@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.54 – 2026-12-06
+
+- New “Studies” tile (counters): a class timetable for full-time and part-time studies. Classes with hours, room and teacher, repeated weekly (or every 2–4 weeks) on chosen days between dates, or on chosen session weekends. Exams and tests as separate dates or as a mark on specific classes.
+- “Studies” tile during classes: 1×1 – the current class with a countdown to its end or its hours (swap on hover or in settings), 2×1 – the current and next classes, 2×2 – today's plan or the current class with a to-do list, 4×2 – the week of classes and “Studies” / “Outside studies” lists. On days without classes – the date of or time until the next class; on 2×2 and 4×2 also the time until the next exam or test.
+- Classes, exams and tests can appear in the space calendar – choose when adding the tile and later in its settings. A new space from the “Learning” sets (pupil, student, exams, languages) gets a studies tile with a calendar right away.
+- Notifications when classes start, at breaks and when the class day ends.
+
 ## 0.2.53 – 2026-12-06
 
 - New “Table” tile (Notebooks): columns and rows edited right on the tile, drag rows and columns, sorting and swapping columns with rows. A totals row calculates the sum, average, minimum, maximum, median or count. Import and export: CSV, TSV, JSON, Markdown, HTML and Excel (import also ODS); paste a range from a spreadsheet straight into the cells.
