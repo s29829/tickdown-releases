@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.56 – 2026-12-06
+
+- “Studies” 4×2 tile: the class schedule shows only the days that matter – weekdays for full-time studies (Mon–Fri, Saturday and Sunday only when they have classes), the session weekend for part-time studies (Friday only when it has classes).
+- A “Week / Day” switch above the schedule (“Weekend / Day” for part-time studies) – the single-day view shows classes with times, room and teacher. The tile remembers the choice; it is also in the plan window → General.
+- The ‹ › arrows go to the previous / next week, the nearest session weekend with classes (weekends without a session are skipped) or class day; clicking the date returns to today.
+
 ## 0.2.55 – 2026-12-06
 
 - Import and export of iCalendar (.ics) files for “Calendar” and “Studies” tiles: from the tile menu, the calendar settings and the studies plan window. Exporting a studies plan saves all classes (with rooms), tests and exams – ready to open in another calendar.

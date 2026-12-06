@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.56",
+    "date": "2026-12-06",
+    "items": [
+      "Kafelek „Studia” 4×2: plan zajęć pokazuje tylko potrzebne dni – przy studiach stacjonarnych dni tygodnia (pn–pt, sobota i niedziela tylko z zajęciami), przy niestacjonarnych weekend zjazdu (piątek tylko z zajęciami).",
+      "Nad planem przełącznik „Tydzień / Dzień” („Zjazd / Dzień” przy studiach niestacjonarnych) – widok jednego dnia pokazuje zajęcia z godzinami, salą i prowadzącym. Wybór zapamiętuje kafelek, jest też w oknie planu → Ogólne.",
+      "Strzałki ‹ › przechodzą do poprzedniego / następnego tygodnia, najbliższego zjazdu z zajęciami (weekendy bez zjazdu są pomijane) albo dnia z zajęciami; kliknięcie daty wraca do dziś."
+    ],
+    "items_en": [
+      "“Studies” 4×2 tile: the class schedule shows only the days that matter – weekdays for full-time studies (Mon–Fri, Saturday and Sunday only when they have classes), the session weekend for part-time studies (Friday only when it has classes).",
+      "A “Week / Day” switch above the schedule (“Weekend / Day” for part-time studies) – the single-day view shows classes with times, room and teacher. The tile remembers the choice; it is also in the plan window → General.",
+      "The ‹ › arrows go to the previous / next week, the nearest session weekend with classes (weekends without a session are skipped) or class day; clicking the date returns to today."
+    ]
+  },
+  {
     "version": "0.2.55",
     "date": "2026-12-06",
     "items": [

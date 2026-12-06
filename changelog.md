@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.56 – 2026-12-06
+
+- Kafelek „Studia” 4×2: plan zajęć pokazuje tylko potrzebne dni – przy studiach stacjonarnych dni tygodnia (pn–pt, sobota i niedziela tylko z zajęciami), przy niestacjonarnych weekend zjazdu (piątek tylko z zajęciami).
+- Nad planem przełącznik „Tydzień / Dzień” („Zjazd / Dzień” przy studiach niestacjonarnych) – widok jednego dnia pokazuje zajęcia z godzinami, salą i prowadzącym. Wybór zapamiętuje kafelek, jest też w oknie planu → Ogólne.
+- Strzałki ‹ › przechodzą do poprzedniego / następnego tygodnia, najbliższego zjazdu z zajęciami (weekendy bez zjazdu są pomijane) albo dnia z zajęciami; kliknięcie daty wraca do dziś.
+
 ## 0.2.55 – 2026-12-06
 
 - Import i eksport plików iCalendar (.ics) dla kafelków „Kalendarz” i „Studia”: w menu kafelka, w ustawieniach kalendarza i w oknie planu studiów. Eksport planu studiów zapisuje wszystkie zajęcia (z salą), kolokwia i egzaminy – do otwarcia w innym kalendarzu.
