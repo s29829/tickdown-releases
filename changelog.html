@@ -34,8 +34,23 @@
     <h1 data-en="Changelog">Historia zmian</h1>
     <p class="sub" data-en="New features and fixes in each version. Also as <a href=&quot;changelog.en.md&quot;>Markdown</a> and <a href=&quot;changelog.json&quot;>JSON</a>.">
       Nowe funkcje i poprawki w kolejnych wersjach. Także jako <a href="changelog.md">Markdown</a> i <a href="changelog.json">JSON</a>.</p>
+    <article class="release" id="v0.2.55">
+      <div><h2>0.2.55</h2><time datetime="2026-12-06">2026-12-06</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.55">macOS ↓</a></div>
+      <ul class="cl-pl" lang="pl">
+        <li>Import i eksport plików iCalendar (.ics) dla kafelków „Kalendarz” i „Studia”: w menu kafelka, w ustawieniach kalendarza i w oknie planu studiów. Eksport planu studiów zapisuje wszystkie zajęcia (z salą), kolokwia i egzaminy – do otwarcia w innym kalendarzu.</li>
+        <li>Import planu z uczelni: z nazw wydarzeń rozpoznawane są przedmiot, rodzaj zajęć (wykład, ćwiczenia, lektorat…) i sala, a zajęcia układają się same w zjazdy weekendowe albo zajęcia co tydzień (brakujące terminy jako odwołane). Egzaminy i kolokwia trafiają do planu jako osobne terminy albo oznaczenie zajęć.</li>
+        <li>Przed importem: zmiana nazw przedmiotów, scalanie podobnych nazw (podpowiedzi przy literówkach i innym zapisie), pomijanie wybranych, a także sprawdzenie pliku – powtórzone, minione i nakładające się wydarzenia, wydarzenia bez nazwy i inne uwagi. Podgląd pokazuje plan, który powstanie.</li>
+        <li>Plik .ics przeciągnięty na tablicę otwiera okno importu – do nowego lub istniejącego kalendarza albo planu studiów, a jako jedna z opcji: dodanie jako zwykły plik.</li>
+      </ul>
+      <ul class="cl-en" lang="en">
+        <li>Import and export of iCalendar (.ics) files for “Calendar” and “Studies” tiles: from the tile menu, the calendar settings and the studies plan window. Exporting a studies plan saves all classes (with rooms), tests and exams – ready to open in another calendar.</li>
+        <li>Importing a university timetable: the subject, class type (lecture, exercises, language class…) and room are recognised from event names, and classes are arranged automatically into session weekends or weekly classes (missing dates as cancelled). Exams and tests go into the plan as separate dates or as a mark on classes.</li>
+        <li>Before importing: rename subjects, merge similar names (suggestions for typos and different spellings), skip selected ones, and check the file – repeated, past and overlapping events, events without a name and other notes. A preview shows the plan that will be created.</li>
+        <li>An .ics file dragged onto the board opens the import window – into a new or existing calendar or studies plan, with adding it as a plain file as one of the options.</li>
+      </ul>
+    </article>
     <article class="release" id="v0.2.54">
-      <div><h2>0.2.54</h2><time datetime="2026-12-06">2026-12-06</time></div>
+      <div><h2>0.2.54</h2><time datetime="2026-12-06">2026-12-06</time><a class="badge ok" href="https://github.com/s29829/tickdown-releases/releases/tag/v0.2.54">macOS ↓</a></div>
       <ul class="cl-pl" lang="pl">
         <li>Nowy kafelek „Studia” (liczniki): plan zajęć studiów stacjonarnych i zaocznych. Zajęcia z godzinami, salą i prowadzącym, powtarzane co tydzień (lub co 2–4 tygodnie) w wybrane dni między datami albo w wybrane weekendy zjazdów. Egzaminy i kolokwia jako osobne terminy albo jako oznaczenie konkretnych zajęć.</li>
         <li>Kafelek „Studia” w czasie zajęć: 1×1 – bieżące zajęcia z odliczaniem do końca albo godzinami (zamiana po najechaniu lub w ustawieniach), 2×1 – bieżące i kolejne zajęcia, 2×2 – plan dnia albo bieżące zajęcia z listą do zrobienia, 4×2 – tydzień zajęć i listy „Studia” / „Poza studiami”. Poza dniem zajęć – data albo czas do najbliższych zajęć; na 2×2 i 4×2 także czas do najbliższego egzaminu lub kolokwium.</li>

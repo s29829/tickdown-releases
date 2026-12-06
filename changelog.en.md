@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.55 – 2026-12-06
+
+- Import and export of iCalendar (.ics) files for “Calendar” and “Studies” tiles: from the tile menu, the calendar settings and the studies plan window. Exporting a studies plan saves all classes (with rooms), tests and exams – ready to open in another calendar.
+- Importing a university timetable: the subject, class type (lecture, exercises, language class…) and room are recognised from event names, and classes are arranged automatically into session weekends or weekly classes (missing dates as cancelled). Exams and tests go into the plan as separate dates or as a mark on classes.
+- Before importing: rename subjects, merge similar names (suggestions for typos and different spellings), skip selected ones, and check the file – repeated, past and overlapping events, events without a name and other notes. A preview shows the plan that will be created.
+- An .ics file dragged onto the board opens the import window – into a new or existing calendar or studies plan, with adding it as a plain file as one of the options.
+
 ## 0.2.54 – 2026-12-06
 
 - New “Studies” tile (counters): a class timetable for full-time and part-time studies. Classes with hours, room and teacher, repeated weekly (or every 2–4 weeks) on chosen days between dates, or on chosen session weekends. Exams and tests as separate dates or as a mark on specific classes.

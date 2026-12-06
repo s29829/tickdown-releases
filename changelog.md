@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.55 – 2026-12-06
+
+- Import i eksport plików iCalendar (.ics) dla kafelków „Kalendarz” i „Studia”: w menu kafelka, w ustawieniach kalendarza i w oknie planu studiów. Eksport planu studiów zapisuje wszystkie zajęcia (z salą), kolokwia i egzaminy – do otwarcia w innym kalendarzu.
+- Import planu z uczelni: z nazw wydarzeń rozpoznawane są przedmiot, rodzaj zajęć (wykład, ćwiczenia, lektorat…) i sala, a zajęcia układają się same w zjazdy weekendowe albo zajęcia co tydzień (brakujące terminy jako odwołane). Egzaminy i kolokwia trafiają do planu jako osobne terminy albo oznaczenie zajęć.
+- Przed importem: zmiana nazw przedmiotów, scalanie podobnych nazw (podpowiedzi przy literówkach i innym zapisie), pomijanie wybranych, a także sprawdzenie pliku – powtórzone, minione i nakładające się wydarzenia, wydarzenia bez nazwy i inne uwagi. Podgląd pokazuje plan, który powstanie.
+- Plik .ics przeciągnięty na tablicę otwiera okno importu – do nowego lub istniejącego kalendarza albo planu studiów, a jako jedna z opcji: dodanie jako zwykły plik.
+
 ## 0.2.54 – 2026-12-06
 
 - Nowy kafelek „Studia” (liczniki): plan zajęć studiów stacjonarnych i zaocznych. Zajęcia z godzinami, salą i prowadzącym, powtarzane co tydzień (lub co 2–4 tygodnie) w wybrane dni między datami albo w wybrane weekendy zjazdów. Egzaminy i kolokwia jako osobne terminy albo jako oznaczenie konkretnych zajęć.

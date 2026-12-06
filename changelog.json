@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.55",
+    "date": "2026-12-06",
+    "items": [
+      "Import i eksport plików iCalendar (.ics) dla kafelków „Kalendarz” i „Studia”: w menu kafelka, w ustawieniach kalendarza i w oknie planu studiów. Eksport planu studiów zapisuje wszystkie zajęcia (z salą), kolokwia i egzaminy – do otwarcia w innym kalendarzu.",
+      "Import planu z uczelni: z nazw wydarzeń rozpoznawane są przedmiot, rodzaj zajęć (wykład, ćwiczenia, lektorat…) i sala, a zajęcia układają się same w zjazdy weekendowe albo zajęcia co tydzień (brakujące terminy jako odwołane). Egzaminy i kolokwia trafiają do planu jako osobne terminy albo oznaczenie zajęć.",
+      "Przed importem: zmiana nazw przedmiotów, scalanie podobnych nazw (podpowiedzi przy literówkach i innym zapisie), pomijanie wybranych, a także sprawdzenie pliku – powtórzone, minione i nakładające się wydarzenia, wydarzenia bez nazwy i inne uwagi. Podgląd pokazuje plan, który powstanie.",
+      "Plik .ics przeciągnięty na tablicę otwiera okno importu – do nowego lub istniejącego kalendarza albo planu studiów, a jako jedna z opcji: dodanie jako zwykły plik."
+    ],
+    "items_en": [
+      "Import and export of iCalendar (.ics) files for “Calendar” and “Studies” tiles: from the tile menu, the calendar settings and the studies plan window. Exporting a studies plan saves all classes (with rooms), tests and exams – ready to open in another calendar.",
+      "Importing a university timetable: the subject, class type (lecture, exercises, language class…) and room are recognised from event names, and classes are arranged automatically into session weekends or weekly classes (missing dates as cancelled). Exams and tests go into the plan as separate dates or as a mark on classes.",
+      "Before importing: rename subjects, merge similar names (suggestions for typos and different spellings), skip selected ones, and check the file – repeated, past and overlapping events, events without a name and other notes. A preview shows the plan that will be created.",
+      "An .ics file dragged onto the board opens the import window – into a new or existing calendar or studies plan, with adding it as a plain file as one of the options."
+    ]
+  },
+  {
     "version": "0.2.54",
     "date": "2026-12-06",
     "items": [
