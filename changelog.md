@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.58 – 2026-12-06
+
+- Studia: foldery przedmiotów powstają od razu po dodaniu kafelka (kreator, paleta, zestaw, import pliku .ics) – nie trzeba już zapisywać planu.
+- Okno planu studiów – nowa kategoria „Przedmioty”: wszystkie przedmioty i ich foldery w jednym miejscu. Dla każdego przedmiotu: folder tak / nie, stan folderu, Otwórz, Przywróć z Kosza albo Nowy folder; zbiorczo – wszystkie z folderem / bez folderu.
+- Foldery przedmiotów mogą leżeć na tablicy obok kafelka albo razem w jednym folderze „Przedmioty” – tablica zostaje uporządkowana.
+
 ## 0.2.57 – 2026-12-06
 
 - Plan studiów: każdy przedmiot ma własną ikonę i kolor – wspólne dla wszystkich zajęć o tej samej nazwie (np. wykład i ćwiczenia). Przy zapisie planu obok kafelka powstaje folder przedmiotu w jego ikonie i kolorze – na notatki, pliki i listy (można to wyłączyć w oknie planu → Ogólne).

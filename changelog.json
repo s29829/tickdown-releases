@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.58",
+    "date": "2026-12-06",
+    "items": [
+      "Studia: foldery przedmiotów powstają od razu po dodaniu kafelka (kreator, paleta, zestaw, import pliku .ics) – nie trzeba już zapisywać planu.",
+      "Okno planu studiów – nowa kategoria „Przedmioty”: wszystkie przedmioty i ich foldery w jednym miejscu. Dla każdego przedmiotu: folder tak / nie, stan folderu, Otwórz, Przywróć z Kosza albo Nowy folder; zbiorczo – wszystkie z folderem / bez folderu.",
+      "Foldery przedmiotów mogą leżeć na tablicy obok kafelka albo razem w jednym folderze „Przedmioty” – tablica zostaje uporządkowana."
+    ],
+    "items_en": [
+      "Studies: subject folders are created right after adding the tile (wizard, palette, starter set, .ics import) – no need to save the plan first.",
+      "Studies plan window – new “Subjects” category: all subjects and their folders in one place. For each subject: folder on / off, folder state, Open, Restore from Trash or New folder; in bulk – all with / without a folder.",
+      "Subject folders can sit on the board next to the tile or together in one “Subjects” folder – the board stays tidy."
+    ]
+  },
+  {
     "version": "0.2.57",
     "date": "2026-12-06",
     "items": [

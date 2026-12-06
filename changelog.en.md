@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.58 – 2026-12-06
+
+- Studies: subject folders are created right after adding the tile (wizard, palette, starter set, .ics import) – no need to save the plan first.
+- Studies plan window – new “Subjects” category: all subjects and their folders in one place. For each subject: folder on / off, folder state, Open, Restore from Trash or New folder; in bulk – all with / without a folder.
+- Subject folders can sit on the board next to the tile or together in one “Subjects” folder – the board stays tidy.
+
 ## 0.2.57 – 2026-12-06
 
 - Study plan: each subject has its own icon and colour – shared by all classes with the same name (e.g. a lecture and exercises). When the plan is saved, a subject folder in its icon and colour appears next to the tile – for notes, files and lists (you can turn this off in the plan window → General).
