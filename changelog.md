@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.59 – 2026-12-06
+
+- Nowy kafelek „Licznik zużycia”: ile czasu zostało (albo upłynęło) z okresu – tygodnia, miesiąca, 7 dni, sesji 5 h – liczonego od początku okresu albo od własnego momentu startu. Może liczyć dwa okresy naraz, np. sesję 5 h oraz tydzień. Na kafelku 1×1 i 2×2 krótszy okres jako pierścień, pasek, czas albo bateria, dłuższy – mniejsza informacja; na 2×1 i 1×2 oba obok siebie w różnych kolorach. Sesja kończy się powiadomieniem, „Nowa sesja” zaczyna ją od teraz.
+- Nowy kafelek „Przelicznik IP”: adres z maską → maska, adres sieci, broadcast, pierwszy i ostatni host, liczba hostów – dziesiętnie i binarnie. Podział na podsieci, VLSM, zakres → CIDR, IPv6 i ostrzeżenia o adresach, które mogą sprawiać kłopoty.
+- Kalkulator ma formę prostą: cyfry i cztery działania, większe przyciski, bez taśmy – przełącznik w polu wyniku.
+- Foldery z własną ikoną pokazują ją na środku folderu, a pod nią zawartość. Nowe ikony tematyczne (nauki ścisłe, humanistyczne, technika, biznes, sztuka, sport, życie codzienne) – w oknie grupy i przy przedmiotach studiów.
+
 ## 0.2.58 – 2026-12-06
 
 - Studia: foldery przedmiotów powstają od razu po dodaniu kafelka (kreator, paleta, zestaw, import pliku .ics) – nie trzeba już zapisywać planu.

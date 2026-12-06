@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.59 – 2026-12-06
+
+- A new “Usage meter” tile: how much time is left (or has elapsed) of a period – a week, a month, 7 days, a 5 h session – counted from the start of the period or from your own start moment. It can track two periods at once, e.g. a 5 h session and a week. On a 1×1 and 2×2 tile the shorter period is shown as a ring, bar, time or battery, the longer one as smaller info; on a 2×1 and 1×2 tile both side by side in different colours. A session ends with a notification, “New session” starts it from now.
+- A new “IP calculator” tile: an address with a mask → netmask, network address, broadcast, first and last host, host count – in decimal and binary. Subnetting, VLSM, range → CIDR, IPv6 and warnings about addresses that may cause trouble.
+- The calculator has a simple form: digits and four operations, bigger buttons, no tape – a switch in the result field.
+- Folders with their own icon show it in the middle of the folder, with the contents below. New topic icons (science, humanities, technology, business, arts, sport, everyday life) – in the group window and for study subjects.
+
 ## 0.2.58 – 2026-12-06
 
 - Studies: subject folders are created right after adding the tile (wizard, palette, starter set, .ics import) – no need to save the plan first.
