@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.57 – 2026-12-06
+
+- Plan studiów: każdy przedmiot ma własną ikonę i kolor – wspólne dla wszystkich zajęć o tej samej nazwie (np. wykład i ćwiczenia). Przy zapisie planu obok kafelka powstaje folder przedmiotu w jego ikonie i kolorze – na notatki, pliki i listy (można to wyłączyć w oknie planu → Ogólne).
+- Kalendarz na kafelku „Studia” pokazuje 5 godzin, resztę przewija się; raz na godzinę bieżąca godzina ustawia się na 1/3 wysokości. Nowa wielkość 4×4 – plan z około 10 godzinami w widoku, także poza dniem zajęć. Kafelek 2×2 ma nowy układ „kalendarz dnia”.
+- Za nazwą przedmiotu w kalendarzu: data egzaminu lub kolokwium, a gdy go nie ma – najbliższe wydarzenie z folderu przedmiotu, jego status, postęp list do zrobienia albo liczba elementów folderu.
+- Nowy kafelek „Status” (1×1, jak folder): ikona stanu – kliknięcie zmienia krok, kolor kafelka to ramka ikony. Zestawy: Światła (OK, uwaga, zagrożenie), Zatwierdzenie, Priorytet, Postęp i Etap pracy.
+
 ## 0.2.56 – 2026-12-06
 
 - Kafelek „Studia” 4×2: plan zajęć pokazuje tylko potrzebne dni – przy studiach stacjonarnych dni tygodnia (pn–pt, sobota i niedziela tylko z zajęciami), przy niestacjonarnych weekend zjazdu (piątek tylko z zajęciami).

@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.57 – 2026-12-06
+
+- Study plan: each subject has its own icon and colour – shared by all classes with the same name (e.g. a lecture and exercises). When the plan is saved, a subject folder in its icon and colour appears next to the tile – for notes, files and lists (you can turn this off in the plan window → General).
+- The calendar on the “Studies” tile shows 5 hours and scrolls for the rest; once an hour the current hour is placed at 1/3 of the height. A new 4×4 size – a schedule with about 10 hours in view, also outside class days. The 2×2 tile has a new “day calendar” layout.
+- After the subject name in the calendar: the date of an exam or test, and if there is none – the next event from the subject folder, its status, to-do list progress or the number of items in the folder.
+- A new “Status” tile (1×1, like a folder): a state icon – a click changes the step, the tile colour is the icon frame. Sets: Traffic light (OK, warning, danger), Approval, Priority, Progress and Work stage.
+
 ## 0.2.56 – 2026-12-06
 
 - “Studies” 4×2 tile: the class schedule shows only the days that matter – weekdays for full-time studies (Mon–Fri, Saturday and Sunday only when they have classes), the session weekend for part-time studies (Friday only when it has classes).
