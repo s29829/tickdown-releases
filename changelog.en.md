@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.62 – 2026-12-07
+
+- Table: double-clicking anywhere on the tile (cell, header, toolbar, border) opens the large table window – like other boxes with an editor.
+- Table: when you resize a column by hand, the columns to its right adjust to the box width so the whole table fits (on release – optimally, with the lowest rows).
+- Table: select multiple cells – by dragging, Shift + click or Shift + arrows; ⌘A (or the table corner) selects the whole table.
+- Table: ⌘C / ⌘X / ⌘V on selected cells – the copy pastes into Excel (cells) and into Word / e-mail (a bordered table); a grid from a spreadsheet pastes from the selection corner, a single value fills all selected cells. Delete clears the selected cells.
+
 ## 0.2.61 – 2026-12-07
 
 - Table: double-clicking the tile (also a cell) opens the larger edit window – right in the same cell.

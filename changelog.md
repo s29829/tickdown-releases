@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.62 – 2026-12-07
+
+- Tabela: dwuklik w dowolnym miejscu kafelka (komórka, nagłówek, pasek, ramka) otwiera duże okno tabeli – jak w innych boxach z edytorem.
+- Tabela: przy ręcznej zmianie szerokości kolumny kolumny po prawej dopasowują się do szerokości boxu, więc cała tabela się w nim mieści (po puszczeniu – optymalnie, z jak najniższymi wierszami).
+- Tabela: zaznaczanie wielu komórek – przeciągnięciem, Shift + kliknięciem albo Shift + strzałkami; ⌘A (albo róg tabeli) zaznacza całą tabelę.
+- Tabela: ⌘C / ⌘X / ⌘V na zaznaczonych komórkach – kopia wkleja się do Excela (komórki) i do Worda / e-maila (tabela z obramowaniem); wklejenie siatki z arkusza od rogu zaznaczenia, jedna wartość – do wszystkich zaznaczonych. Delete czyści zaznaczone komórki.
+
 ## 0.2.61 – 2026-12-07
 
 - Tabela: dwuklik w kafelek (także w komórkę) otwiera większe okno edycji – od razu w tej samej komórce.

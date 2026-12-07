@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.62",
+    "date": "2026-12-07",
+    "items": [
+      "Tabela: dwuklik w dowolnym miejscu kafelka (komórka, nagłówek, pasek, ramka) otwiera duże okno tabeli – jak w innych boxach z edytorem.",
+      "Tabela: przy ręcznej zmianie szerokości kolumny kolumny po prawej dopasowują się do szerokości boxu, więc cała tabela się w nim mieści (po puszczeniu – optymalnie, z jak najniższymi wierszami).",
+      "Tabela: zaznaczanie wielu komórek – przeciągnięciem, Shift + kliknięciem albo Shift + strzałkami; ⌘A (albo róg tabeli) zaznacza całą tabelę.",
+      "Tabela: ⌘C / ⌘X / ⌘V na zaznaczonych komórkach – kopia wkleja się do Excela (komórki) i do Worda / e-maila (tabela z obramowaniem); wklejenie siatki z arkusza od rogu zaznaczenia, jedna wartość – do wszystkich zaznaczonych. Delete czyści zaznaczone komórki."
+    ],
+    "items_en": [
+      "Table: double-clicking anywhere on the tile (cell, header, toolbar, border) opens the large table window – like other boxes with an editor.",
+      "Table: when you resize a column by hand, the columns to its right adjust to the box width so the whole table fits (on release – optimally, with the lowest rows).",
+      "Table: select multiple cells – by dragging, Shift + click or Shift + arrows; ⌘A (or the table corner) selects the whole table.",
+      "Table: ⌘C / ⌘X / ⌘V on selected cells – the copy pastes into Excel (cells) and into Word / e-mail (a bordered table); a grid from a spreadsheet pastes from the selection corner, a single value fills all selected cells. Delete clears the selected cells."
+    ]
+  },
+  {
     "version": "0.2.61",
     "date": "2026-12-07",
     "items": [
