@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.63 – 2026-12-07
+
+- Konto: nowe konto bez zaproszenia jest aktywne od razu po potwierdzeniu adresu e-mail (do 5 nowych kont na dobę – kolejne czekają na akceptację). Takie konto ma typ „Darmowa”: te same limity co Standard, bez generowania nauki z AI w TickDown – prompt można nadal skopiować do własnego czatu AI.
+- Ustawienia konta → Zużycie: porównanie typów kont pokazuje też dzienny limit Nauki z AI (Standard 3, Rozszerzona 10, Zaufana 20 zapytań na dobę).
+- Nowy kafelek „Nauka”: lista rozpoczętych kursów ze wszystkich przestrzeni – najbliższa lekcja na górze, stan, postęp, ▶ nauka, ustawienia i przejście do kursu. Przestrzeń Nauka dostaje go automatycznie.
+- Tabela: sortowanie strzałką w nagłówku kolumny (liczby, daty, godziny, tekst) i numeracja Lp. – sortowanie po Lp. przywraca kolejność ręczną; numerację można dołączyć do kopii i eksportu.
+
 ## 0.2.62 – 2026-12-07
 
 - Tabela: dwuklik w dowolnym miejscu kafelka (komórka, nagłówek, pasek, ramka) otwiera duże okno tabeli – jak w innych boxach z edytorem.

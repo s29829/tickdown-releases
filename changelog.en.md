@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.63 – 2026-12-07
+
+- Account: a new account without an invitation is active right after confirming the email address (up to 5 new accounts per day – the next ones wait for approval). Such an account gets the “Free” type: the same limits as Standard, without AI learning generation in TickDown – you can still copy the prompt into your own AI chat.
+- Account settings → Usage: the account type comparison now also shows the daily Learn with AI limit (Standard 3, Extended 10, Trusted 20 requests per day).
+- New “Learning” tile: a list of started courses from all spaces – the nearest lesson on top, state, progress, ▶ learn, settings and a jump to the course. The Learning space gets it automatically.
+- Table: sorting with the arrow in a column header (numbers, dates, times, text) and No. numbering – sorting by No. restores the manual order; the numbering can be included in copies and exports.
+
 ## 0.2.62 – 2026-12-07
 
 - Table: double-clicking anywhere on the tile (cell, header, toolbar, border) opens the large table window – like other boxes with an editor.
