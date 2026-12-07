@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.2.61",
+    "date": "2026-12-07",
+    "items": [
+      "Tabela: dwuklik w kafelek (także w komórkę) otwiera większe okno edycji – od razu w tej samej komórce.",
+      "Tabela: przyciski kopiowania obok siebie – „Excel” (komórki do arkusza), „Word” (tabela z obramowaniem do Worda i e-maila) i „MD” (tabela Markdown).",
+      "Tabela: szerokość kolumn zmienia się przeciągnięciem krawędzi nagłówka i nie zmienia się w trakcie pisania – wiersze dopasowują wysokość do treści. Nowe przyciski „Równa szerokość kolumn” i „Rozmieść optymalnie” (szerokości dobrane tak, żeby wiersze były jak najniższe).",
+      "Tabela: „+” w nagłówku kolumny dodaje nową kolumnę po prawej; większy uchwyt przesuwania kolumny.",
+      "Tabela: menu (np. „Pobierz”) w oknie edytora jest już widoczne nad oknem i da się z niego wybierać.",
+      "Tabela: wielkości kafelka 2×2, 3×2, 4×2, 5×2, 6×2 oraz 3×3, 4×3, 5×3, 6×3."
+    ],
+    "items_en": [
+      "Table: double-clicking the tile (also a cell) opens the larger edit window – right in the same cell.",
+      "Table: copy buttons side by side – “Excel” (cells for a spreadsheet), “Word” (a bordered table for Word and e-mail) and “MD” (a Markdown table).",
+      "Table: column widths change by dragging the header edge and no longer change while typing – rows adjust their height to the content. New “Equal column widths” and “Fit optimally” buttons (widths chosen so rows are as low as possible).",
+      "Table: a “+” in the column header adds a new column to the right; a bigger column drag handle.",
+      "Table: menus (e.g. “Download”) in the editor window now show above the window and can be used.",
+      "Table: tile sizes 2×2, 3×2, 4×2, 5×2, 6×2 and 3×3, 4×3, 5×3, 6×3."
+    ]
+  },
+  {
     "version": "0.2.60",
     "date": "2026-12-07",
     "items": [

@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.2.61 – 2026-12-07
+
+- Table: double-clicking the tile (also a cell) opens the larger edit window – right in the same cell.
+- Table: copy buttons side by side – “Excel” (cells for a spreadsheet), “Word” (a bordered table for Word and e-mail) and “MD” (a Markdown table).
+- Table: column widths change by dragging the header edge and no longer change while typing – rows adjust their height to the content. New “Equal column widths” and “Fit optimally” buttons (widths chosen so rows are as low as possible).
+- Table: a “+” in the column header adds a new column to the right; a bigger column drag handle.
+- Table: menus (e.g. “Download”) in the editor window now show above the window and can be used.
+- Table: tile sizes 2×2, 3×2, 4×2, 5×2, 6×2 and 3×3, 4×3, 5×3, 6×3.
+
 ## 0.2.60 – 2026-12-07
 
 - Phone – a new bottom menu: Start, Notes, Learn, Calendar, Settings. “Notes” always opens the Notes space, “Learn” the Learn space. On any other space the “Start” button shows its icon and name, and tapping it returns to the spaces overview.

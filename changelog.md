@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.2.61 – 2026-12-07
+
+- Tabela: dwuklik w kafelek (także w komórkę) otwiera większe okno edycji – od razu w tej samej komórce.
+- Tabela: przyciski kopiowania obok siebie – „Excel” (komórki do arkusza), „Word” (tabela z obramowaniem do Worda i e-maila) i „MD” (tabela Markdown).
+- Tabela: szerokość kolumn zmienia się przeciągnięciem krawędzi nagłówka i nie zmienia się w trakcie pisania – wiersze dopasowują wysokość do treści. Nowe przyciski „Równa szerokość kolumn” i „Rozmieść optymalnie” (szerokości dobrane tak, żeby wiersze były jak najniższe).
+- Tabela: „+” w nagłówku kolumny dodaje nową kolumnę po prawej; większy uchwyt przesuwania kolumny.
+- Tabela: menu (np. „Pobierz”) w oknie edytora jest już widoczne nad oknem i da się z niego wybierać.
+- Tabela: wielkości kafelka 2×2, 3×2, 4×2, 5×2, 6×2 oraz 3×3, 4×3, 5×3, 6×3.
+
 ## 0.2.60 – 2026-12-07
 
 - Telefon – nowe menu na dole: Start, Notes, Nauka, Kalendarz, Ustawienia. „Notes” zawsze otwiera przestrzeń Notes, „Nauka” – przestrzeń Nauka. Na innej przestrzeni przycisk „Start” pokazuje jej ikonę i nazwę, a dotknięcie wraca do przeglądu przestrzeni.
