@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.60 – 2026-12-07
+
+- Telefon – nowe menu na dole: Start, Notes, Nauka, Kalendarz, Ustawienia. „Notes” zawsze otwiera przestrzeń Notes, „Nauka” – przestrzeń Nauka. Na innej przestrzeni przycisk „Start” pokazuje jej ikonę i nazwę, a dotknięcie wraca do przeglądu przestrzeni.
+- Telefon: aplikacja pamięta, gdzie ją zostawiono (przestrzeń albo przegląd) i po ponownym uruchomieniu tam wraca. Wybór przestrzeni po kliknięciu nazwy w nagłówku wysuwa się od góry.
+- Przestrzeń Nauka: moduły z innych przestrzeni można odkładać do folderów tej przestrzeni (ikonka folderu na kafelku modułu) – własny układ katalogów nauki, a moduł zostaje w swojej przestrzeni.
+- Kalendarz: kafelek studiów z synchronizacją pokazuje osobne warstwy „Zajęcia” oraz „Egzaminy i kolokwia” – każdą można wyłączyć.
+- Studia: pozycje z terminem na liście kafelka studiów tworzą kafelki „Termin” na tablicy i w kalendarzu; z nazwą przedmiotu w treści – z ikoną tego przedmiotu.
+- Kilka kafelków naraz: ⌘ / Ctrl / Shift + kliknięcie albo „Zaznacz” w menu kafelka, a potem „Zgrupuj w folder”, przeniesienie, kopia albo usunięcie zaznaczonych.
+- Menu grupy: „Rozgrupuj” – zawartość wraca poziom wyżej, folder znika.
+
 ## 0.2.59 – 2026-12-06
 
 - Nowy kafelek „Licznik zużycia”: ile czasu zostało (albo upłynęło) z okresu – tygodnia, miesiąca, 7 dni, sesji 5 h – liczonego od początku okresu albo od własnego momentu startu. Może liczyć dwa okresy naraz, np. sesję 5 h oraz tydzień. Na kafelku 1×1 i 2×2 krótszy okres jako pierścień, pasek, czas albo bateria, dłuższy – mniejsza informacja; na 2×1 i 1×2 oba obok siebie w różnych kolorach. Sesja kończy się powiadomieniem, „Nowa sesja” zaczyna ją od teraz.

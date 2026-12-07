@@ -1,32 +1,32 @@
 {
-  "tag_name": "v0.2.58",
-  "published_at": "2026-12-06T15:18:51Z",
-  "html_url": "https://github.com/s29829/tickdown-releases/releases/tag/v0.2.58",
+  "tag_name": "v0.2.59",
+  "published_at": "2026-12-06T17:26:14Z",
+  "html_url": "https://github.com/s29829/tickdown-releases/releases/tag/v0.2.59",
   "assets": [
     {
       "name": "latest.json",
-      "size": 1870,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.58/latest.json"
+      "size": 2443,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.59/latest.json"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 299,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.58/SHA256SUMS.txt"
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.59/SHA256SUMS.txt"
     },
     {
-      "name": "TickDown_0.2.58_universal.app.tar.gz",
-      "size": 10472304,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.58/TickDown_0.2.58_universal.app.tar.gz"
+      "name": "TickDown_0.2.59_universal.app.tar.gz",
+      "size": 10553637,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.59/TickDown_0.2.59_universal.app.tar.gz"
     },
     {
-      "name": "TickDown_0.2.58_universal.app.zip",
-      "size": 10322293,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.58/TickDown_0.2.58_universal.app.zip"
+      "name": "TickDown_0.2.59_universal.app.zip",
+      "size": 10410301,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.59/TickDown_0.2.59_universal.app.zip"
     },
     {
-      "name": "TickDown_0.2.58_universal.dmg",
-      "size": 10578335,
-      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.58/TickDown_0.2.58_universal.dmg"
+      "name": "TickDown_0.2.59_universal.dmg",
+      "size": 10664054,
+      "browser_download_url": "https://github.com/s29829/tickdown-releases/releases/download/v0.2.59/TickDown_0.2.59_universal.dmg"
     }
   ]
 }

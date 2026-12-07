@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.60 – 2026-12-07
+
+- Phone – a new bottom menu: Start, Notes, Learn, Calendar, Settings. “Notes” always opens the Notes space, “Learn” the Learn space. On any other space the “Start” button shows its icon and name, and tapping it returns to the spaces overview.
+- Phone: the app remembers where you left it (a space or the overview) and returns there on the next start. The space picker opened from the name in the header now slides in from the top.
+- Learn space: modules from other spaces can be filed into folders of this space (folder icon on a module tile) – your own learning folder structure, while the module stays in its own space.
+- Calendar: a studies tile with sync shows separate “Classes” and “Exams and tests” layers – each can be turned off.
+- Studies: items with a due date on the studies tile list create “Deadline” tiles on the board and in the calendar; with a subject name in the text – with that subject’s icon.
+- Several tiles at once: ⌘ / Ctrl / Shift + click or “Select” in the tile menu, then “Group into a folder”, move, copy or delete the selection.
+- Group menu: “Ungroup” – the contents go one level up and the folder disappears.
+
 ## 0.2.59 – 2026-12-06
 
 - A new “Usage meter” tile: how much time is left (or has elapsed) of a period – a week, a month, 7 days, a 5 h session – counted from the start of the period or from your own start moment. It can track two periods at once, e.g. a 5 h session and a week. On a 1×1 and 2×2 tile the shorter period is shown as a ring, bar, time or battery, the longer one as smaller info; on a 2×1 and 1×2 tile both side by side in different colours. A session ends with a notification, “New session” starts it from now.
