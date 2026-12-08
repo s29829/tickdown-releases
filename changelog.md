@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.68 – 2026-12-08
+
+- Przestrzeń Nauka – nowy układ: na górze kafelek „Statystyki” ze statystykami nauki (kursy aktywne, nierozpoczęte, opanowane, czekające na lekcję, postęp lekcji, najbliższa lekcja), pod nim kursy aktywne (najbliższa pora lekcji wyżej), niżej kursy nierozpoczęte, potem foldery.
+- Przestrzeń Nauka: własne ułożenie kafelków (przeciągnięcie) albo dodanie folderu jest zapamiętywane osobno dla telefonu, przeglądarki i aplikacji na komputerze; przycisk „Układ automatyczny” przywraca domyślną kolejność.
+- Przestrzeń Nauka: moduły z innych przestrzeni podzielone na „Kursy aktywne” i „Nierozpoczęte”.
+- Poprawka: przycisk „Importuj” w oknie importu modułu nauki (plik `.tdlearn` upuszczony na tablicę) znów dodaje moduł.
+
 ## 0.2.67 – 2026-12-08
 
 - Nauka – eksport modułu: „Zapisz jako paczkę…” zapisuje plik `.tdlearn` (jeden plik z całym modułem, łatwy do przesłania innej osobie).

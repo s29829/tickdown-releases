@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.68 – 2026-12-08
+
+- Learn space – new layout: a “Statistics” tile with learning statistics at the top (active, not started and mastered courses, lessons waiting, lesson progress, next lesson), active courses below it (nearest lesson first), courses not started further down, then folders.
+- Learn space: your own tile arrangement (dragging) or adding a folder is remembered separately for phone, browser and desktop app; the “Automatic layout” button restores the default order.
+- Learn space: modules from other spaces are split into “Active courses” and “Not started”.
+- Fix: the “Import” button in the learning module import window (a `.tdlearn` file dropped on the board) adds the module again.
+
 ## 0.2.67 – 2026-12-08
 
 - Learning – module export: “Save as pack…” saves a `.tdlearn` file (one file with the whole module, easy to send to someone else).
