@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.64 – 2026-12-08
+
+- Nauka – podpowiedzi: przy pytaniach, lukach i zadaniach „Ułóż” krótka podpowiedź zwinięta pod treścią (rozwija się kliknięciem), a w lekcji także „Ściąga tematu”.
+- Uzupełnianie luk: zamiast wpisywania odpowiedzi – wybór z kilku propozycji.
+- Nowe ćwiczenia w modułach: prawda / fałsz z uzasadnieniem (klawisze P / F), oś czasu (układanie wydarzeń, daty po sprawdzeniu), mapa pojęć (pojęcie z kilkoma cechami) i słownik pojęć całego kursu.
+- Kurs: powtórki rozłożone w czasie – błędne pytania i fiszki wracają po 1, 3 i 7 dniach; egzamin próbny – losowe pytania, limit czasu i wynik na końcu.
+- Ustawienia kursu: nauka co N dni albo w wybrane dni miesiąca, wybór tematów do nauki, opis modułu (krótki i długi), autor, kategoria i długość kursu.
+- Moduły nauki mają numer wersji („learn 0.04”) – paczka z nowszej wersji TickDown jest rozpoznawana i nie psuje się po wczytaniu.
+- Moduł nauki można zapisać jako paczkę do pliku i zgłosić do katalogu materiałów (etap testowy); opublikowane moduły są w zakładce „Nauka” okna „Dodaj nowy” → Katalog.
+
 ## 0.2.63 – 2026-12-07
 
 - Konto: nowe konto bez zaproszenia jest aktywne od razu po potwierdzeniu adresu e-mail (do 5 nowych kont na dobę – kolejne czekają na akceptację). Takie konto ma typ „Darmowa”: te same limity co Standard, bez generowania nauki z AI w TickDown – prompt można nadal skopiować do własnego czatu AI.

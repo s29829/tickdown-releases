@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.64 – 2026-12-08
+
+- Learning – hints: questions, gaps and “Arrange” tasks have a short hint folded under the content (click to expand), and lessons also offer the “Topic cheat sheet”.
+- Fill in the gaps: choose from a few options instead of typing the answer.
+- New exercises in modules: true / false with a justification (keys T / F), timeline (put events in order, dates shown after checking), concept map (a concept with several features) and a glossary of the whole course.
+- Course: spaced repetition – wrong questions and flashcards come back after 1, 3 and 7 days; practice exam – random questions, a time limit and a score at the end.
+- Course settings: study every N days or on chosen days of the month, choose the topics to learn, module description (short and long), author, category and course length.
+- Learning modules have a version number (“learn 0.04”) – a pack from a newer TickDown version is recognised and does not break on loading.
+- A learning module can be saved as a pack file and submitted to the materials catalogue (test stage); published modules are in the “Learning” tab of the “Add new” window → Catalogue.
+
 ## 0.2.63 – 2026-12-07
 
 - Account: a new account without an invitation is active right after confirming the email address (up to 5 new accounts per day – the next ones wait for approval). Such an account gets the “Free” type: the same limits as Standard, without AI learning generation in TickDown – you can still copy the prompt into your own AI chat.
