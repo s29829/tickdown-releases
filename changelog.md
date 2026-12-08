@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.70 – 2026-12-08
+
+- Udostępnianie modułu nauki linkiem do podglądu na wybrany czas (np. tydzień): w ustawieniach przestrzeni → Linki wybierz moduł (🎓) w polu „Zakres”. W przestrzeni Nauka na liście są też moduły z innych przestrzeni.
+- Odbiorca bez konta przerabia cały kurs – lekcje, powtórki, egzamin próbny – a jego postęp zapisuje się w jego przeglądarce do końca ważności linku. Twój postęp i wyniki nie są udostępniane.
+- W podglądzie modułu przycisk „Pobierz moduł” zapisuje plik .tdlearn – wystarczy przeciągnąć go na tablicę w TickDown, żeby mieć moduł u siebie.
+
 ## 0.2.69 – 2026-12-08
 
 - Układ tablicy automatyczny albo ręczny – przełącznik nad tablicą (obok ikonek kafelki / lista; na telefonie w nagłówku), osobno dla każdej przestrzeni i grupy. Układy automatyczne: najnowsze, najstarsze, dopasowanie do powierzchni (bez dziur), wg typu; w przestrzeni Nauka także układ „Nauka”.

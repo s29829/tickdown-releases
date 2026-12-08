@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.70",
+    "date": "2026-12-08",
+    "items": [
+      "Udostępnianie modułu nauki linkiem do podglądu na wybrany czas (np. tydzień): w ustawieniach przestrzeni → Linki wybierz moduł (🎓) w polu „Zakres”. W przestrzeni Nauka na liście są też moduły z innych przestrzeni.",
+      "Odbiorca bez konta przerabia cały kurs – lekcje, powtórki, egzamin próbny – a jego postęp zapisuje się w jego przeglądarce do końca ważności linku. Twój postęp i wyniki nie są udostępniane.",
+      "W podglądzie modułu przycisk „Pobierz moduł” zapisuje plik .tdlearn – wystarczy przeciągnąć go na tablicę w TickDown, żeby mieć moduł u siebie."
+    ],
+    "items_en": [
+      "Share a learning module with a view link for a chosen time (e.g. a week): in space settings → Links pick the module (🎓) in the “Scope” field. In the Learn space the list also includes modules from other spaces.",
+      "The recipient, without an account, goes through the whole course – lessons, reviews, a practice exam – and their progress is saved in their browser until the link expires. Your own progress and scores are not shared.",
+      "In the module view, the “Download module” button saves a .tdlearn file – drop it on a board in TickDown to keep the module."
+    ]
+  },
+  {
     "version": "0.2.69",
     "date": "2026-12-08",
     "items": [

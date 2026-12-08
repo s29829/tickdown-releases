@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.70 – 2026-12-08
+
+- Share a learning module with a view link for a chosen time (e.g. a week): in space settings → Links pick the module (🎓) in the “Scope” field. In the Learn space the list also includes modules from other spaces.
+- The recipient, without an account, goes through the whole course – lessons, reviews, a practice exam – and their progress is saved in their browser until the link expires. Your own progress and scores are not shared.
+- In the module view, the “Download module” button saves a .tdlearn file – drop it on a board in TickDown to keep the module.
+
 ## 0.2.69 – 2026-12-08
 
 - Automatic or manual board layout – a switch above the board (next to the tiles / list icons; in the header on a phone), separately for each space and group. Automatic layouts: newest, oldest, best fit (no gaps), by type; the Learn space also has a “Learn” layout.
