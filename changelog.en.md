@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.65 – 2026-12-08
+
+- “Create with AI” window: the new exercise types (glossary, true / false, concept map, timeline) are now checked by default, also for people who generated materials before. Your earlier choice of the other types is kept.
+
 ## 0.2.64 – 2026-12-08
 
 - Learning – hints: questions, gaps and “Arrange” tasks have a short hint folded under the content (click to expand), and lessons also offer the “Topic cheat sheet”.

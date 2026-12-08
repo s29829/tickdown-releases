@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.65 – 2026-12-08
+
+- Okno „Utwórz z AI”: nowe rodzaje ćwiczeń (słownik pojęć, prawda / fałsz, mapa pojęć, oś czasu) są teraz domyślnie zaznaczone także u osób, które generowały materiały wcześniej. Twój wcześniejszy wybór pozostałych rodzajów zostaje.
+
 ## 0.2.64 – 2026-12-08
 
 - Nauka – podpowiedzi: przy pytaniach, lukach i zadaniach „Ułóż” krótka podpowiedź zwinięta pod treścią (rozwija się kliknięciem), a w lekcji także „Ściąga tematu”.

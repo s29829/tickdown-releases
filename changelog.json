@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.2.65",
+    "date": "2026-12-08",
+    "items": [
+      "Okno „Utwórz z AI”: nowe rodzaje ćwiczeń (słownik pojęć, prawda / fałsz, mapa pojęć, oś czasu) są teraz domyślnie zaznaczone także u osób, które generowały materiały wcześniej. Twój wcześniejszy wybór pozostałych rodzajów zostaje."
+    ],
+    "items_en": [
+      "“Create with AI” window: the new exercise types (glossary, true / false, concept map, timeline) are now checked by default, also for people who generated materials before. Your earlier choice of the other types is kept."
+    ]
+  },
+  {
     "version": "0.2.64",
     "date": "2026-12-08",
     "items": [
