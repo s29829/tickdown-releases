@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.69 – 2026-12-08
+
+- Układ tablicy automatyczny albo ręczny – przełącznik nad tablicą (obok ikonek kafelki / lista; na telefonie w nagłówku), osobno dla każdej przestrzeni i grupy. Układy automatyczne: najnowsze, najstarsze, dopasowanie do powierzchni (bez dziur), wg typu; w przestrzeni Nauka także układ „Nauka”.
+- Ręczne ułożenie nie znika po włączeniu automatycznego – powrót do ręcznego przywraca je. Przeciągnięcie kafelka w układzie automatycznym przełącza na ręczny z bieżącym ułożeniem.
+- Przestrzeń Nauka: na górze kafelek „Nauka” (aktywne kursy) i „Statystyki” na całą szerokość, niżej kursy rozpoczęte i nierozpoczęte – także moduły z innych przestrzeni jako kafelki tablicy (przeciągnięcie na folder odkłada moduł do folderu).
+
 ## 0.2.68 – 2026-12-08
 
 - Przestrzeń Nauka – nowy układ: na górze kafelek „Statystyki” ze statystykami nauki (kursy aktywne, nierozpoczęte, opanowane, czekające na lekcję, postęp lekcji, najbliższa lekcja), pod nim kursy aktywne (najbliższa pora lekcji wyżej), niżej kursy nierozpoczęte, potem foldery.

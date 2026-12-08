@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.69 – 2026-12-08
+
+- Automatic or manual board layout – a switch above the board (next to the tiles / list icons; in the header on a phone), separately for each space and group. Automatic layouts: newest, oldest, best fit (no gaps), by type; the Learn space also has a “Learn” layout.
+- Your manual arrangement is not lost when you switch to automatic – switching back restores it. Dragging a tile in the automatic layout switches to manual with the current arrangement.
+- Learn space: the “Learn” tile (active courses) and “Statistics” at the top across the full width, started and not started courses below – including modules from other spaces as board tiles (drag one onto a folder to file it there).
+
 ## 0.2.68 – 2026-12-08
 
 - Learn space – new layout: a “Statistics” tile with learning statistics at the top (active, not started and mastered courses, lessons waiting, lesson progress, next lesson), active courses below it (nearest lesson first), courses not started further down, then folders.
