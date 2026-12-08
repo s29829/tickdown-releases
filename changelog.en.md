@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.67 – 2026-12-08
+
+- Learning – module export: “Save as pack…” saves a `.tdlearn` file (one file with the whole module, easy to send to someone else).
+- Learning – drag-and-drop import: a `.tdlearn` file dropped on the board opens the “Import a learning module” window with the module description; after you confirm, the module goes where you dropped it or into the group you dropped it on. “Plain file” adds it as a “File” tile.
+- “Learning” tab of the “Add new” window: the “Upload a file” button also accepts `.tdlearn` files.
+
 ## 0.2.66 – 2026-12-08
 
 - Sync: the “Learning” tile in the Learning space no longer triggers the “Changes to decide” window (“Nauka” ↔ “Learning”) on a device that updated later – the name is shared by all devices and shown in the app language.

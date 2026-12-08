@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.67 – 2026-12-08
+
+- Nauka – eksport modułu: „Zapisz jako paczkę…” zapisuje plik `.tdlearn` (jeden plik z całym modułem, łatwy do przesłania innej osobie).
+- Nauka – import przez przeciągnięcie: plik `.tdlearn` upuszczony na tablicę otwiera okno „Import modułu nauki” z opisem modułu; po potwierdzeniu moduł trafia w miejsce upuszczenia albo do grupy, na którą upuszczono plik. „Zwykły plik” dodaje go jako kafelek „Plik”.
+- Zakładka „Nauka” w oknie „Dodaj nowy”: przycisk „Wgraj plik” przyjmuje także pliki `.tdlearn`.
+
 ## 0.2.66 – 2026-12-08
 
 - Synchronizacja: kafelek „Nauka” w przestrzeni Nauka nie wywołuje już okna „Zmiany do decyzji” („Nauka” ↔ „Learning”) na urządzeniu, które zaktualizowało się później – nazwa jest wspólna dla wszystkich urządzeń i wyświetla się w języku aplikacji.
