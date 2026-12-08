@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.66 – 2026-12-08
+
+- Sync: the “Learning” tile in the Learning space no longer triggers the “Changes to decide” window (“Nauka” ↔ “Learning”) on a device that updated later – the name is shared by all devices and shown in the app language.
+- Phone – Account settings → Usage: the account types comparison fits the screen – type buttons above the table, one type shown at a time (yours at first).
+
 ## 0.2.65 – 2026-12-08
 
 - “Create with AI” window: the new exercise types (glossary, true / false, concept map, timeline) are now checked by default, also for people who generated materials before. Your earlier choice of the other types is kept.

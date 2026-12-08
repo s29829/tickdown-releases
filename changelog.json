@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.66",
+    "date": "2026-12-08",
+    "items": [
+      "Synchronizacja: kafelek „Nauka” w przestrzeni Nauka nie wywołuje już okna „Zmiany do decyzji” („Nauka” ↔ „Learning”) na urządzeniu, które zaktualizowało się później – nazwa jest wspólna dla wszystkich urządzeń i wyświetla się w języku aplikacji.",
+      "Telefon – Ustawienia konta → Zużycie: porównanie typów kont mieści się na ekranie – przyciski typów nad tabelą, widać jeden typ naraz (na start Twój)."
+    ],
+    "items_en": [
+      "Sync: the “Learning” tile in the Learning space no longer triggers the “Changes to decide” window (“Nauka” ↔ “Learning”) on a device that updated later – the name is shared by all devices and shown in the app language.",
+      "Phone – Account settings → Usage: the account types comparison fits the screen – type buttons above the table, one type shown at a time (yours at first)."
+    ]
+  },
+  {
     "version": "0.2.65",
     "date": "2026-12-08",
     "items": [

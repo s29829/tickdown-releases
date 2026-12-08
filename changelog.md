@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.66 – 2026-12-08
+
+- Synchronizacja: kafelek „Nauka” w przestrzeni Nauka nie wywołuje już okna „Zmiany do decyzji” („Nauka” ↔ „Learning”) na urządzeniu, które zaktualizowało się później – nazwa jest wspólna dla wszystkich urządzeń i wyświetla się w języku aplikacji.
+- Telefon – Ustawienia konta → Zużycie: porównanie typów kont mieści się na ekranie – przyciski typów nad tabelą, widać jeden typ naraz (na start Twój).
+
 ## 0.2.65 – 2026-12-08
 
 - Okno „Utwórz z AI”: nowe rodzaje ćwiczeń (słownik pojęć, prawda / fałsz, mapa pojęć, oś czasu) są teraz domyślnie zaznaczone także u osób, które generowały materiały wcześniej. Twój wcześniejszy wybór pozostałych rodzajów zostaje.
