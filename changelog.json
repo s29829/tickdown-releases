@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.2.73",
+    "date": "2026-12-09",
+    "items": [
+      "Nowy wygląd kafelka modułu nauki: duży przycisk „Ucz się teraz” i okrągłe przyciski Pauza, AI i Ustawienia kursu; postęp jako pierścień z procentem; układ dopasowany do każdej wielkości kafelka (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), stan kursu na dole na środku.",
+      "Kafelki modułu 2×2, 4×2 i 2×4: w dymku kafelka do wyboru „Aktywność dzienna” – słupki nauki w bieżącym tygodniu (od poniedziałku do niedzieli; 4×2 – dwa tygodnie).",
+      "Kurs bez postępu pokazuje, co zawiera: liczbę testów, fiszek, ściąg i innych materiałów.",
+      "Nazwa modułu w jednym wierszu, skracana na małych kafelkach.",
+      "Ustawienia boxu w menu kafelka mają nową ikonę koła zębatego (inną niż Ustawienia aplikacji), ustawienia kursu – ikonę kalendarza z zegarem.",
+      "Link do modułu nauki pokazuje sam kafelek modułu na środku strony (4×2 na komputerze, 2×4 na telefonie)."
+    ],
+    "items_en": [
+      "New look for the learning module tile: a big \"Study now\" button and round Pause, AI and Course settings buttons; progress as a ring with a percentage; a layout fitted to every tile size (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), course status at the bottom centre.",
+      "Module tiles 2×2, 4×2 and 2×4: choose \"Daily activity\" in the tile popover – study bars for the current week (Monday to Sunday; 4×2 – two weeks).",
+      "A course with no progress yet shows what it contains: the number of tests, flashcards, cheat sheets and other materials.",
+      "The module name stays on one line and is shortened on small tiles.",
+      "Box settings in the tile menu have a new gear icon (different from App settings), course settings – a calendar-with-clock icon.",
+      "A learning module link shows just the module tile in the middle of the page (4×2 on a computer, 2×4 on a phone)."
+    ]
+  },
+  {
     "version": "0.2.72",
     "date": "2026-12-09",
     "items": [

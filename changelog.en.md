@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.2.73 – 2026-12-09
+
+- New look for the learning module tile: a big "Study now" button and round Pause, AI and Course settings buttons; progress as a ring with a percentage; a layout fitted to every tile size (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), course status at the bottom centre.
+- Module tiles 2×2, 4×2 and 2×4: choose "Daily activity" in the tile popover – study bars for the current week (Monday to Sunday; 4×2 – two weeks).
+- A course with no progress yet shows what it contains: the number of tests, flashcards, cheat sheets and other materials.
+- The module name stays on one line and is shortened on small tiles.
+- Box settings in the tile menu have a new gear icon (different from App settings), course settings – a calendar-with-clock icon.
+- A learning module link shows just the module tile in the middle of the page (4×2 on a computer, 2×4 on a phone).
+
 ## 0.2.72 – 2026-12-09
 
 - Tile menu (right click) tidied up: all icons are monochrome and the same size; items available on the tile itself (edit, rename, type, inspiration, idea) are gone.

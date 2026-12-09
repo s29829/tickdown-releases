@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.2.73 – 2026-12-09
+
+- Nowy wygląd kafelka modułu nauki: duży przycisk „Ucz się teraz” i okrągłe przyciski Pauza, AI i Ustawienia kursu; postęp jako pierścień z procentem; układ dopasowany do każdej wielkości kafelka (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), stan kursu na dole na środku.
+- Kafelki modułu 2×2, 4×2 i 2×4: w dymku kafelka do wyboru „Aktywność dzienna” – słupki nauki w bieżącym tygodniu (od poniedziałku do niedzieli; 4×2 – dwa tygodnie).
+- Kurs bez postępu pokazuje, co zawiera: liczbę testów, fiszek, ściąg i innych materiałów.
+- Nazwa modułu w jednym wierszu, skracana na małych kafelkach.
+- Ustawienia boxu w menu kafelka mają nową ikonę koła zębatego (inną niż Ustawienia aplikacji), ustawienia kursu – ikonę kalendarza z zegarem.
+- Link do modułu nauki pokazuje sam kafelek modułu na środku strony (4×2 na komputerze, 2×4 na telefonie).
+
 ## 0.2.72 – 2026-12-09
 
 - Menu kafelka (prawy przycisk) uporządkowane: wszystkie ikony jednokolorowe i w jednym rozmiarze, bez pozycji dostępnych z kafelka (edycja, nazwa, typ, inspiracja, pomysł).
