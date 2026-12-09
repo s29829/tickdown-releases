@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.74 – 2026-12-09
+
+- Nowy kafelek „Harmonogram nauki”: lekcje kilku kursów bez nakładania się – codziennie w oknie godzin, co kilka dni, po kolei, ręcznie albo jako karty do wyboru na dziś (z przyciskiem „Start” i „Losuj ponownie”). Uwzględnia zajęcia na studiach, wydarzenia z kalendarza i godziny pracy; czas lekcji mierzy sam.
+- Większe kafelki harmonogramu pokazują obok planu statystyki kursów: postęp, skuteczność, serię dni i minuty z ostatniego tygodnia; 6×2 – plan na cały tydzień.
+- Przestrzeń Nauka ma od razu harmonogram w trybie „karty do wyboru” ze wszystkich kursów – gotowy bez ustawiania; 2×2 przy 1–5 kursach, 2×4 od 6 kursów.
+- Nowy licznik „Do lekcji” – odliczanie do najbliższej lekcji kursów przestrzeni; lekcje widać też w kalendarzu.
+- Przestrzeń Nauka układa się sama: harmonogram i statystyki na górze, potem rozpoczęte kursy, nierozpoczęte i foldery; moduły z innych przestrzeni są zwykłymi kafelkami tej tablicy.
+- Lekcję można odłożyć przyciskiem „Później” – kurs poczeka do następnej pory, rozpoczęta lekcja zostaje zapamiętana.
+- Przestrzeń może mieć krótki opis widoczny obok nazwy nad tablicą.
+
 ## 0.2.73 – 2026-12-09
 
 - Nowy wygląd kafelka modułu nauki: duży przycisk „Ucz się teraz” i okrągłe przyciski Pauza, AI i Ustawienia kursu; postęp jako pierścień z procentem; układ dopasowany do każdej wielkości kafelka (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), stan kursu na dole na środku.

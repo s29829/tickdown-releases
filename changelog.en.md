@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.74 – 2026-12-09
+
+- New "Study schedule" tile: lessons of several courses without overlaps – daily within a time window, every few days, one after another, manually or as cards to choose from for today (with "Start" and "Draw again" buttons). It takes classes, calendar events and working hours into account and measures lesson time by itself.
+- Larger schedule tiles show course statistics next to the plan: progress, accuracy, day streak and minutes from the last week; 6×2 – a plan for the whole week.
+- The Learn space gets a schedule straight away, set to "cards to choose from" across all courses – ready with no setup; 2×2 with 1–5 courses, 2×4 from 6 courses.
+- New "Next lesson" countdown to the nearest lesson of the space's courses; lessons also appear in the calendar.
+- The Learn space arranges itself: schedule and statistics at the top, then started courses, not started ones and folders; modules from other spaces are regular tiles on this board.
+- A lesson can be put off with "Later" – the course waits for its next time and a started lesson is remembered.
+- A space can have a short description shown next to its name above the board.
+
 ## 0.2.73 – 2026-12-09
 
 - New look for the learning module tile: a big "Study now" button and round Pause, AI and Course settings buttons; progress as a ring with a percentage; a layout fitted to every tile size (1×1, 2×1, 1×2, 2×2, 4×2, 2×4), course status at the bottom centre.

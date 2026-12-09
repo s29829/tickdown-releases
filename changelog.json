@@ -1,5 +1,27 @@
 [
   {
+    "version": "0.2.74",
+    "date": "2026-12-09",
+    "items": [
+      "Nowy kafelek „Harmonogram nauki”: lekcje kilku kursów bez nakładania się – codziennie w oknie godzin, co kilka dni, po kolei, ręcznie albo jako karty do wyboru na dziś (z przyciskiem „Start” i „Losuj ponownie”). Uwzględnia zajęcia na studiach, wydarzenia z kalendarza i godziny pracy; czas lekcji mierzy sam.",
+      "Większe kafelki harmonogramu pokazują obok planu statystyki kursów: postęp, skuteczność, serię dni i minuty z ostatniego tygodnia; 6×2 – plan na cały tydzień.",
+      "Przestrzeń Nauka ma od razu harmonogram w trybie „karty do wyboru” ze wszystkich kursów – gotowy bez ustawiania; 2×2 przy 1–5 kursach, 2×4 od 6 kursów.",
+      "Nowy licznik „Do lekcji” – odliczanie do najbliższej lekcji kursów przestrzeni; lekcje widać też w kalendarzu.",
+      "Przestrzeń Nauka układa się sama: harmonogram i statystyki na górze, potem rozpoczęte kursy, nierozpoczęte i foldery; moduły z innych przestrzeni są zwykłymi kafelkami tej tablicy.",
+      "Lekcję można odłożyć przyciskiem „Później” – kurs poczeka do następnej pory, rozpoczęta lekcja zostaje zapamiętana.",
+      "Przestrzeń może mieć krótki opis widoczny obok nazwy nad tablicą."
+    ],
+    "items_en": [
+      "New \"Study schedule\" tile: lessons of several courses without overlaps – daily within a time window, every few days, one after another, manually or as cards to choose from for today (with \"Start\" and \"Draw again\" buttons). It takes classes, calendar events and working hours into account and measures lesson time by itself.",
+      "Larger schedule tiles show course statistics next to the plan: progress, accuracy, day streak and minutes from the last week; 6×2 – a plan for the whole week.",
+      "The Learn space gets a schedule straight away, set to \"cards to choose from\" across all courses – ready with no setup; 2×2 with 1–5 courses, 2×4 from 6 courses.",
+      "New \"Next lesson\" countdown to the nearest lesson of the space's courses; lessons also appear in the calendar.",
+      "The Learn space arranges itself: schedule and statistics at the top, then started courses, not started ones and folders; modules from other spaces are regular tiles on this board.",
+      "A lesson can be put off with \"Later\" – the course waits for its next time and a started lesson is remembered.",
+      "A space can have a short description shown next to its name above the board."
+    ]
+  },
+  {
     "version": "0.2.73",
     "date": "2026-12-09",
     "items": [
