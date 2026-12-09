@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.72 – 2026-12-09
+
+- Menu kafelka (prawy przycisk) uporządkowane: wszystkie ikony jednokolorowe i w jednym rozmiarze, bez pozycji dostępnych z kafelka (edycja, nazwa, typ, inspiracja, pomysł).
+- Podmenu („Kopiuj jako”, „Przenieś do”, „Utwórz z AI”) otwierają się po najechaniu myszą – bez dodatkowego kliknięcia.
+- Nowe pozycje „Udostępnij…” (zaproszenie do współpracy w przestrzeni albo wysłanie kopii modułu nauki) i „Wyślij link…” (link do podglądu modułu, grupy lub przestrzeni) – także w menu przestrzeni.
+- „Utwórz z AI” zbiera w jednym miejscu materiał do nauki i podsumowanie z plików.
+- Ustawienia grupy w nowym układzie: kategorie po lewej, parametry po prawej; grupa z plikami ma kategorię „Pliki”. Edycja modułu nauki otwiera ustawienia kursu.
+
 ## 0.2.71 – 2026-12-09
 
 - Wysyłanie modułów nauki do konkretnej osoby: menu kafelka modułu → „Wyślij do osoby…” albo menu przestrzeni → „Wyślij moduły do osoby…”. Do 5 adresów naraz, z krótką wiadomością. Odbiorca dostaje kopię modułów – bez Twojego postępu i wyników.

@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.72",
+    "date": "2026-12-09",
+    "items": [
+      "Menu kafelka (prawy przycisk) uporządkowane: wszystkie ikony jednokolorowe i w jednym rozmiarze, bez pozycji dostępnych z kafelka (edycja, nazwa, typ, inspiracja, pomysł).",
+      "Podmenu („Kopiuj jako”, „Przenieś do”, „Utwórz z AI”) otwierają się po najechaniu myszą – bez dodatkowego kliknięcia.",
+      "Nowe pozycje „Udostępnij…” (zaproszenie do współpracy w przestrzeni albo wysłanie kopii modułu nauki) i „Wyślij link…” (link do podglądu modułu, grupy lub przestrzeni) – także w menu przestrzeni.",
+      "„Utwórz z AI” zbiera w jednym miejscu materiał do nauki i podsumowanie z plików.",
+      "Ustawienia grupy w nowym układzie: kategorie po lewej, parametry po prawej; grupa z plikami ma kategorię „Pliki”. Edycja modułu nauki otwiera ustawienia kursu."
+    ],
+    "items_en": [
+      "Tile menu (right click) tidied up: all icons are monochrome and the same size; items available on the tile itself (edit, rename, type, inspiration, idea) are gone.",
+      "Submenus (\"Copy as\", \"Move to\", \"Create with AI\") open on hover – no extra click.",
+      "New \"Share…\" (invite to collaborate in the space, or send a copy of a learning module) and \"Send link…\" (preview link to a module, group or space) – also in the space menu.",
+      "\"Create with AI\" gathers learning material and summary from files in one place.",
+      "Group settings in the new layout: categories on the left, options on the right; a group with files has a \"Files\" category. Editing a learning module opens the course settings."
+    ]
+  },
+  {
     "version": "0.2.71",
     "date": "2026-12-09",
     "items": [

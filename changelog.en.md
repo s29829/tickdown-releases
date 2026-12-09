@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.72 – 2026-12-09
+
+- Tile menu (right click) tidied up: all icons are monochrome and the same size; items available on the tile itself (edit, rename, type, inspiration, idea) are gone.
+- Submenus ("Copy as", "Move to", "Create with AI") open on hover – no extra click.
+- New "Share…" (invite to collaborate in the space, or send a copy of a learning module) and "Send link…" (preview link to a module, group or space) – also in the space menu.
+- "Create with AI" gathers learning material and summary from files in one place.
+- Group settings in the new layout: categories on the left, options on the right; a group with files has a "Files" category. Editing a learning module opens the course settings.
+
 ## 0.2.71 – 2026-12-09
 
 - Send learning modules to a specific person: module tile menu → “Send to a person…” or the space menu → “Send modules to a person…”. Up to 5 addresses at once, with a short message. The recipient gets a copy of the modules – without your progress and scores.
