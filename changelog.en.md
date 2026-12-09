@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.71 – 2026-12-09
+
+- Send learning modules to a specific person: module tile menu → “Send to a person…” or the space menu → “Send modules to a person…”. Up to 5 addresses at once, with a short message. The recipient gets a copy of the modules – without your progress and scores.
+- A recipient with an account gets an email and an in-app notice, then chooses where to add the modules: the Learn space, any space or a new one (optionally in a “From: …” folder). The parcel waits for 30 days.
+- A person without an account gets an email with a “Try learning” link: for 7 days they see the course scope and get up to 3 short sessions a day – random, from a chosen topic or a tour of all ways of learning. An account created with that address sees the parcel right away.
+- A view link to the whole Learn space shows all its modules, each with its own course and progress.
+- The Learn and Notes spaces are personal – collaboration can't be turned on there; for learning together use a regular space with modules.
+
 ## 0.2.70 – 2026-12-08
 
 - Share a learning module with a view link for a chosen time (e.g. a week): in space settings → Links pick the module (🎓) in the “Scope” field. In the Learn space the list also includes modules from other spaces.

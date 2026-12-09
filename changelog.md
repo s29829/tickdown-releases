@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.71 – 2026-12-09
+
+- Wysyłanie modułów nauki do konkretnej osoby: menu kafelka modułu → „Wyślij do osoby…” albo menu przestrzeni → „Wyślij moduły do osoby…”. Do 5 adresów naraz, z krótką wiadomością. Odbiorca dostaje kopię modułów – bez Twojego postępu i wyników.
+- Odbiorca z kontem dostaje mail i powiadomienie w aplikacji, a potem wybiera, gdzie dodać moduły: przestrzeń Nauka, dowolna przestrzeń albo nowa (opcjonalnie w folderze „Od: …”). Przesyłka czeka 30 dni.
+- Osoba bez konta dostaje mail z linkiem „Wypróbuj naukę”: przez 7 dni widzi zakres kursu i ma do 3 krótkich sesji dziennie – losowych, z wybranego tematu albo z pokazem wszystkich sposobów nauki. Konto założone z tym adresem od razu zobaczy przesyłkę.
+- Link do podglądu całej przestrzeni Nauka pokazuje wszystkie jej moduły, każdy z osobnym kursem i postępem.
+- Przestrzenie Nauka i Notes są osobiste – nie da się w nich włączyć współpracy; do wspólnej nauki służy zwykła przestrzeń z modułami.
+
 ## 0.2.70 – 2026-12-08
 
 - Udostępnianie modułu nauki linkiem do podglądu na wybrany czas (np. tydzień): w ustawieniach przestrzeni → Linki wybierz moduł (🎓) w polu „Zakres”. W przestrzeni Nauka na liście są też moduły z innych przestrzeni.

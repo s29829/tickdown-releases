@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.71",
+    "date": "2026-12-09",
+    "items": [
+      "Wysyłanie modułów nauki do konkretnej osoby: menu kafelka modułu → „Wyślij do osoby…” albo menu przestrzeni → „Wyślij moduły do osoby…”. Do 5 adresów naraz, z krótką wiadomością. Odbiorca dostaje kopię modułów – bez Twojego postępu i wyników.",
+      "Odbiorca z kontem dostaje mail i powiadomienie w aplikacji, a potem wybiera, gdzie dodać moduły: przestrzeń Nauka, dowolna przestrzeń albo nowa (opcjonalnie w folderze „Od: …”). Przesyłka czeka 30 dni.",
+      "Osoba bez konta dostaje mail z linkiem „Wypróbuj naukę”: przez 7 dni widzi zakres kursu i ma do 3 krótkich sesji dziennie – losowych, z wybranego tematu albo z pokazem wszystkich sposobów nauki. Konto założone z tym adresem od razu zobaczy przesyłkę.",
+      "Link do podglądu całej przestrzeni Nauka pokazuje wszystkie jej moduły, każdy z osobnym kursem i postępem.",
+      "Przestrzenie Nauka i Notes są osobiste – nie da się w nich włączyć współpracy; do wspólnej nauki służy zwykła przestrzeń z modułami."
+    ],
+    "items_en": [
+      "Send learning modules to a specific person: module tile menu → “Send to a person…” or the space menu → “Send modules to a person…”. Up to 5 addresses at once, with a short message. The recipient gets a copy of the modules – without your progress and scores.",
+      "A recipient with an account gets an email and an in-app notice, then chooses where to add the modules: the Learn space, any space or a new one (optionally in a “From: …” folder). The parcel waits for 30 days.",
+      "A person without an account gets an email with a “Try learning” link: for 7 days they see the course scope and get up to 3 short sessions a day – random, from a chosen topic or a tour of all ways of learning. An account created with that address sees the parcel right away.",
+      "A view link to the whole Learn space shows all its modules, each with its own course and progress.",
+      "The Learn and Notes spaces are personal – collaboration can't be turned on there; for learning together use a regular space with modules."
+    ]
+  },
+  {
     "version": "0.2.70",
     "date": "2026-12-08",
     "items": [
