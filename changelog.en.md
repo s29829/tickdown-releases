@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.76 – 2026-12-10
+
+- A public library of learning modules, "TickDown Learn": a site with categories, search, filters and a description of every module, in Polish and English, also on phones. It opens at learn.tickdown.kurde.click after the next server update.
+- "Try" on a module page: trial learning in the browser without an account – lessons from two topics of the module, up to 3 sessions a day.
+
 ## 0.2.75 – 2026-12-10
 
 - Sharing a learning module in the catalog: the module is now published under the CC BY 4.0 licence – anyone may use and adapt it with attribution. The submission window says so.

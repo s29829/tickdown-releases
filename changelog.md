@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.76 – 2026-12-10
+
+- Publiczna biblioteka modułów nauki „TickDown Learn”: strona z kategoriami, wyszukiwaniem, filtrami i opisem każdego modułu, po polsku i angielsku, także na telefonie. Ruszy pod adresem learn.tickdown.kurde.click po najbliższej aktualizacji serwera.
+- „Wypróbuj” na stronie modułu: próbna nauka w przeglądarce bez zakładania konta – lekcje z dwóch tematów modułu, do 3 sesji dziennie.
+
 ## 0.2.75 – 2026-12-10
 
 - Udostępnianie modułu nauki w katalogu: moduł publikujesz teraz na licencji CC BY 4.0 – każdy może go używać i zmieniać, podając autora. Informacja o tym jest w oknie zgłoszenia.

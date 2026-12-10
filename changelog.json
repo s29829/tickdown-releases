@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.76",
+    "date": "2026-12-10",
+    "items": [
+      "Publiczna biblioteka modułów nauki „TickDown Learn”: strona z kategoriami, wyszukiwaniem, filtrami i opisem każdego modułu, po polsku i angielsku, także na telefonie. Ruszy pod adresem learn.tickdown.kurde.click po najbliższej aktualizacji serwera.",
+      "„Wypróbuj” na stronie modułu: próbna nauka w przeglądarce bez zakładania konta – lekcje z dwóch tematów modułu, do 3 sesji dziennie."
+    ],
+    "items_en": [
+      "A public library of learning modules, \"TickDown Learn\": a site with categories, search, filters and a description of every module, in Polish and English, also on phones. It opens at learn.tickdown.kurde.click after the next server update.",
+      "\"Try\" on a module page: trial learning in the browser without an account – lessons from two topics of the module, up to 3 sessions a day."
+    ]
+  },
+  {
     "version": "0.2.75",
     "date": "2026-12-10",
     "items": [
