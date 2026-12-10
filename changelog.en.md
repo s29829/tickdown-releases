@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.77 – 2026-12-10
+
+- TickDown Learn library (learn.tickdown.kurde.click): an "Add to TickDown" button – sign in with your TickDown account and choose a place for the module in the app: the Learn space, another one or a new one. You enter your password only in the app. It starts working after the next server update.
+- The library site shows which modules you already have, and the list can be ordered by most added.
+- Full modules from the "Catalog" section now load after you sign in to an account; without one you can try them on the library site.
+- Fix: on a new account, choosing a starter set no longer removes a learning module accepted from a link.
+
 ## 0.2.76 – 2026-12-10
 
 - A public library of learning modules, "TickDown Learn": a site with categories, search, filters and a description of every module, in Polish and English, also on phones. It opens at learn.tickdown.kurde.click after the next server update.

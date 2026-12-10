@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.77 – 2026-12-10
+
+- Biblioteka TickDown Learn (learn.tickdown.kurde.click): przycisk „Dodaj do TickDown” – logujesz się swoim kontem TickDown, a miejsce dla modułu wybierasz w aplikacji: przestrzeń Nauka, inna albo nowa. Hasło podajesz tylko w aplikacji. Zacznie działać po najbliższej aktualizacji serwera.
+- Na stronie biblioteki widać, które moduły już masz, i można ułożyć listę od najczęściej dodawanych.
+- Całe moduły z działu „Katalog” wczytasz po zalogowaniu się na konto; bez konta możesz je wypróbować na stronie biblioteki.
+- Poprawka: na nowym koncie wybór zestawu startowego nie usuwa już modułu nauki przyjętego z linku.
+
 ## 0.2.76 – 2026-12-10
 
 - Publiczna biblioteka modułów nauki „TickDown Learn”: strona z kategoriami, wyszukiwaniem, filtrami i opisem każdego modułu, po polsku i angielsku, także na telefonie. Ruszy pod adresem learn.tickdown.kurde.click po najbliższej aktualizacji serwera.

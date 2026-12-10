@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.77",
+    "date": "2026-12-10",
+    "items": [
+      "Biblioteka TickDown Learn (learn.tickdown.kurde.click): przycisk „Dodaj do TickDown” – logujesz się swoim kontem TickDown, a miejsce dla modułu wybierasz w aplikacji: przestrzeń Nauka, inna albo nowa. Hasło podajesz tylko w aplikacji. Zacznie działać po najbliższej aktualizacji serwera.",
+      "Na stronie biblioteki widać, które moduły już masz, i można ułożyć listę od najczęściej dodawanych.",
+      "Całe moduły z działu „Katalog” wczytasz po zalogowaniu się na konto; bez konta możesz je wypróbować na stronie biblioteki.",
+      "Poprawka: na nowym koncie wybór zestawu startowego nie usuwa już modułu nauki przyjętego z linku."
+    ],
+    "items_en": [
+      "TickDown Learn library (learn.tickdown.kurde.click): an \"Add to TickDown\" button – sign in with your TickDown account and choose a place for the module in the app: the Learn space, another one or a new one. You enter your password only in the app. It starts working after the next server update.",
+      "The library site shows which modules you already have, and the list can be ordered by most added.",
+      "Full modules from the \"Catalog\" section now load after you sign in to an account; without one you can try them on the library site.",
+      "Fix: on a new account, choosing a starter set no longer removes a learning module accepted from a link."
+    ]
+  },
+  {
     "version": "0.2.76",
     "date": "2026-12-10",
     "items": [
