@@ -1,5 +1,27 @@
 [
   {
+    "version": "0.2.78",
+    "date": "2026-12-10",
+    "items": [
+      "Okno „Dodaj nowy” uporządkowane według celu: Liczniki, Plan dnia, Kalendarz, Notatki, Narzędzia, Nauka, Projekty i Przestrzeń – zakładki z sekcjami, każdy rodzaj w jednym miejscu.",
+      "W zakładce „Nauka” są teraz razem moduły z paczek, materiały do nauki (fiszki, testy, luki, pary, układanie) oraz studia, kursy, harmonogram nauki i licznik „Do lekcji”.",
+      "Paleta na dole tablicy ma te same grupy co okno „Dodaj nowy”.",
+      "32 motywy kolorystyczne – 16 jasnych i 16 ciemnych, z przełącznikiem Jasne / Ciemne nad miniaturkami.",
+      "Nowe ustawienie tła (Ustawienia → Kolorystyka → Tło): jednolite, średnie albo duże różnice.",
+      "Czcionki zegara: do wyboru 10 – pięć szerokości Open Sans i pięć oryginalnych krojów.",
+      "Biblioteka TickDown Learn: panel zarządzania modułami dla moderatorów (zacznie działać po aktualizacji serwera)."
+    ],
+    "items_en": [
+      "The \"Add new\" window is organised by purpose: Counters, Daily plan, Calendar, Notes, Tools, Learning, Projects and Space – tabs with sections, every kind in one place.",
+      "The \"Learning\" tab now gathers modules from packs, study materials (flashcards, tests, gaps, pairs, arranging) and studies, courses, the study schedule and the \"Next lesson\" counter.",
+      "The palette at the bottom of the board has the same groups as the \"Add new\" window.",
+      "32 colour themes – 16 light and 16 dark, with a Light / Dark switch above the thumbnails.",
+      "New background setting (Settings → Colours → Background): solid, medium or high contrast.",
+      "Clock fonts: a choice of 10 – five widths of Open Sans and five original typefaces.",
+      "TickDown Learn library: a module management panel for moderators (starts working after the server update)."
+    ]
+  },
+  {
     "version": "0.2.77",
     "date": "2026-12-10",
     "items": [

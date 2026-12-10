@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.2.78 – 2026-12-10
+
+- Okno „Dodaj nowy” uporządkowane według celu: Liczniki, Plan dnia, Kalendarz, Notatki, Narzędzia, Nauka, Projekty i Przestrzeń – zakładki z sekcjami, każdy rodzaj w jednym miejscu.
+- W zakładce „Nauka” są teraz razem moduły z paczek, materiały do nauki (fiszki, testy, luki, pary, układanie) oraz studia, kursy, harmonogram nauki i licznik „Do lekcji”.
+- Paleta na dole tablicy ma te same grupy co okno „Dodaj nowy”.
+- 32 motywy kolorystyczne – 16 jasnych i 16 ciemnych, z przełącznikiem Jasne / Ciemne nad miniaturkami.
+- Nowe ustawienie tła (Ustawienia → Kolorystyka → Tło): jednolite, średnie albo duże różnice.
+- Czcionki zegara: do wyboru 10 – pięć szerokości Open Sans i pięć oryginalnych krojów.
+- Biblioteka TickDown Learn: panel zarządzania modułami dla moderatorów (zacznie działać po aktualizacji serwera).
+
 ## 0.2.77 – 2026-12-10
 
 - Biblioteka TickDown Learn (learn.tickdown.kurde.click): przycisk „Dodaj do TickDown” – logujesz się swoim kontem TickDown, a miejsce dla modułu wybierasz w aplikacji: przestrzeń Nauka, inna albo nowa. Hasło podajesz tylko w aplikacji. Zacznie działać po najbliższej aktualizacji serwera.

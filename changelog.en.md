@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.2.78 – 2026-12-10
+
+- The "Add new" window is organised by purpose: Counters, Daily plan, Calendar, Notes, Tools, Learning, Projects and Space – tabs with sections, every kind in one place.
+- The "Learning" tab now gathers modules from packs, study materials (flashcards, tests, gaps, pairs, arranging) and studies, courses, the study schedule and the "Next lesson" counter.
+- The palette at the bottom of the board has the same groups as the "Add new" window.
+- 32 colour themes – 16 light and 16 dark, with a Light / Dark switch above the thumbnails.
+- New background setting (Settings → Colours → Background): solid, medium or high contrast.
+- Clock fonts: a choice of 10 – five widths of Open Sans and five original typefaces.
+- TickDown Learn library: a module management panel for moderators (starts working after the server update).
+
 ## 0.2.77 – 2026-12-10
 
 - TickDown Learn library (learn.tickdown.kurde.click): an "Add to TickDown" button – sign in with your TickDown account and choose a place for the module in the app: the Learn space, another one or a new one. You enter your password only in the app. It starts working after the next server update.
