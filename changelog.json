@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.75",
+    "date": "2026-12-10",
+    "items": [
+      "Udostępnianie modułu nauki w katalogu: moduł publikujesz teraz na licencji CC BY 4.0 – każdy może go używać i zmieniać, podając autora. Informacja o tym jest w oknie zgłoszenia.",
+      "Przygotowanie do publicznej biblioteki modułów nauki na osobnej stronie: kategorie, wyszukiwanie i wbudowane kursy po stronie serwera. Sama strona pojawi się w jednej z kolejnych wersji."
+    ],
+    "items_en": [
+      "Sharing a learning module in the catalog: the module is now published under the CC BY 4.0 licence – anyone may use and adapt it with attribution. The submission window says so.",
+      "Groundwork for a public library of learning modules on its own site: categories, search and the built-in courses on the server side. The site itself will arrive in one of the next versions."
+    ]
+  },
+  {
     "version": "0.2.74",
     "date": "2026-12-09",
     "items": [

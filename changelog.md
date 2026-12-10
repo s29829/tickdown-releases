@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.75 – 2026-12-10
+
+- Udostępnianie modułu nauki w katalogu: moduł publikujesz teraz na licencji CC BY 4.0 – każdy może go używać i zmieniać, podając autora. Informacja o tym jest w oknie zgłoszenia.
+- Przygotowanie do publicznej biblioteki modułów nauki na osobnej stronie: kategorie, wyszukiwanie i wbudowane kursy po stronie serwera. Sama strona pojawi się w jednej z kolejnych wersji.
+
 ## 0.2.74 – 2026-12-09
 
 - Nowy kafelek „Harmonogram nauki”: lekcje kilku kursów bez nakładania się – codziennie w oknie godzin, co kilka dni, po kolei, ręcznie albo jako karty do wyboru na dziś (z przyciskiem „Start” i „Losuj ponownie”). Uwzględnia zajęcia na studiach, wydarzenia z kalendarza i godziny pracy; czas lekcji mierzy sam.

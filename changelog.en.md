@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.75 – 2026-12-10
+
+- Sharing a learning module in the catalog: the module is now published under the CC BY 4.0 licence – anyone may use and adapt it with attribution. The submission window says so.
+- Groundwork for a public library of learning modules on its own site: categories, search and the built-in courses on the server side. The site itself will arrive in one of the next versions.
+
 ## 0.2.74 – 2026-12-09
 
 - New "Study schedule" tile: lessons of several courses without overlaps – daily within a time window, every few days, one after another, manually or as cards to choose from for today (with "Start" and "Draw again" buttons). It takes classes, calendar events and working hours into account and measures lesson time by itself.
