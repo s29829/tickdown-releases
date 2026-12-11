@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.80",
+    "date": "2026-12-11",
+    "items": [
+      "Panel boczny: oko przy Home, Kalendarzu, Pracy, Prywatnych, Notes i Nauce ukrywa przestrzeń – zostaje mała ikonka nad „Home” (przytrzymanie – „Pokaż w panelu”). Menu przestrzeni ma submenu Udostępnianie i Zakładka. Liczniki: nowa opcja procentów w widoku pierścienia i paska – ile minęło, ile zostało, albo oba z wyróżnionym."
+    ]
+  },
+  {
     "version": "0.2.79",
     "date": "2026-12-11",
     "items": [

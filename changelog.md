@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.80 – 2026-12-11
+
+- Panel boczny: oko przy Home, Kalendarzu, Pracy, Prywatnych, Notes i Nauce ukrywa przestrzeń – zostaje mała ikonka nad „Home” (przytrzymanie – „Pokaż w panelu”). Menu przestrzeni ma submenu Udostępnianie i Zakładka. Liczniki: nowa opcja procentów w widoku pierścienia i paska – ile minęło, ile zostało, albo oba z wyróżnionym.
+
 ## 0.2.79 – 2026-12-11
 
 - **Statystyki** (Ustawienia konta → Statystyki): korzystanie z aplikacji i tworzenie treści w przekroju tygodnia, miesiąca i roku – dni aktywne, czas w aplikacji, uruchomienia, utworzone, edytowane i usunięte elementy (wg rodzaju), ukończone lekcje oraz porównanie z poprzednim okresem. Zapisywane są wyłącznie liczniki dzienne (bez treści elementów), a na koncie synchronizują się między urządzeniami. „Wyczyść statystyki” zeruje je wszędzie.

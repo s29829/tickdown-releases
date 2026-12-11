@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.80 – 2026-12-11
+
+- Panel boczny: oko przy Home, Kalendarzu, Pracy, Prywatnych, Notes i Nauce ukrywa przestrzeń – zostaje mała ikonka nad „Home” (przytrzymanie – „Pokaż w panelu”). Menu przestrzeni ma submenu Udostępnianie i Zakładka. Liczniki: nowa opcja procentów w widoku pierścienia i paska – ile minęło, ile zostało, albo oba z wyróżnionym.
+
 ## 0.2.79 – 2026-12-11
 
 - **Statistics** (Account settings → Statistics): how you use the app and create content by week, month and year – active days, time in the app, launches, items created, edited and deleted (by type), completed lessons, and a comparison with the previous period. Only daily counters are stored (never item content) and they sync between your devices with an account. “Clear statistics” resets them everywhere.
