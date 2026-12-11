@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.82",
+    "date": "2026-12-11",
+    "items": [
+      "Wyszukiwanie po nazwie w oknie „Dodaj nowy” i „Nowa przestrzeń” (lupa w nagłówku); precyzyjniejsze i płynniejsze przeciąganie kafelków na tablicy."
+    ]
+  },
+  {
     "version": "0.2.81",
     "date": "2026-12-11",
     "items": [

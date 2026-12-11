@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.82 – 2026-12-11
+
+- Wyszukiwanie po nazwie w oknie „Dodaj nowy” i „Nowa przestrzeń” (lupa w nagłówku); precyzyjniejsze i płynniejsze przeciąganie kafelków na tablicy.
+
 ## 0.2.81 – 2026-12-11
 
 - Licznik zużycia: pod dużym procentem widać teraz procent dopełniający – przy „pozostałego czasu” ile upłynęło, przy „upływu” ile zostało.
