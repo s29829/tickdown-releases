@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.81",
+    "date": "2026-12-11",
+    "items": [
+      "Licznik zużycia: pod dużym procentem widać teraz procent dopełniający – przy „pozostałego czasu” ile upłynęło, przy „upływu” ile zostało."
+    ]
+  },
+  {
     "version": "0.2.80",
     "date": "2026-12-11",
     "items": [

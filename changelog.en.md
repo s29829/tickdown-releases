@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.81 – 2026-12-11
+
+- Licznik zużycia: pod dużym procentem widać teraz procent dopełniający – przy „pozostałego czasu” ile upłynęło, przy „upływu” ile zostało.
+
 ## 0.2.80 – 2026-12-11
 
 - Panel boczny: oko przy Home, Kalendarzu, Pracy, Prywatnych, Notes i Nauce ukrywa przestrzeń – zostaje mała ikonka nad „Home” (przytrzymanie – „Pokaż w panelu”). Menu przestrzeni ma submenu Udostępnianie i Zakładka. Liczniki: nowa opcja procentów w widoku pierścienia i paska – ile minęło, ile zostało, albo oba z wyróżnionym.
