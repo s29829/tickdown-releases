@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.2.79 – 2026-12-11
+
+- **Statistics** (Account settings → Statistics): how you use the app and create content by week, month and year – active days, time in the app, launches, items created, edited and deleted (by type), completed lessons, and a comparison with the previous period. Only daily counters are stored (never item content) and they sync between your devices with an account. “Clear statistics” resets them everywhere.
+- Collecting spaces “Work” and “Private” and tile areas (tile menu → “Area”).
+
 ## 0.2.78 – 2026-12-10
 
 - The "Add new" window is organised by purpose: Counters, Daily plan, Calendar, Notes, Tools, Learning, Projects and Space – tabs with sections, every kind in one place.

@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.79",
+    "date": "2026-12-11",
+    "items": [
+      "**Statystyki** (Ustawienia konta → Statystyki): korzystanie z aplikacji i tworzenie treści w przekroju tygodnia, miesiąca i roku – dni aktywne, czas w aplikacji, uruchomienia, utworzone, edytowane i usunięte elementy (wg rodzaju), ukończone lekcje oraz porównanie z poprzednim okresem. Zapisywane są wyłącznie liczniki dzienne (bez treści elementów), a na koncie synchronizują się między urządzeniami. „Wyczyść statystyki” zeruje je wszędzie.",
+      "Przestrzenie zbiorcze „Praca” i „Prywatne” oraz obszary kafelków (menu kafelka → „Obszar”)."
+    ],
+    "items_en": [
+      "**Statistics** (Account settings → Statistics): how you use the app and create content by week, month and year – active days, time in the app, launches, items created, edited and deleted (by type), completed lessons, and a comparison with the previous period. Only daily counters are stored (never item content) and they sync between your devices with an account. “Clear statistics” resets them everywhere.",
+      "Collecting spaces “Work” and “Private” and tile areas (tile menu → “Area”)."
+    ]
+  },
+  {
     "version": "0.2.78",
     "date": "2026-12-10",
     "items": [

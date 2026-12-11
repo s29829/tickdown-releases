@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.2.79 – 2026-12-11
+
+- **Statystyki** (Ustawienia konta → Statystyki): korzystanie z aplikacji i tworzenie treści w przekroju tygodnia, miesiąca i roku – dni aktywne, czas w aplikacji, uruchomienia, utworzone, edytowane i usunięte elementy (wg rodzaju), ukończone lekcje oraz porównanie z poprzednim okresem. Zapisywane są wyłącznie liczniki dzienne (bez treści elementów), a na koncie synchronizują się między urządzeniami. „Wyczyść statystyki” zeruje je wszędzie.
+- Przestrzenie zbiorcze „Praca” i „Prywatne” oraz obszary kafelków (menu kafelka → „Obszar”).
+
 ## 0.2.78 – 2026-12-10
 
 - Okno „Dodaj nowy” uporządkowane według celu: Liczniki, Plan dnia, Kalendarz, Notatki, Narzędzia, Nauka, Projekty i Przestrzeń – zakładki z sekcjami, każdy rodzaj w jednym miejscu.
