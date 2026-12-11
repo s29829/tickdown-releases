@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.83 – 2026-12-11
+
+- Short exam from a learning module: send an exam from the module menu to chosen email addresses, including people without a TickDown account. Each person gets their own link, takes the exam in a browser and clicks “Send” at the end. Results (address, status, points, grade, who has not replied) appear in an “Exam results” box next to the module.
+
 ## 0.2.82 – 2026-12-11
 
 - Wyszukiwanie po nazwie w oknie „Dodaj nowy” i „Nowa przestrzeń” (lupa w nagłówku); precyzyjniejsze i płynniejsze przeciąganie kafelków na tablicy.

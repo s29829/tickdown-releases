@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.83 – 2026-12-11
+
+- Krótki egzamin z modułu nauki wysyłany do osób, także bez konta; wyniki w boxie
+
 ## 0.2.82 – 2026-12-11
 
 - Wyszukiwanie po nazwie w oknie „Dodaj nowy” i „Nowa przestrzeń” (lupa w nagłówku); precyzyjniejsze i płynniejsze przeciąganie kafelków na tablicy.
