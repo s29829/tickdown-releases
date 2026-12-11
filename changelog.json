@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.2.84",
+    "date": "2026-12-11",
+    "items": [
+      "Poprawka serwera: trasa strony egzaminu kolidowała z istniejącą trasą linków i PocketBase nie uruchamiał się po aktualizacji do 0.2.83."
+    ],
+    "items_en": [
+      "Server fix: the exam page route clashed with an existing link route and PocketBase failed to start after updating to 0.2.83."
+    ]
+  },
+  {
     "version": "0.2.83",
     "date": "2026-12-11",
     "items": [

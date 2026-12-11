@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.84 – 2026-12-11
+
+- Poprawka serwera: trasa strony egzaminu kolidowała z istniejącą trasą linków i PocketBase nie uruchamiał się po aktualizacji do 0.2.83.
+
 ## 0.2.83 – 2026-12-11
 
 - Krótki egzamin z modułu nauki wysyłany do osób, także bez konta; wyniki w boxie

@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.84 – 2026-12-11
+
+- Server fix: the exam page route clashed with an existing link route and PocketBase failed to start after updating to 0.2.83.
+
 ## 0.2.83 – 2026-12-11
 
 - Short exam from a learning module: send an exam from the module menu to chosen email addresses, including people without a TickDown account. Each person gets their own link, takes the exam in a browser and clicks “Send” at the end. Results (address, status, points, grade, who has not replied) appear in an “Exam results” box next to the module.
