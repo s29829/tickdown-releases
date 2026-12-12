@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.85 – 2026-12-12
+
+- Okno „Utwórz z AI” w układzie ustawień: kategorie po lewej (Ogólne, Materiał, Dni nauki, Dodatkowe i prompt), na dole model, Anuluj i Wygeneruj. To samo okno otwiera się z przycisku „Dodaj naukę z AI” i z plików lub grup plików.
+- Pliki można upuścić w oknie: pojawiają się na tablicy jako kafelek pliku lub grupa, a na liście widać ich stan i postęp wysyłki.
+- Nowa zakładka „Materiał”: rodzaj, ilość, miejsce wyniku, liczba poszczególnych elementów i obszary.
+- „Dni nauki”: domyślnie bez przypisania lekcji; można wybrać własne dni albo dodać moduł do harmonogramu nauki (losowego lub ręcznego).
+- Harmonogram nauki: usuwanie lekcji uruchomionych kursów z kalendarzy modułów (wszystkich lub wybranych), żeby nie dublowały się z kalendarzem przestrzeni.
+
 ## 0.2.84 – 2026-12-11
 
 - Poprawka serwera: trasa strony egzaminu kolidowała z istniejącą trasą linków i PocketBase nie uruchamiał się po aktualizacji do 0.2.83.

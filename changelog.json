@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.2.85",
+    "date": "2026-12-12",
+    "items": [
+      "Okno „Utwórz z AI” w układzie ustawień: kategorie po lewej (Ogólne, Materiał, Dni nauki, Dodatkowe i prompt), na dole model, Anuluj i Wygeneruj. To samo okno otwiera się z przycisku „Dodaj naukę z AI” i z plików lub grup plików.",
+      "Pliki można upuścić w oknie: pojawiają się na tablicy jako kafelek pliku lub grupa, a na liście widać ich stan i postęp wysyłki.",
+      "Nowa zakładka „Materiał”: rodzaj, ilość, miejsce wyniku, liczba poszczególnych elementów i obszary.",
+      "„Dni nauki”: domyślnie bez przypisania lekcji; można wybrać własne dni albo dodać moduł do harmonogramu nauki (losowego lub ręcznego).",
+      "Harmonogram nauki: usuwanie lekcji uruchomionych kursów z kalendarzy modułów (wszystkich lub wybranych), żeby nie dublowały się z kalendarzem przestrzeni."
+    ],
+    "items_en": [
+      "The “Create with AI” window now uses the settings layout: categories on the left (General, Material, Study days, Additional & prompt), model, Cancel and Generate at the bottom. The same window opens from “Add AI learning” and from files or file groups.",
+      "Drop files into the window: they appear on the board as a file tile or group, and the list shows their state and upload progress.",
+      "New “Material” tab: what to create, amount, where to put the result, number of items and areas.",
+      "“Study days”: no lesson assignment by default; choose your own days or add the module to a study schedule (random or manual).",
+      "Study schedule: remove lessons of started courses from module calendars (all or selected) so they do not duplicate the space calendar."
+    ]
+  },
+  {
     "version": "0.2.84",
     "date": "2026-12-11",
     "items": [

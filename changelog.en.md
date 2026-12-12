@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.85 – 2026-12-12
+
+- The “Create with AI” window now uses the settings layout: categories on the left (General, Material, Study days, Additional & prompt), model, Cancel and Generate at the bottom. The same window opens from “Add AI learning” and from files or file groups.
+- Drop files into the window: they appear on the board as a file tile or group, and the list shows their state and upload progress.
+- New “Material” tab: what to create, amount, where to put the result, number of items and areas.
+- “Study days”: no lesson assignment by default; choose your own days or add the module to a study schedule (random or manual).
+- Study schedule: remove lessons of started courses from module calendars (all or selected) so they do not duplicate the space calendar.
+
 ## 0.2.84 – 2026-12-11
 
 - Server fix: the exam page route clashed with an existing link route and PocketBase failed to start after updating to 0.2.83.
