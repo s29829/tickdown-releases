@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.86 – 2026-12-13
+
+- Dolny pasek (paleta) pokazuje teraz tylko najczęściej używane elementy: grupę, Gantta, statystyki, kalendarz, plik, Markdown, notatkę, karteczkę, listę do zrobienia, hasła przewijane, tydzień i godziny pracy.
+- Ustawienia → Ogólne → „Elementy w palecie”: sam wybierasz, co widać w dolnym pasku, plus „Przywróć domyślne”. Pozostałe elementy dodasz z okna „Dodaj nowy”.
+- Nowy kafelek „Rysunek i korekty”: płótno z piórem, zakreślaczem, strzałkami i kształtami, tło z obrazu lub PDF oraz numerowane komentarze z listą zadań.
+
 ## 0.2.85 – 2026-12-12
 
 - Okno „Utwórz z AI” w układzie ustawień: kategorie po lewej (Ogólne, Materiał, Dni nauki, Dodatkowe i prompt), na dole model, Anuluj i Wygeneruj. To samo okno otwiera się z przycisku „Dodaj naukę z AI” i z plików lub grup plików.

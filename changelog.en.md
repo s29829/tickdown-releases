@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.86 – 2026-12-13
+
+- The bottom bar (palette) now shows only the most used items: group, Gantt, statistics, calendar, file, Markdown, note, sticky note, to-do list, scrolling phrases, week and work hours.
+- Settings → General → “Palette items”: choose what appears in the bottom bar, with “Restore defaults”. Other items are still available in the “Add new” window.
+- New “Sketch and review” tile: a canvas with pen, marker, arrows and shapes, an image or PDF background, and numbered comments with a task list.
+
 ## 0.2.85 – 2026-12-12
 
 - The “Create with AI” window now uses the settings layout: categories on the left (General, Material, Study days, Additional & prompt), model, Cancel and Generate at the bottom. The same window opens from “Add AI learning” and from files or file groups.

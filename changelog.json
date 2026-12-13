@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.86",
+    "date": "2026-12-13",
+    "items": [
+      "Dolny pasek (paleta) pokazuje teraz tylko najczęściej używane elementy: grupę, Gantta, statystyki, kalendarz, plik, Markdown, notatkę, karteczkę, listę do zrobienia, hasła przewijane, tydzień i godziny pracy.",
+      "Ustawienia → Ogólne → „Elementy w palecie”: sam wybierasz, co widać w dolnym pasku, plus „Przywróć domyślne”. Pozostałe elementy dodasz z okna „Dodaj nowy”.",
+      "Nowy kafelek „Rysunek i korekty”: płótno z piórem, zakreślaczem, strzałkami i kształtami, tło z obrazu lub PDF oraz numerowane komentarze z listą zadań."
+    ],
+    "items_en": [
+      "The bottom bar (palette) now shows only the most used items: group, Gantt, statistics, calendar, file, Markdown, note, sticky note, to-do list, scrolling phrases, week and work hours.",
+      "Settings → General → “Palette items”: choose what appears in the bottom bar, with “Restore defaults”. Other items are still available in the “Add new” window.",
+      "New “Sketch and review” tile: a canvas with pen, marker, arrows and shapes, an image or PDF background, and numbered comments with a task list."
+    ]
+  },
+  {
     "version": "0.2.85",
     "date": "2026-12-12",
     "items": [
