@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.89",
+    "date": "2026-12-13",
+    "items": [
+      "Okno Udostępnianie: w „Linki / e-mail” i „Współpraca” widać teraz tabelę elementów do udostępnienia – pole wyboru, ikona i nazwa, typ oraz zawartość, jak w widoku listy tablicy.",
+      "Link: odznaczone elementy (grupa razem z zawartością) nie trafiają do podglądu; nowe elementy wchodzą same.",
+      "Współpraca: przed włączeniem odznaczone elementy zostają tylko u Ciebie; po włączeniu zaznaczenie decyduje, czy element jest na tablicy zespołu, czy „tylko u mnie”."
+    ],
+    "items_en": [
+      "Sharing window: “Links / e-mail” and “Collaboration” now show a table of items to share – checkbox, icon and name, type and content, like the board list view.",
+      "Links: unchecked items (a group together with its contents) are left out of the view; new items join automatically.",
+      "Collaboration: before enabling, unchecked items stay only with you; once enabled, the checkbox decides whether an item is on the team board or “only me”."
+    ]
+  },
+  {
     "version": "0.2.88",
     "date": "2026-12-13",
     "items": [

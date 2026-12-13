@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.89 – 2026-12-13
+
+- Sharing window: “Links / e-mail” and “Collaboration” now show a table of items to share – checkbox, icon and name, type and content, like the board list view.
+- Links: unchecked items (a group together with its contents) are left out of the view; new items join automatically.
+- Collaboration: before enabling, unchecked items stay only with you; once enabled, the checkbox decides whether an item is on the team board or “only me”.
+
 ## 0.2.88 – 2026-12-13
 
 - A “Share for viewing” icon on tiles that can be shown to others (notes, tables, lists, calendar, projects, countdowns, learning material). Personal data – medication, voice notes, work time, learning progress – does not have it.

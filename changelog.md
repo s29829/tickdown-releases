@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.89 – 2026-12-13
+
+- Okno Udostępnianie: w „Linki / e-mail” i „Współpraca” widać teraz tabelę elementów do udostępnienia – pole wyboru, ikona i nazwa, typ oraz zawartość, jak w widoku listy tablicy.
+- Link: odznaczone elementy (grupa razem z zawartością) nie trafiają do podglądu; nowe elementy wchodzą same.
+- Współpraca: przed włączeniem odznaczone elementy zostają tylko u Ciebie; po włączeniu zaznaczenie decyduje, czy element jest na tablicy zespołu, czy „tylko u mnie”.
+
 ## 0.2.88 – 2026-12-13
 
 - Ikonka „Udostępnij do wglądu” na kafelkach, które można pokazać innym (notatki, tabele, listy, kalendarz, projekty, odliczanie, materiały do nauki). Dane osobiste – leki, nagrania, czas pracy, postęp nauki – nie mają jej.
