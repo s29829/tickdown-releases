@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.88",
+    "date": "2026-12-13",
+    "items": [
+      "Ikonka „Udostępnij do wglądu” na kafelkach, które można pokazać innym (notatki, tabele, listy, kalendarz, projekty, odliczanie, materiały do nauki). Dane osobiste – leki, nagrania, czas pracy, postęp nauki – nie mają jej.",
+      "Link do podglądu: możesz wybrać, które elementy mają w nim być. Odznaczenie grupy wyłącza też jej zawartość, a nowe elementy wchodzą do linku automatycznie.",
+      "Statystyki tablicy nie są już udostępniane (w linku i w Inspiracji).",
+      "Współpraca: nowa pozycja menu „Tylko u mnie” – element wspólnej przestrzeni zostaje tylko w Twoim koncie i znika z tablicy zespołu. „Pokaż na tablicy zespołu” przywraca go."
+    ],
+    "items_en": [
+      "A “Share for viewing” icon on tiles that can be shown to others (notes, tables, lists, calendar, projects, countdowns, learning material). Personal data – medication, voice notes, work time, learning progress – does not have it.",
+      "View links: choose which items are included. Unchecking a group also removes its contents, and new items join the link automatically.",
+      "Board statistics are no longer shared (in links and in Inspiration).",
+      "Collaboration: new menu item “Only me” – an item of a shared space stays only in your account and disappears from the team board. “Show on the team board” brings it back."
+    ]
+  },
+  {
     "version": "0.2.87",
     "date": "2026-12-13",
     "items": [

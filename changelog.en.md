@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.88 – 2026-12-13
+
+- A “Share for viewing” icon on tiles that can be shown to others (notes, tables, lists, calendar, projects, countdowns, learning material). Personal data – medication, voice notes, work time, learning progress – does not have it.
+- View links: choose which items are included. Unchecking a group also removes its contents, and new items join the link automatically.
+- Board statistics are no longer shared (in links and in Inspiration).
+- Collaboration: new menu item “Only me” – an item of a shared space stays only in your account and disappears from the team board. “Show on the team board” brings it back.
+
 ## 0.2.87 – 2026-12-13
 
 - New Sharing window (icon in the space row): a link to copy or sending by email with an open history, collaboration, and inspiration with element and link selection.

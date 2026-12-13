@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.88 – 2026-12-13
+
+- Ikonka „Udostępnij do wglądu” na kafelkach, które można pokazać innym (notatki, tabele, listy, kalendarz, projekty, odliczanie, materiały do nauki). Dane osobiste – leki, nagrania, czas pracy, postęp nauki – nie mają jej.
+- Link do podglądu: możesz wybrać, które elementy mają w nim być. Odznaczenie grupy wyłącza też jej zawartość, a nowe elementy wchodzą do linku automatycznie.
+- Statystyki tablicy nie są już udostępniane (w linku i w Inspiracji).
+- Współpraca: nowa pozycja menu „Tylko u mnie” – element wspólnej przestrzeni zostaje tylko w Twoim koncie i znika z tablicy zespołu. „Pokaż na tablicy zespołu” przywraca go.
+
 ## 0.2.87 – 2026-12-13
 
 - Nowe okno Udostępnianie (ikonka w wierszu przestrzeni): link do skopiowania albo wysłanie na e-mail z historią otwarć, współpraca i inspiracja z wyborem elementów oraz powiązań.
