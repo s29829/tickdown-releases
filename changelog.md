@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.90 – 2026-12-13
+
+- Moduł nauki wygenerowany z AI dostaje krótki tytuł dotyczący zagadnienia (AI proponuje nazwę 1–3 słowa) zamiast długiego opisu tematu. Poprawki w udostępnianiu boxów.
+
 ## 0.2.89 – 2026-12-13
 
 - Okno Udostępnianie: w „Linki / e-mail” i „Współpraca” widać teraz tabelę elementów do udostępnienia – pole wyboru, ikona i nazwa, typ oraz zawartość, jak w widoku listy tablicy.

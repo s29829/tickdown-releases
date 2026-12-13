@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.90",
+    "date": "2026-12-13",
+    "items": [
+      "Moduł nauki wygenerowany z AI dostaje krótki tytuł dotyczący zagadnienia (AI proponuje nazwę 1–3 słowa) zamiast długiego opisu tematu. Poprawki w udostępnianiu boxów."
+    ]
+  },
+  {
     "version": "0.2.89",
     "date": "2026-12-13",
     "items": [

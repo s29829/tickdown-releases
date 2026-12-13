@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.90 – 2026-12-13
+
+- Moduł nauki wygenerowany z AI dostaje krótki tytuł dotyczący zagadnienia (AI proponuje nazwę 1–3 słowa) zamiast długiego opisu tematu. Poprawki w udostępnianiu boxów.
+
 ## 0.2.89 – 2026-12-13
 
 - Sharing window: “Links / e-mail” and “Collaboration” now show a table of items to share – checkbox, icon and name, type and content, like the board list view.
