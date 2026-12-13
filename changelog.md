@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.87 – 2026-12-13
+
+- Nowe okno Udostępnianie (ikonka w wierszu przestrzeni): link do skopiowania albo wysłanie na e-mail z historią otwarć, współpraca i inspiracja z wyborem elementów oraz powiązań.
+
 ## 0.2.86 – 2026-12-13
 
 - Dolny pasek (paleta) pokazuje teraz tylko najczęściej używane elementy: grupę, Gantta, statystyki, kalendarz, plik, Markdown, notatkę, karteczkę, listę do zrobienia, hasła przewijane, tydzień i godziny pracy.

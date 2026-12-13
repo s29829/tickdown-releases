@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.87 – 2026-12-13
+
+- New Sharing window (icon in the space row): a link to copy or sending by email with an open history, collaboration, and inspiration with element and link selection.
+
 ## 0.2.86 – 2026-12-13
 
 - The bottom bar (palette) now shows only the most used items: group, Gantt, statistics, calendar, file, Markdown, note, sticky note, to-do list, scrolling phrases, week and work hours.

@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.2.87",
+    "date": "2026-12-13",
+    "items": [
+      "Nowe okno Udostępnianie (ikonka w wierszu przestrzeni): link do skopiowania albo wysłanie na e-mail z historią otwarć, współpraca i inspiracja z wyborem elementów oraz powiązań."
+    ],
+    "items_en": [
+      "New Sharing window (icon in the space row): a link to copy or sending by email with an open history, collaboration, and inspiration with element and link selection."
+    ]
+  },
+  {
     "version": "0.2.86",
     "date": "2026-12-13",
     "items": [
