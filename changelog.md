@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.91 – 2026-12-14
+
+- Okno Udostępnianie ma po lewej tryby Link, Udostępnianie i Inspiracja. W Linku i Udostępnianiu kroki to: Do kogo (pole z przeciąganiem pliku CSV, lista osób z dostępem i prawami), Zawartość, Parametry. Inspiracja to jeden krok.
+
 ## 0.2.90 – 2026-12-13
 
 - Moduł nauki wygenerowany z AI dostaje krótki tytuł dotyczący zagadnienia (AI proponuje nazwę 1–3 słowa) zamiast długiego opisu tematu. Poprawki w udostępnianiu boxów.

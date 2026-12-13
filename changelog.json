@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.91",
+    "date": "2026-12-14",
+    "items": [
+      "Okno Udostępnianie ma po lewej tryby Link, Udostępnianie i Inspiracja. W Linku i Udostępnianiu kroki to: Do kogo (pole z przeciąganiem pliku CSV, lista osób z dostępem i prawami), Zawartość, Parametry. Inspiracja to jeden krok."
+    ]
+  },
+  {
     "version": "0.2.90",
     "date": "2026-12-13",
     "items": [
