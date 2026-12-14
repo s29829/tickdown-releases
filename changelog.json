@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.96",
+    "date": "2026-12-14",
+    "items": [
+      "Okno „Harmonogramy” ma układ jak Ustawienia: tytuł i wyszukiwanie u góry, kategorie po lewej, przyciski na dole po prawej."
+    ]
+  },
+  {
     "version": "0.2.95",
     "date": "2026-12-14",
     "items": [

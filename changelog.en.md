@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.96 – 2026-12-14
+
+- Okno „Harmonogramy” ma układ jak Ustawienia: tytuł i wyszukiwanie u góry, kategorie po lewej, przyciski na dole po prawej.
+
 ## 0.2.95 – 2026-12-14
 
 - Okno „Harmonogramy” zawiera tabelę pór lekcji wszystkich kursów (kolizje, zbiorcze czyszczenie i ustawianie cykli, usuwanie lekcji z kalendarzy). Kurs może mieć tryb „bez stałych pór”.
