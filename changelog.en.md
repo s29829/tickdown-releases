@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.92 – 2026-12-14
+
+- Nowy przycisk „Harmonogramy” na przestrzeniach z modułem nauki: lista wszystkich harmonogramów nauki z ustawieniami, przejściem do kafelka i usunięciem do Kosza.
+
 ## 0.2.91 – 2026-12-14
 
 - Okno Udostępnianie ma po lewej tryby Link, Udostępnianie i Inspiracja. W Linku i Udostępnianiu kroki to: Do kogo (pole z przeciąganiem pliku CSV, lista osób z dostępem i prawami), Zawartość, Parametry. Inspiracja to jeden krok.
