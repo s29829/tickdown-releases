@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.94 – 2026-12-14
+
+- Okno „Harmonogramy” pokazuje listę. Na kafelku harmonogramu przycisk „Przenieś pod harmonogram” zdejmuje kursom własne godziny i oddaje je harmonogramowi.
+
 ## 0.2.93 – 2026-12-14
 
 - Kafelek harmonogramu nauki pokazuje też własne pory lekcji kursów (te z kalendarza i przypomnień), także w trybie losowym.
