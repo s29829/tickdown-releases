@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.2.97 – 2026-12-14
+
+- Sketch editor: tools in a horizontal bar above the canvas, buttons (Background, Save as…, Export, Close) in the footer.
+- Phone: full-screen editor, tools from a single button, a separate “File” menu (save version, background, export) and close.
+- PNG export with comments (markers and a list below the image) or just the image with the drawn marks; copy the image or the comments as text.
+- “Save as…” saves a new version of the drawing as a separate tile.
+- New “Review & mark up” button in the image and PDF preview opens the file in the sketch editor.
+
 ## 0.2.96 – 2026-12-14
 
 - Okno „Harmonogramy” ma układ jak Ustawienia: tytuł i wyszukiwanie u góry, kategorie po lewej, przyciski na dole po prawej.

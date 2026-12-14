@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.2.97 – 2026-12-14
+
+- Edytor rysunku: narzędzia w poziomym pasku nad płótnem, przyciski (Tło, Zapisz jako…, Eksport, Zamknij) w stopce.
+- Telefon: edytor na pełnym ekranie, narzędzia z jednego przycisku, osobne menu „Plik” (zapis wersji, tło, eksport) i zamknięcie.
+- Eksport PNG z komentarzami (znaczniki i lista pod obrazem) albo sam obraz z dorysowanymi kreskami; kopiowanie obrazu i komentarzy jako tekstu.
+- „Zapisz jako…” – zapis nowej wersji rysunku jako osobnego kafelka.
+- W podglądzie obrazu i PDF nowy przycisk „Zrób korekty” – otwiera plik w edytorze rysunku.
+
 ## 0.2.96 – 2026-12-14
 
 - Okno „Harmonogramy” ma układ jak Ustawienia: tytuł i wyszukiwanie u góry, kategorie po lewej, przyciski na dole po prawej.
