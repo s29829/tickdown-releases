@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.93",
+    "date": "2026-12-14",
+    "items": [
+      "Kafelek harmonogramu nauki pokazuje też własne pory lekcji kursów (te z kalendarza i przypomnień), także w trybie losowym."
+    ]
+  },
+  {
     "version": "0.2.92",
     "date": "2026-12-14",
     "items": [

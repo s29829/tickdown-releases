@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.93 – 2026-12-14
+
+- Kafelek harmonogramu nauki pokazuje też własne pory lekcji kursów (te z kalendarza i przypomnień), także w trybie losowym.
+
 ## 0.2.92 – 2026-12-14
 
 - Nowy przycisk „Harmonogramy” na przestrzeniach z modułem nauki: lista wszystkich harmonogramów nauki z ustawieniami, przejściem do kafelka i usunięciem do Kosza.
