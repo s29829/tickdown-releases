@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.95",
+    "date": "2026-12-14",
+    "items": [
+      "Okno „Harmonogramy” zawiera tabelę pór lekcji wszystkich kursów (kolizje, zbiorcze czyszczenie i ustawianie cykli, usuwanie lekcji z kalendarzy). Kurs może mieć tryb „bez stałych pór”."
+    ]
+  },
+  {
     "version": "0.2.94",
     "date": "2026-12-14",
     "items": [
