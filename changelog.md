@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.2.98 – 2026-12-15
+
+- Statystyki nauki: nowy przycisk „Statystyki” obok „Harmonogramów” w pasku przestrzeni. Okno pokazuje łącznie kursy, lekcje, czas nauki, skuteczność i serię dni (z wyborem okresu: 7 dni / 30 dni / od początku) oraz szczegóły wybranego kursu: lekcje ze stanem i wynikiem, tematy, rundy, egzaminy próbne i ostatnie sesje.
+
 ## 0.2.97 – 2026-12-14
 
 - Edytor rysunku: narzędzia w poziomym pasku nad płótnem, przyciski (Tło, Zapisz jako…, Eksport, Zamknij) w stopce.

@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.2.98 – 2026-12-15
+
+- Learning statistics: new “Statistics” button next to “Schedules” in the space bar. The window shows courses, lessons, study time, accuracy and streak overall (7 days / 30 days / all time) and details of a chosen course: lessons with state and score, topics, rounds, practice exams and recent sessions.
+
 ## 0.2.97 – 2026-12-14
 
 - Sketch editor: tools in a horizontal bar above the canvas, buttons (Background, Save as…, Export, Close) in the footer.
