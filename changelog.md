@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.2.99 – 2026-12-15
+
+- Nowa ikona aplikacji: notes z piórem na fioletowym, wypukłym tle (3D).
+- Ustawienia → Dock → „Wygląd ikony aplikacji”: 12 ikon do wyboru (notes z ołówkiem / pędzlem, planer, lista zadań, stoper, klepsydra, kafelki i inne). Domyślna ikona zostaje także po zamknięciu programu, pozostałe widać, gdy aplikacja działa.
+- Nowe edytory: blokowy, szesnastkowy (hex) i czysty tekst.
+
 ## 0.2.98 – 2026-12-15
 
 - Statystyki nauki: nowy przycisk „Statystyki” obok „Harmonogramów” w pasku przestrzeni. Okno pokazuje łącznie kursy, lekcje, czas nauki, skuteczność i serię dni (z wyborem okresu: 7 dni / 30 dni / od początku) oraz szczegóły wybranego kursu: lekcje ze stanem i wynikiem, tematy, rundy, egzaminy próbne i ostatnie sesje.

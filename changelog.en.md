@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.2.99 – 2026-12-15
+
+- New app icon: a notebook with a fountain pen on a purple, glossy 3D background.
+- Settings → Dock → “App icon style”: 12 icons to choose from (notebook with pencil / brush, planner, checklist, stopwatch, hourglass, tiles and more). The default icon also stays when the app is closed; the others show while the app is running.
+- New editors: block, hex and plain text.
+
 ## 0.2.98 – 2026-12-15
 
 - Learning statistics: new “Statistics” button next to “Schedules” in the space bar. The window shows courses, lessons, study time, accuracy and streak overall (7 days / 30 days / all time) and details of a chosen course: lessons with state and score, topics, rounds, practice exams and recent sessions.

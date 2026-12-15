@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.99",
+    "date": "2026-12-15",
+    "items": [
+      "Nowa ikona aplikacji: notes z piórem na fioletowym, wypukłym tle (3D).",
+      "Ustawienia → Dock → „Wygląd ikony aplikacji”: 12 ikon do wyboru (notes z ołówkiem / pędzlem, planer, lista zadań, stoper, klepsydra, kafelki i inne). Domyślna ikona zostaje także po zamknięciu programu, pozostałe widać, gdy aplikacja działa.",
+      "Nowe edytory: blokowy, szesnastkowy (hex) i czysty tekst."
+    ],
+    "items_en": [
+      "New app icon: a notebook with a fountain pen on a purple, glossy 3D background.",
+      "Settings → Dock → “App icon style”: 12 icons to choose from (notebook with pencil / brush, planner, checklist, stopwatch, hourglass, tiles and more). The default icon also stays when the app is closed; the others show while the app is running.",
+      "New editors: block, hex and plain text."
+    ]
+  },
+  {
     "version": "0.2.98",
     "date": "2026-12-15",
     "items": [
