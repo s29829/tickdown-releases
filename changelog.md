@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.2.100 – 2026-12-15
+
+- Edytor blokowy: nowy blok „Strona” – osobny dokument w dokumencie, z okruszkami, spisem stron w panelu i zapisem w Markdown. Można budować dokumenty wielostronicowe (strony w stronach).
+- Edytor blokowy działa teraz bezpośrednio w boxie: na dużych kafelkach (6×2 i większych) cały edytor – pasek narzędzi, strony, szukanie, nawigacja – jest w kafelku, z automatycznym zapisem. Mniejsze kafelki zostają z podglądem i oknem po dwukliku.
+- Gotowe, wypełnione dokumenty w kreatorze „Dodaj nowy” → Edytor blokowy: przegląd możliwości, zeszyt wielostronicowy, wiki zespołu, notatki z kursu, plan podróży, dziennik i plan tygodnia.
+- Edytor blokowy: ikony jednokolorowe zamiast emoji, większe pola zadań, większe odstępy między wierszami na kafelku i w oknie.
+
 ## 0.2.99 – 2026-12-15
 
 - Nowa ikona aplikacji: notes z piórem na fioletowym, wypukłym tle (3D).

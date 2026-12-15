@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.2.100 – 2026-12-15
+
+- Block editor: a new “Page” block – a separate document inside a document, with breadcrumbs, a page list in the side panel and Markdown export. You can build multi-page documents (pages within pages).
+- The block editor now works right inside the box: on large tiles (6×2 and bigger) the whole editor – toolbar, pages, search, navigation – sits in the tile with automatic saving. Smaller tiles keep the preview and the window on double-click.
+- Ready-made filled documents in “Add new” → Block editor: feature tour, multi-page notebook, team wiki, course notes, trip plan, journal and weekly plan.
+- Block editor: monochrome icons instead of emoji, larger task checkboxes, more spacing between rows on the tile and in the window.
+
 ## 0.2.99 – 2026-12-15
 
 - New app icon: a notebook with a fountain pen on a purple, glossy 3D background.

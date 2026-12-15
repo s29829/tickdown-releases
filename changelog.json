@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.2.100",
+    "date": "2026-12-15",
+    "items": [
+      "Edytor blokowy: nowy blok „Strona” – osobny dokument w dokumencie, z okruszkami, spisem stron w panelu i zapisem w Markdown. Można budować dokumenty wielostronicowe (strony w stronach).",
+      "Edytor blokowy działa teraz bezpośrednio w boxie: na dużych kafelkach (6×2 i większych) cały edytor – pasek narzędzi, strony, szukanie, nawigacja – jest w kafelku, z automatycznym zapisem. Mniejsze kafelki zostają z podglądem i oknem po dwukliku.",
+      "Gotowe, wypełnione dokumenty w kreatorze „Dodaj nowy” → Edytor blokowy: przegląd możliwości, zeszyt wielostronicowy, wiki zespołu, notatki z kursu, plan podróży, dziennik i plan tygodnia.",
+      "Edytor blokowy: ikony jednokolorowe zamiast emoji, większe pola zadań, większe odstępy między wierszami na kafelku i w oknie."
+    ],
+    "items_en": [
+      "Block editor: a new “Page” block – a separate document inside a document, with breadcrumbs, a page list in the side panel and Markdown export. You can build multi-page documents (pages within pages).",
+      "The block editor now works right inside the box: on large tiles (6×2 and bigger) the whole editor – toolbar, pages, search, navigation – sits in the tile with automatic saving. Smaller tiles keep the preview and the window on double-click.",
+      "Ready-made filled documents in “Add new” → Block editor: feature tour, multi-page notebook, team wiki, course notes, trip plan, journal and weekly plan.",
+      "Block editor: monochrome icons instead of emoji, larger task checkboxes, more spacing between rows on the tile and in the window."
+    ]
+  },
+  {
     "version": "0.2.99",
     "date": "2026-12-15",
     "items": [
