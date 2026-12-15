@@ -1,11 +1,14 @@
 # TickDown – historia zmian
 
-## 0.2.100 – 2026-12-15
+## 0.3.1 – 2026-12-15
 
 - Nowa ikona aplikacji: kolorowy stoper rysowany jako wektor – ostra także w dużych rozmiarach (Dock, Finder, Android, PWA).
 - Ustawienia → Ikona aplikacji: wybór ikony z miniatur, tryb Kolor / Jasny / Ciemny, gotowe gradienty tła i własny kolor.
 - Ustawienia → Ikona w Docku: typ ikony, kolorystyka i kolor wskazówki wybierane z próbek, plakietka z licznikami.
 - Alerty systemowe: czerwona kropka na ikonie w Docku, gdy aplikacja czeka na reakcję (zaproszenie, przesyłka, zmiany do decyzji, nowa wersja).
+
+## 0.2.100 – 2026-12-15
+
 - Edytor blokowy: nowy blok „Strona” – osobny dokument w dokumencie, z okruszkami, spisem stron w panelu i zapisem w Markdown. Można budować dokumenty wielostronicowe (strony w stronach).
 - Edytor blokowy działa teraz bezpośrednio w boxie: na dużych kafelkach (6×2 i większych) cały edytor – pasek narzędzi, strony, szukanie, nawigacja – jest w kafelku, z automatycznym zapisem. Mniejsze kafelki zostają z podglądem i oknem po dwukliku.
 - Gotowe, wypełnione dokumenty w kreatorze „Dodaj nowy” → Edytor blokowy: przegląd możliwości, zeszyt wielostronicowy, wiki zespołu, notatki z kursu, plan podróży, dziennik i plan tygodnia.
