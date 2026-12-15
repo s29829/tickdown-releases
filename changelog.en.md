@@ -2,6 +2,10 @@
 
 ## 0.2.100 – 2026-12-15
 
+- New app icon: a colourful stopwatch drawn as a vector – sharp at any size (Dock, Finder, Android, PWA).
+- Settings → App icon: pick the icon from thumbnails, Colour / Light / Dark mode, ready-made background gradients and a custom colour.
+- Settings → Dock icon: icon type, colour scheme and hand colour chosen from swatches, badge with timer counts.
+- System alerts: a red dot on the Dock icon when the app needs your attention (an invitation, something sent to you, changes to decide, a new version).
 - Block editor: a new “Page” block – a separate document inside a document, with breadcrumbs, a page list in the side panel and Markdown export. You can build multi-page documents (pages within pages).
 - The block editor now works right inside the box: on large tiles (6×2 and bigger) the whole editor – toolbar, pages, search, navigation – sits in the tile with automatic saving. Smaller tiles keep the preview and the window on double-click.
 - Ready-made filled documents in “Add new” → Block editor: feature tour, multi-page notebook, team wiki, course notes, trip plan, journal and weekly plan.
