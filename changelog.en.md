@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.3 – 2026-12-16
+
+- Game link for people without an account: a "Guest link" button in the game window – the guest plays in the browser (solo or against the computer) and you set the number of games per person and in total, plus the link's validity (1–30 days).
+- A guest page with a games-left bar and an invitation to create an account; expired and revoked links stop working.
+- The "Guest link" window lists your links with usage and lets you revoke them.
+
 ## 0.3.2 – 2026-12-16
 
 - Games on tiles: Snake, Tetris, 2048, tic-tac-toe, Connect 4, checkers, Minesweeper, 15-puzzle, Lights Out and Pong – solo, against the computer, on one screen or online (e-mail invitation, races on the same layout).

@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.3 – 2026-12-16
+
+- Link do gry dla osób bez konta: w oknie gry przycisk „Link dla gości” – gość gra w przeglądarce (solo albo z komputerem), a Ty ustalasz limit partii na osobę i łącznie oraz ważność linku (1–30 dni).
+- Strona gościa z paskiem pozostałych partii i zaproszeniem do założenia konta; wygasłe i wycofane linki przestają działać.
+- Okno „Link dla gości” pokazuje Twoje linki z zużyciem partii i pozwala je wycofać.
+
 ## 0.3.2 – 2026-12-16
 
 - Gry w kafelkach: Wąż, Tetris, 2048, kółko i krzyżyk, 4 w rzędzie, warcaby, Saper, Piętnastka, Lights Out i Pong – solo, z komputerem, na jednym ekranie albo przez sieć (zaproszenie e-mailem, wyścig na tym samym ułożeniu).

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.3",
+    "date": "2026-12-16",
+    "items": [
+      "Link do gry dla osób bez konta: w oknie gry przycisk „Link dla gości” – gość gra w przeglądarce (solo albo z komputerem), a Ty ustalasz limit partii na osobę i łącznie oraz ważność linku (1–30 dni).",
+      "Strona gościa z paskiem pozostałych partii i zaproszeniem do założenia konta; wygasłe i wycofane linki przestają działać.",
+      "Okno „Link dla gości” pokazuje Twoje linki z zużyciem partii i pozwala je wycofać."
+    ],
+    "items_en": [
+      "Game link for people without an account: a \"Guest link\" button in the game window – the guest plays in the browser (solo or against the computer) and you set the number of games per person and in total, plus the link's validity (1–30 days).",
+      "A guest page with a games-left bar and an invitation to create an account; expired and revoked links stop working.",
+      "The \"Guest link\" window lists your links with usage and lets you revoke them."
+    ]
+  },
+  {
     "version": "0.3.2",
     "date": "2026-12-16",
     "items": [
