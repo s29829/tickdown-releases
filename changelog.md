@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.2 – 2026-12-16
+
+- Gry w kafelkach: Wąż, Tetris, 2048, kółko i krzyżyk, 4 w rzędzie, warcaby, Saper, Piętnastka, Lights Out i Pong – solo, z komputerem, na jednym ekranie albo przez sieć (zaproszenie e-mailem, wyścig na tym samym ułożeniu).
+- Nowa gra Klejnoty (match-3): grafika do wyboru – klasyczna 8-bitowa albo pełny kolor, animacje zamiany, łączenia i znikania rzędów, wyścig online.
+- Nowa gra Bańki (strzelanie bańkami): linia wiodąca, celowanie myszą lub klawiaturą (← → z płynnym rozpędzaniem, Shift – dokładniej, spacja – strzał), grafika 8-bitowa lub pełny kolor, wyścig online.
+- Pasek ikon gier w oknie gry w jednym rzędzie z przewijaniem w bok.
+
 ## 0.3.1 – 2026-12-15
 
 - Nowa ikona aplikacji: kolorowy stoper rysowany jako wektor – ostra także w dużych rozmiarach (Dock, Finder, Android, PWA).

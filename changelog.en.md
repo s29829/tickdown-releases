@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.2 – 2026-12-16
+
+- Games on tiles: Snake, Tetris, 2048, tic-tac-toe, Connect 4, checkers, Minesweeper, 15-puzzle, Lights Out and Pong – solo, against the computer, on one screen or online (e-mail invitation, races on the same layout).
+- New game Gems (match-3): choice of classic 8-bit or full-colour graphics, swap, match and row-clearing animations, online race.
+- New game Bubbles (bubble shooter): guide line, aiming with the mouse or keyboard (← → with smooth acceleration, Shift – fine, space – fire), 8-bit or full-colour graphics, online race.
+- The game icon bar in the game window is a single row with sideways scrolling.
+
 ## 0.3.1 – 2026-12-15
 
 - New app icon: a colourful stopwatch drawn as a vector – sharp at any size (Dock, Finder, Android, PWA).
