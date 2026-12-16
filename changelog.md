@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.4 – 2026-12-16
+
+- Link do gry dla gości: strona dopasowana do telefonu – plansza zajmuje dostępną wysokość i szerokość ekranu, nakładka startowa nie jest przycinana.
+- Gość z linku widzi tylko przycisk „Start” (bez trybu „Graj z innymi”, który wymaga konta).
+
 ## 0.3.3 – 2026-12-16
 
 - Link do gry dla osób bez konta: w oknie gry przycisk „Link dla gości” – gość gra w przeglądarce (solo albo z komputerem), a Ty ustalasz limit partii na osobę i łącznie oraz ważność linku (1–30 dni).

@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.4 – 2026-12-16
+
+- Guest game link: page fitted to phones – the board uses the available screen height and width, and the start overlay is no longer clipped.
+- A guest opening the link sees only a "Start" button (no "Play with others", which needs an account).
+
 ## 0.3.3 – 2026-12-16
 
 - Game link for people without an account: a "Guest link" button in the game window – the guest plays in the browser (solo or against the computer) and you set the number of games per person and in total, plus the link's validity (1–30 days).
