@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.6 – 2026-12-17
+
+- Nowy kafelek „Tańce”: 14 tańców (cha-cha, rumba, walc, tango, fokstrot, quickstep, samba, jive, salsa i inne), kroki partnera i partnerki na parkiecie, obroty pary, odtwarzanie krok po kroku, podkład muzyczny i ustawienia wyglądu z przyciskiem przywracania domyślnych.
+
 ## 0.3.5 – 2026-12-17
 
 - Poprawki bezpieczeństwa konta i serwera: zmiana adresu zapasowego wymaga podania obecnego hasła (a właściciel dostaje o tym wiadomość na adres główny), zablokowane konto traci dostęp od razu, a limity zaproszeń, linków do podglądu, ponagleń w grach i przywracania z migawek są dokładniej pilnowane.
