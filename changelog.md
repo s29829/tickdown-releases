@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.7 – 2026-12-17
+
+- Ustawienia na telefonie: szybkie przełączniki w arkuszu (powiadomienia, dźwięk, ciche godziny, ciemny motyw) oraz lista kategorii na pełnym ekranie z osobnym ekranem każdej kategorii
+
 ## 0.3.6 – 2026-12-17
 
 - Nowy kafelek „Tańce”: 14 tańców (cha-cha, rumba, walc, tango, fokstrot, quickstep, samba, jive, salsa i inne), kroki partnera i partnerki na parkiecie, obroty pary, odtwarzanie krok po kroku, podkład muzyczny i ustawienia wyglądu z przyciskiem przywracania domyślnych.

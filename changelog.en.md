@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.7 – 2026-12-17
+
+- Phone settings: quick toggles in the sheet (notifications, sound, quiet hours, dark theme) and a full-screen category list with separate screens
+
 ## 0.3.6 – 2026-12-17
 
 - Nowy kafelek „Tańce”: 14 tańców (cha-cha, rumba, walc, tango, fokstrot, quickstep, samba, jive, salsa i inne), kroki partnera i partnerki na parkiecie, obroty pary, odtwarzanie krok po kroku, podkład muzyczny i ustawienia wyglądu z przyciskiem przywracania domyślnych.
