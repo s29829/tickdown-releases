@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.9 – 2026-12-17
+
+- Ustawienia na telefonie: nowy wygląd listy kategorii (ikony w ramkach, pole szukania na całą szerokość, większe odstępy) i arkusza szybkich ustawień, który poprawnie mieści się przy każdym poziomie detali.
+
 ## 0.3.8 – 2026-12-17
 
 - Sharing window: the mode categories (Recipients / Content / Settings) are now listed in the left column under the active mode, and the action button is always on the right

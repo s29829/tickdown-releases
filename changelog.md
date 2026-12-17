@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.9 – 2026-12-17
+
+- Ustawienia na telefonie: nowy wygląd listy kategorii (ikony w ramkach, pole szukania na całą szerokość, większe odstępy) i arkusza szybkich ustawień, który poprawnie mieści się przy każdym poziomie detali.
+
 ## 0.3.8 – 2026-12-17
 
 - Okno Udostępnianie: kategorie trybu (Do kogo / Zawartość / Parametry) w lewej kolumnie pod aktywnym trybem, a przycisk działania zawsze po prawej
