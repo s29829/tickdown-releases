@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.8 – 2026-12-17
+
+- Sharing window: the mode categories (Recipients / Content / Settings) are now listed in the left column under the active mode, and the action button is always on the right
+
 ## 0.3.7 – 2026-12-17
 
 - Phone settings: quick toggles in the sheet (notifications, sound, quiet hours, dark theme) and a full-screen category list with separate screens

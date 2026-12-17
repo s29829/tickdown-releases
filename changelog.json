@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.8",
+    "date": "2026-12-17",
+    "items": [
+      "Okno Udostępnianie: kategorie trybu (Do kogo / Zawartość / Parametry) w lewej kolumnie pod aktywnym trybem, a przycisk działania zawsze po prawej"
+    ],
+    "items_en": [
+      "Sharing window: the mode categories (Recipients / Content / Settings) are now listed in the left column under the active mode, and the action button is always on the right"
+    ]
+  },
+  {
     "version": "0.3.7",
     "date": "2026-12-17",
     "items": [

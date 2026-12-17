@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.8 – 2026-12-17
+
+- Okno Udostępnianie: kategorie trybu (Do kogo / Zawartość / Parametry) w lewej kolumnie pod aktywnym trybem, a przycisk działania zawsze po prawej
+
 ## 0.3.7 – 2026-12-17
 
 - Ustawienia na telefonie: szybkie przełączniki w arkuszu (powiadomienia, dźwięk, ciche godziny, ciemny motyw) oraz lista kategorii na pełnym ekranie z osobnym ekranem każdej kategorii
