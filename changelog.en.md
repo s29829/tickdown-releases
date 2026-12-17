@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.5 – 2026-12-17
+
+- Account and server security fixes: changing the backup address now requires your current password (and the main address gets a notification), a blocked account loses access immediately, and the limits on invitations, preview links, game nudges and snapshot restores are enforced more strictly.
+- The desktop app no longer follows redirects from the account server, and files opened in the system app are copied to a private folder.
+
 ## 0.3.4 – 2026-12-16
 
 - Guest game link: page fitted to phones – the board uses the available screen height and width, and the start overlay is no longer clipped.

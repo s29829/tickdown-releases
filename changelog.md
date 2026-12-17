@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.5 – 2026-12-17
+
+- Poprawki bezpieczeństwa konta i serwera: zmiana adresu zapasowego wymaga podania obecnego hasła (a właściciel dostaje o tym wiadomość na adres główny), zablokowane konto traci dostęp od razu, a limity zaproszeń, linków do podglądu, ponagleń w grach i przywracania z migawek są dokładniej pilnowane.
+- Aplikacja na komputerze nie podąża już za przekierowaniami serwera kont, a pliki otwierane w programie systemowym trafiają do prywatnego folderu.
+
 ## 0.3.4 – 2026-12-16
 
 - Link do gry dla gości: strona dopasowana do telefonu – plansza zajmuje dostępną wysokość i szerokość ekranu, nakładka startowa nie jest przycinana.
