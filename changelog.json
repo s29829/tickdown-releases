@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.14",
+    "date": "2026-12-18",
+    "items": [
+      "Tłumacz offline: niekompletne moduły językowe są naprawiane automatycznie (ponowne pobranie z postępem) zamiast błędu „module:absent”",
+      "Okno tłumacza: przycisk „Zamknij” w wersji outline"
+    ],
+    "items_en": [
+      "Offline translator: incomplete language modules are repaired automatically (re-downloaded with progress) instead of a \"module:absent\" error",
+      "Translator window: the \"Close\" button is now an outline button"
+    ]
+  },
+  {
     "version": "0.3.13",
     "date": "2026-12-18",
     "items": [

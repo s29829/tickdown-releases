@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.14 – 2026-12-18
+
+- Offline translator: incomplete language modules are repaired automatically (re-downloaded with progress) instead of a "module:absent" error
+- Translator window: the "Close" button is now an outline button
+
 ## 0.3.13 – 2026-12-18
 
 - Offline translator: fixed loading of the engine and models in the app ("Load failed" error) – module files are now read through the native side

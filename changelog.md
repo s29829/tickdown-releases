@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.14 – 2026-12-18
+
+- Tłumacz offline: niekompletne moduły językowe są naprawiane automatycznie (ponowne pobranie z postępem) zamiast błędu „module:absent”
+- Okno tłumacza: przycisk „Zamknij” w wersji outline
+
 ## 0.3.13 – 2026-12-18
 
 - Tłumacz offline: naprawiono wczytywanie silnika i modeli w aplikacji (błąd „Load failed”) – pliki modułów są czytane przez część natywną
