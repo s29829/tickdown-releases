@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.12 – 2026-12-18
+
+- Offline translator: fixed the engine failing to start on the device ("could not start" message)
+- Translator window (offline): a "Translator modules" panel – module status, download progress, Download / Update, "Check for updates" and "Verify files" (checksum verification)
+- Module download percentage is also shown on the tile; engine errors now show their cause
+
 ## 0.3.11 – 2026-12-18
 
 - New “Online translator” tile (Tools): server-side translation (needs an account), 11 languages – Polish, English, German, French, Spanish, Italian, Portuguese, Dutch, Ukrainian, Russian, Czech – any pair

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.12",
+    "date": "2026-12-18",
+    "items": [
+      "Tłumacz offline: naprawiono uruchamianie silnika na urządzeniu (komunikat „nie uruchomił się”)",
+      "Okno tłumacza (offline): panel „Moduły tłumacza” – stan modułów, postęp pobierania, Pobierz / Aktualizuj, „Sprawdź aktualizacje” i „Sprawdź pliki” (weryfikacja skrótów)",
+      "Procent pobierania modułów widoczny także na kafelku; przy błędzie silnika pokazywana jest jego przyczyna"
+    ],
+    "items_en": [
+      "Offline translator: fixed the engine failing to start on the device (\"could not start\" message)",
+      "Translator window (offline): a \"Translator modules\" panel – module status, download progress, Download / Update, \"Check for updates\" and \"Verify files\" (checksum verification)",
+      "Module download percentage is also shown on the tile; engine errors now show their cause"
+    ]
+  },
+  {
     "version": "0.3.11",
     "date": "2026-12-18",
     "items": [

@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.12 – 2026-12-18
+
+- Tłumacz offline: naprawiono uruchamianie silnika na urządzeniu (komunikat „nie uruchomił się”)
+- Okno tłumacza (offline): panel „Moduły tłumacza” – stan modułów, postęp pobierania, Pobierz / Aktualizuj, „Sprawdź aktualizacje” i „Sprawdź pliki” (weryfikacja skrótów)
+- Procent pobierania modułów widoczny także na kafelku; przy błędzie silnika pokazywana jest jego przyczyna
+
 ## 0.3.11 – 2026-12-18
 
 - Nowy kafelek „Tłumacz online” (Narzędzia): tłumaczenie na serwerze (wymaga konta), 11 języków – polski, angielski, niemiecki, francuski, hiszpański, włoski, portugalski, holenderski, ukraiński, rosyjski, czeski – dowolna para
