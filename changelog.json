@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.16",
+    "date": "2026-12-18",
+    "items": [
+      "Tłumacz offline: koniec z wiszącym „Tłumaczę…” – błędy i przekroczenia czasu silnika są zgłaszane z przyczyną; nieaktualne lub niekompletne moduły tłumacza odświeżają się automatycznie przed użyciem",
+      "Okno tłumacza: ikony kopiowania mają teraz kolor tekstu (były czarne na ciemnym tle)"
+    ],
+    "items_en": [
+      "Offline translator: no more endless \"Translating…\" – engine errors and timeouts are reported with their cause; outdated or incomplete translator modules refresh automatically before use",
+      "Translator window: copy icons now use the text colour (they were black on dark backgrounds)"
+    ]
+  },
+  {
     "version": "0.3.15",
     "date": "2026-12-18",
     "items": [

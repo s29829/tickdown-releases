@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.16 – 2026-12-18
+
+- Offline translator: no more endless "Translating…" – engine errors and timeouts are reported with their cause; outdated or incomplete translator modules refresh automatically before use
+- Translator window: copy icons now use the text colour (they were black on dark backgrounds)
+
 ## 0.3.15 – 2026-12-18
 
 - Optional modules: a module downloaded incompletely (missing files) is now recognised as "changed" – it can be downloaded again, and the offline translator repairs it automatically

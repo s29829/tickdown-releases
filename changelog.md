@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.16 – 2026-12-18
+
+- Tłumacz offline: koniec z wiszącym „Tłumaczę…” – błędy i przekroczenia czasu silnika są zgłaszane z przyczyną; nieaktualne lub niekompletne moduły tłumacza odświeżają się automatycznie przed użyciem
+- Okno tłumacza: ikony kopiowania mają teraz kolor tekstu (były czarne na ciemnym tle)
+
 ## 0.3.15 – 2026-12-18
 
 - Moduły dodatkowe: moduł pobrany niekompletnie (brakujące pliki) jest teraz rozpoznawany jako „zmieniony” – można go pobrać ponownie, a tłumacz offline naprawia go sam
