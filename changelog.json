@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.18",
+    "date": "2026-12-18",
+    "items": [
+      "Nowy box „Odtwarzacz”: własne pliki muzyczne (MP3, M4A, FLAC, OGG, WAV…), dodawane przyciskiem albo przeciągnięciem.",
+      "Grupowanie według tagów (wykonawca, album, gatunek, rok), wyszukiwanie i własne listy odtwarzania; edycja tagów.",
+      "Wygląd w stylu Winampa: equalizer 10-pasmowy, balans, wizualizacja i 5 skórek (klasyczna, srebrna, ciemna, jasna, neon) – wybór pod ikoną palety.",
+      "Pełny odtwarzacz działa wprost w boxie (od wielkości 6×2), mniejsze wielkości to kompaktowy kafelek."
+    ],
+    "items_en": [
+      "New \"Player\" box: your own music files (MP3, M4A, FLAC, OGG, WAV…), added with a button or by drag and drop.",
+      "Grouping by tags (artist, album, genre, year), search and your own playlists; tag editing.",
+      "Winamp-style look: 10-band equalizer, balance, visualiser and 5 skins (classic, silver, dark, light, neon) – chosen under the palette icon.",
+      "The full player works right in the box (from size 6×2); smaller sizes are a compact tile."
+    ]
+  },
+  {
     "version": "0.3.17",
     "date": "2026-12-18",
     "items": [

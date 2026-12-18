@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.18 – 2026-12-18
+
+- Nowy box „Odtwarzacz”: własne pliki muzyczne (MP3, M4A, FLAC, OGG, WAV…), dodawane przyciskiem albo przeciągnięciem.
+- Grupowanie według tagów (wykonawca, album, gatunek, rok), wyszukiwanie i własne listy odtwarzania; edycja tagów.
+- Wygląd w stylu Winampa: equalizer 10-pasmowy, balans, wizualizacja i 5 skórek (klasyczna, srebrna, ciemna, jasna, neon) – wybór pod ikoną palety.
+- Pełny odtwarzacz działa wprost w boxie (od wielkości 6×2), mniejsze wielkości to kompaktowy kafelek.
+
 ## 0.3.17 – 2026-12-18
 
 - Telefon: pasek przestrzeni ma większy odstęp u góry, kropki pod paskiem, blednące brzegi i znacznik następnej tablicy przy krawędzi

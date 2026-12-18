@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.18 – 2026-12-18
+
+- New "Player" box: your own music files (MP3, M4A, FLAC, OGG, WAV…), added with a button or by drag and drop.
+- Grouping by tags (artist, album, genre, year), search and your own playlists; tag editing.
+- Winamp-style look: 10-band equalizer, balance, visualiser and 5 skins (classic, silver, dark, light, neon) – chosen under the palette icon.
+- The full player works right in the box (from size 6×2); smaller sizes are a compact tile.
+
 ## 0.3.17 – 2026-12-18
 
 - Phone: the spaces bar has more room at the top, dots below it, fading edges and a hint of the next board at the screen edge
