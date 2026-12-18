@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.17",
+    "date": "2026-12-18",
+    "items": [
+      "Telefon: pasek przestrzeni ma większy odstęp u góry, kropki pod paskiem, blednące brzegi i znacznik następnej tablicy przy krawędzi",
+      "Telefon: submenu nagłówka z ikoną kółka i listą z opisami (układ, widok, pliki, wygląd urządzenia)",
+      "Telefon: dłuższe animacje przełączania przestrzeni (520 ms, kafelki wchodzą kolejno)",
+      "Komputer: zakładki przestrzeni nieużywane przez 24 godziny zamykają się same"
+    ],
+    "items_en": [
+      "Phone: the spaces bar has more room at the top, dots below it, fading edges and a hint of the next board at the screen edge",
+      "Phone: the header submenu has a circle icon and a labelled list (layout, view, files, device view)",
+      "Phone: longer space-switch animations (520 ms, tiles slide in one by one)",
+      "Desktop: space tabs unused for 24 hours close automatically"
+    ]
+  },
+  {
     "version": "0.3.16",
     "date": "2026-12-18",
     "items": [

@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.17 – 2026-12-18
+
+- Phone: the spaces bar has more room at the top, dots below it, fading edges and a hint of the next board at the screen edge
+- Phone: the header submenu has a circle icon and a labelled list (layout, view, files, device view)
+- Phone: longer space-switch animations (520 ms, tiles slide in one by one)
+- Desktop: space tabs unused for 24 hours close automatically
+
 ## 0.3.16 – 2026-12-18
 
 - Offline translator: no more endless "Translating…" – engine errors and timeouts are reported with their cause; outdated or incomplete translator modules refresh automatically before use

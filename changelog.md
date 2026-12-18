@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.17 – 2026-12-18
+
+- Telefon: pasek przestrzeni ma większy odstęp u góry, kropki pod paskiem, blednące brzegi i znacznik następnej tablicy przy krawędzi
+- Telefon: submenu nagłówka z ikoną kółka i listą z opisami (układ, widok, pliki, wygląd urządzenia)
+- Telefon: dłuższe animacje przełączania przestrzeni (520 ms, kafelki wchodzą kolejno)
+- Komputer: zakładki przestrzeni nieużywane przez 24 godziny zamykają się same
+
 ## 0.3.16 – 2026-12-18
 
 - Tłumacz offline: koniec z wiszącym „Tłumaczę…” – błędy i przekroczenia czasu silnika są zgłaszane z przyczyną; nieaktualne lub niekompletne moduły tłumacza odświeżają się automatycznie przed użyciem
