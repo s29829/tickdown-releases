@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.15 – 2026-12-18
+
+- Moduły dodatkowe: moduł pobrany niekompletnie (brakujące pliki) jest teraz rozpoznawany jako „zmieniony” – można go pobrać ponownie, a tłumacz offline naprawia go sam
+
 ## 0.3.14 – 2026-12-18
 
 - Tłumacz offline: niekompletne moduły językowe są naprawiane automatycznie (ponowne pobranie z postępem) zamiast błędu „module:absent”

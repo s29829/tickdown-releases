@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.15 – 2026-12-18
+
+- Optional modules: a module downloaded incompletely (missing files) is now recognised as "changed" – it can be downloaded again, and the offline translator repairs it automatically
+
 ## 0.3.14 – 2026-12-18
 
 - Offline translator: incomplete language modules are repaired automatically (re-downloaded with progress) instead of a "module:absent" error
