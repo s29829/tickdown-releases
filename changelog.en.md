@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.13 – 2026-12-18
+
+- Offline translator: fixed loading of the engine and models in the app ("Load failed" error) – module files are now read through the native side
+
 ## 0.3.12 – 2026-12-18
 
 - Offline translator: fixed the engine failing to start on the device ("could not start" message)

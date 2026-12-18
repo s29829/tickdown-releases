@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.13",
+    "date": "2026-12-18",
+    "items": [
+      "Tłumacz offline: naprawiono wczytywanie silnika i modeli w aplikacji (błąd „Load failed”) – pliki modułów są czytane przez część natywną"
+    ],
+    "items_en": [
+      "Offline translator: fixed loading of the engine and models in the app (\"Load failed\" error) – module files are now read through the native side"
+    ]
+  },
+  {
     "version": "0.3.12",
     "date": "2026-12-18",
     "items": [

@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.13 – 2026-12-18
+
+- Tłumacz offline: naprawiono wczytywanie silnika i modeli w aplikacji (błąd „Load failed”) – pliki modułów są czytane przez część natywną
+
 ## 0.3.12 – 2026-12-18
 
 - Tłumacz offline: naprawiono uruchamianie silnika na urządzeniu (komunikat „nie uruchomił się”)
