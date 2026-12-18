@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.11 – 2026-12-18
+
+- New “Online translator” tile (Tools): server-side translation (needs an account), 11 languages – Polish, English, German, French, Spanish, Italian, Portuguese, Dutch, Ukrainian, Russian, Czech – any pair
+- New “Offline translator” tile: translation on your device, no internet and no text sent anywhere; the engine and each language are downloaded separately, on demand (Settings → General → Additional modules)
+- Translation history, copying the original or the translation; a double-click opens a full translator window with history grouped by day
+- Tile menu “Translate…”: a copy of a box with translated content (from language, to language, engine)
+
 ## 0.3.10 – 2026-12-18
 
 - Phone: the first menu button is now a fixed “Spaces” – it opens the last viewed space; swiping sideways switches between neighbouring spaces

@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.11",
+    "date": "2026-12-18",
+    "items": [
+      "Nowy kafelek „Tłumacz online” (Narzędzia): tłumaczenie na serwerze (wymaga konta), 11 języków – polski, angielski, niemiecki, francuski, hiszpański, włoski, portugalski, holenderski, ukraiński, rosyjski, czeski – dowolna para",
+      "Nowy kafelek „Tłumacz offline”: tłumaczenie na urządzeniu, bez internetu i bez wysyłania tekstu; silnik i każdy język pobierane osobno, na żądanie (Ustawienia → Ogólne → Moduły dodatkowe)",
+      "Historia tłumaczeń, kopiowanie oryginału i tłumaczenia; dwuklik otwiera pełne okno tłumacza z historią pogrupowaną po dniach",
+      "Menu kafelka „Przetłumacz…”: kopia boxa z przetłumaczoną zawartością (z języka, na język, silnik)"
+    ],
+    "items_en": [
+      "New “Online translator” tile (Tools): server-side translation (needs an account), 11 languages – Polish, English, German, French, Spanish, Italian, Portuguese, Dutch, Ukrainian, Russian, Czech – any pair",
+      "New “Offline translator” tile: translation on your device, no internet and no text sent anywhere; the engine and each language are downloaded separately, on demand (Settings → General → Additional modules)",
+      "Translation history, copying the original or the translation; a double-click opens a full translator window with history grouped by day",
+      "Tile menu “Translate…”: a copy of a box with translated content (from language, to language, engine)"
+    ]
+  },
+  {
     "version": "0.3.10",
     "date": "2026-12-18",
     "items": [

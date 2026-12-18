@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.11 – 2026-12-18
+
+- Nowy kafelek „Tłumacz online” (Narzędzia): tłumaczenie na serwerze (wymaga konta), 11 języków – polski, angielski, niemiecki, francuski, hiszpański, włoski, portugalski, holenderski, ukraiński, rosyjski, czeski – dowolna para
+- Nowy kafelek „Tłumacz offline”: tłumaczenie na urządzeniu, bez internetu i bez wysyłania tekstu; silnik i każdy język pobierane osobno, na żądanie (Ustawienia → Ogólne → Moduły dodatkowe)
+- Historia tłumaczeń, kopiowanie oryginału i tłumaczenia; dwuklik otwiera pełne okno tłumacza z historią pogrupowaną po dniach
+- Menu kafelka „Przetłumacz…”: kopia boxa z przetłumaczoną zawartością (z języka, na język, silnik)
+
 ## 0.3.10 – 2026-12-18
 
 - Telefon: pierwszy przycisk menu to teraz stałe „Przestrzenie” – otwiera ostatnio oglądaną przestrzeń; przesunięcie palcem w bok przełącza sąsiednie przestrzenie
