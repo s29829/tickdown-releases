@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.10 – 2026-12-18
+
+- Telefon: pierwszy przycisk menu to teraz stałe „Przestrzenie” – otwiera ostatnio oglądaną przestrzeń; przesunięcie palcem w bok przełącza sąsiednie przestrzenie
+- Przełącznik widoku telefon / komputer – ikonka przy nazwie aplikacji (konto testowe od razu, pozostali po włączeniu w Ustawienia → Ogólne)
+- Ustawienia → Zaawansowane: dziennik diagnostyczny, rejestr błędów i raport błędu do skopiowania lub zapisania do pliku
+
 ## 0.3.9 – 2026-12-17
 
 - Ustawienia na telefonie: nowy wygląd listy kategorii (ikony w ramkach, pole szukania na całą szerokość, większe odstępy) i arkusza szybkich ustawień, który poprawnie mieści się przy każdym poziomie detali.

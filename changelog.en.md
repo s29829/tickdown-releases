@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.10 – 2026-12-18
+
+- Phone: the first menu button is now a fixed “Spaces” – it opens the last viewed space; swiping sideways switches between neighbouring spaces
+- Phone / desktop view switch – an icon next to the app name (on at once for test accounts, others enable it in Settings → General)
+- Settings → Advanced: diagnostic log, error log and an error report to copy or save to a file
+
 ## 0.3.9 – 2026-12-17
 
 - Ustawienia na telefonie: nowy wygląd listy kategorii (ikony w ramkach, pole szukania na całą szerokość, większe odstępy) i arkusza szybkich ustawień, który poprawnie mieści się przy każdym poziomie detali.
