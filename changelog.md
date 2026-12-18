@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.19 – 2026-12-18
+
+- Archiwum pozycji także w listach czasu pracy, czasu wolnego, „W tygodniu”, „Weekend” oraz w liście studiów: strzałka w dół przy pozycji odkłada ją do archiwum listy.
+- Archiwum można przeglądać w ustawieniach kafelka (kategoria „Archiwum”): przywracanie, usuwanie, nowa lista z archiwum.
+- Ustawienia → Ogólne → „Czyszczenie archiwum”: co jaki czas (30–365 dni lub nigdy) znikają stare pozycje archiwum list i dni historii pracy.
+
 ## 0.3.18 – 2026-12-18
 
 - Nowy box „Odtwarzacz”: własne pliki muzyczne (MP3, M4A, FLAC, OGG, WAV…), dodawane przyciskiem albo przeciągnięciem.

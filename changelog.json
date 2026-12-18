@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.19",
+    "date": "2026-12-18",
+    "items": [
+      "Archiwum pozycji także w listach czasu pracy, czasu wolnego, „W tygodniu”, „Weekend” oraz w liście studiów: strzałka w dół przy pozycji odkłada ją do archiwum listy.",
+      "Archiwum można przeglądać w ustawieniach kafelka (kategoria „Archiwum”): przywracanie, usuwanie, nowa lista z archiwum.",
+      "Ustawienia → Ogólne → „Czyszczenie archiwum”: co jaki czas (30–365 dni lub nigdy) znikają stare pozycje archiwum list i dni historii pracy."
+    ],
+    "items_en": [
+      "List archive now also works in work-time, free-time, \"In the week\" and \"Weekend\" lists and in the studies list: the down arrow next to an item moves it to the list's archive.",
+      "Browse the archive in a tile's settings (the \"Archive\" category): restore, delete, or make a new list from it.",
+      "Settings → General → \"Archive cleanup\": how often (30–365 days, or never) old list-archive items and work-history days are removed."
+    ]
+  },
+  {
     "version": "0.3.18",
     "date": "2026-12-18",
     "items": [

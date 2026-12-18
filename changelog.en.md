@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.19 – 2026-12-18
+
+- List archive now also works in work-time, free-time, "In the week" and "Weekend" lists and in the studies list: the down arrow next to an item moves it to the list's archive.
+- Browse the archive in a tile's settings (the "Archive" category): restore, delete, or make a new list from it.
+- Settings → General → "Archive cleanup": how often (30–365 days, or never) old list-archive items and work-history days are removed.
+
 ## 0.3.18 – 2026-12-18
 
 - New "Player" box: your own music files (MP3, M4A, FLAC, OGG, WAV…), added with a button or by drag and drop.
