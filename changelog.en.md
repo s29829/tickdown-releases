@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.20 – 2026-12-19
+
+- Phone: the bottom menu has a middle button for your chosen space (Learn, Work or Private) and a Notes button that switches between the other general spaces; on first run you can pick what you use the app for and get example spaces (changeable in Settings).
+
 ## 0.3.19 – 2026-12-18
 
 - List archive now also works in work-time, free-time, "In the week" and "Weekend" lists and in the studies list: the down arrow next to an item moves it to the list's archive.

@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.3.20",
+    "date": "2026-12-19",
+    "items": [
+      "Telefon: środkowy przycisk menu wg przeznaczenia, przełączanie przestrzeni ogólnych pod Notes, wybór zastosowań przy pierwszym uruchomieniu",
+      "Panel boczny: ikonki udostępniania i ustawień przestrzeni działają tak samo (hover / zaznaczenie); nowe ikony archiwum"
+    ],
+    "items_en": [
+      "Phone: the bottom menu has a middle button for your chosen space (Learn, Work or Private) and a Notes button that switches between the other general spaces; on first run you can pick what you use the app for and get example spaces (changeable in Settings)."
+    ]
+  },
+  {
     "version": "0.3.19",
     "date": "2026-12-18",
     "items": [

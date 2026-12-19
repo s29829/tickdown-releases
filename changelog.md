@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.20 – 2026-12-19
+
+- Telefon: środkowy przycisk menu wg przeznaczenia, przełączanie przestrzeni ogólnych pod Notes, wybór zastosowań przy pierwszym uruchomieniu
+- Panel boczny: ikonki udostępniania i ustawień przestrzeni działają tak samo (hover / zaznaczenie); nowe ikony archiwum
+
 ## 0.3.19 – 2026-12-18
 
 - Archiwum pozycji także w listach czasu pracy, czasu wolnego, „W tygodniu”, „Weekend” oraz w liście studiów: strzałka w dół przy pozycji odkłada ją do archiwum listy.
