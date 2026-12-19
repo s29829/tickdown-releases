@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.26 – 2026-12-19
+
+- Harmonogram nauki → Lekcje w kalendarzach modułów: nowa sekcja pokazuje wydarzenia po usuniętych modułach nauki i usuwa je jednym kliknięciem.
+
 ## 0.3.25 – 2026-12-19
 
 - Google Calendar: a “Sync now” button in Account settings sends a space’s events to its Google calendar and moves them when the calendar assigned to the space changes.

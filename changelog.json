@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.26",
+    "date": "2026-12-19",
+    "items": [
+      "Harmonogram nauki → Lekcje w kalendarzach modułów: nowa sekcja pokazuje wydarzenia po usuniętych modułach nauki i usuwa je jednym kliknięciem."
+    ]
+  },
+  {
     "version": "0.3.25",
     "date": "2026-12-19",
     "items": [

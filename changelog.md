@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.26 – 2026-12-19
+
+- Harmonogram nauki → Lekcje w kalendarzach modułów: nowa sekcja pokazuje wydarzenia po usuniętych modułach nauki i usuwa je jednym kliknięciem.
+
 ## 0.3.25 – 2026-12-19
 
 - Kalendarz Google: przycisk „Synchronizuj” w Ustawieniach konta – wysyła wydarzenia przestrzeni do jej kalendarza Google i przenosi je po zmianie kalendarza przypisanego do przestrzeni.
