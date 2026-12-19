@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.21 – 2026-12-19
+
+- Nowa przestrzeń zbiorcza „Today”: sama zbiera plany na dziś z innych przestrzeni, ma kafelek „Dziś” (najpilniejsze odliczanie, leki, lekcje, wydarzenia i zadania z limitami) i obszar „Today” w menu kafelka.
+- Przestrzenie zbiorcze w panelu bocznym jako rząd ikon; Ustawienia → Ogólne: wybór przestrzeni środkowego przycisku menu telefonu.
+
 ## 0.3.20 – 2026-12-19
 
 - Telefon: środkowy przycisk menu wg przeznaczenia, przełączanie przestrzeni ogólnych pod Notes, wybór zastosowań przy pierwszym uruchomieniu

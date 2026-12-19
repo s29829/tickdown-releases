@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.21",
+    "date": "2026-12-19",
+    "items": [
+      "Nowa przestrzeń zbiorcza „Today”: sama zbiera plany na dziś z innych przestrzeni, ma kafelek „Dziś” (najpilniejsze odliczanie, leki, lekcje, wydarzenia i zadania z limitami) i obszar „Today” w menu kafelka.",
+      "Przestrzenie zbiorcze w panelu bocznym jako rząd ikon; Ustawienia → Ogólne: wybór przestrzeni środkowego przycisku menu telefonu."
+    ],
+    "items_en": [
+      "New collecting space “Today”: it gathers today’s plans from other spaces on its own, has a “Today” tile (nearest countdown, meds, lessons, events and tasks, with limits) and a “Today” area in the tile menu.",
+      "Collecting spaces in the sidebar as a row of icons; Settings → General: choose the space of the phone menu’s middle button."
+    ]
+  },
+  {
     "version": "0.3.20",
     "date": "2026-12-19",
     "items": [

@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.21 – 2026-12-19
+
+- New collecting space “Today”: it gathers today’s plans from other spaces on its own, has a “Today” tile (nearest countdown, meds, lessons, events and tasks, with limits) and a “Today” area in the tile menu.
+- Collecting spaces in the sidebar as a row of icons; Settings → General: choose the space of the phone menu’s middle button.
+
 ## 0.3.20 – 2026-12-19
 
 - Phone: the bottom menu has a middle button for your chosen space (Learn, Work or Private) and a Notes button that switches between the other general spaces; on first run you can pick what you use the app for and get example spaces (changeable in Settings).
