@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.23 – 2026-12-19
+
+- Kalendarz Google: synchronizowane są tylko kalendarze z wybranym słowem w nazwie (domyślnie „tick”, np. „Praca tick”); pozostałe są na liście oznaczone jako pominięte.
+- Zapis wydarzeń z TickDown do kalendarzy Google oraz alarmy TickDown także dla wydarzeń dodanych poza aplikacją.
+- Domyślny kalendarz do zapisu i osobny kalendarz dla każdej przestrzeni; przycisk „Odśwież listę” kalendarzy.
+
 ## 0.3.22 – 2026-12-19
 
 - Strona informacyjna aplikacji: https://info.tickdown.kurde.click/ (opis, pobieranie, historia zmian).

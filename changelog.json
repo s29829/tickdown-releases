@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.23",
+    "date": "2026-12-19",
+    "items": [
+      "Kalendarz Google: synchronizowane są tylko kalendarze z wybranym słowem w nazwie (domyślnie „tick”, np. „Praca tick”); pozostałe są na liście oznaczone jako pominięte.",
+      "Zapis wydarzeń z TickDown do kalendarzy Google oraz alarmy TickDown także dla wydarzeń dodanych poza aplikacją.",
+      "Domyślny kalendarz do zapisu i osobny kalendarz dla każdej przestrzeni; przycisk „Odśwież listę” kalendarzy."
+    ],
+    "items_en": [
+      "Google Calendar: only calendars with a chosen word in the name are synced (default “tick”, e.g. “Work tick”); the others are listed as skipped.",
+      "Events written from TickDown to Google calendars, and TickDown alerts also for events added outside the app.",
+      "Default calendar to write to and a separate calendar for each space; “Refresh list” button for calendars."
+    ]
+  },
+  {
     "version": "0.3.22",
     "date": "2026-12-19",
     "items": [

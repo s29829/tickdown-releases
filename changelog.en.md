@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.23 – 2026-12-19
+
+- Google Calendar: only calendars with a chosen word in the name are synced (default “tick”, e.g. “Work tick”); the others are listed as skipped.
+- Events written from TickDown to Google calendars, and TickDown alerts also for events added outside the app.
+- Default calendar to write to and a separate calendar for each space; “Refresh list” button for calendars.
+
 ## 0.3.22 – 2026-12-19
 
 - Information site: https://info.tickdown.kurde.click/ (overview, downloads, changelog).
