@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.27 – 2026-12-19
+
+- Kalendarz Google: synchronizacja nie wysyła już lekcji kursów nauki do Google. W Ustawieniach konta → Kalendarz Google nowy przycisk „Sprawdź pozostałości po lekcjach” pokazuje wydarzenia „N. Lekcja: …” wysłane dawniej i usuwa je po potwierdzeniu.
+
 ## 0.3.26 – 2026-12-19
 
 - Harmonogram nauki → Lekcje w kalendarzach modułów: nowa sekcja pokazuje wydarzenia po usuniętych modułach nauki i usuwa je jednym kliknięciem.
