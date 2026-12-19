@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.22 – 2026-12-19
+
+- Strona informacyjna aplikacji: https://info.tickdown.kurde.click/ (opis, pobieranie, historia zmian).
+- Polityka prywatności i warunki korzystania – dostępne na stronie i w wersji online.
+- Strona na GitHub Pages przekierowuje na nowy adres; sprawdzanie aktualizacji działa bez zmian.
+
 ## 0.3.21 – 2026-12-19
 
 - Nowa przestrzeń zbiorcza „Today”: sama zbiera plany na dziś z innych przestrzeni, ma kafelek „Dziś” (najpilniejsze odliczanie, leki, lekcje, wydarzenia i zadania z limitami) i obszar „Today” w menu kafelka.

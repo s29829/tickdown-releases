@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.22 – 2026-12-19
+
+- Information site: https://info.tickdown.kurde.click/ (overview, downloads, changelog).
+- Privacy policy and terms of use are available on the site and in the online version.
+- The GitHub Pages site now redirects to the new address; update checks work as before.
+
 ## 0.3.21 – 2026-12-19
 
 - New collecting space “Today”: it gathers today’s plans from other spaces on its own, has a “Today” tile (nearest countdown, meds, lessons, events and tasks, with limits) and a “Today” area in the tile menu.

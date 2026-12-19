@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.22",
+    "date": "2026-12-19",
+    "items": [
+      "Strona informacyjna aplikacji: https://info.tickdown.kurde.click/ (opis, pobieranie, historia zmian).",
+      "Polityka prywatności i warunki korzystania – dostępne na stronie i w wersji online.",
+      "Strona na GitHub Pages przekierowuje na nowy adres; sprawdzanie aktualizacji działa bez zmian."
+    ],
+    "items_en": [
+      "Information site: https://info.tickdown.kurde.click/ (overview, downloads, changelog).",
+      "Privacy policy and terms of use are available on the site and in the online version.",
+      "The GitHub Pages site now redirects to the new address; update checks work as before."
+    ]
+  },
+  {
     "version": "0.3.21",
     "date": "2026-12-19",
     "items": [

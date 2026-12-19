@@ -311,3 +311,10 @@ html[lang="en"] .release ul.cl-en { display: block; }
 .proj-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
 .proj-points li { display: flex; flex-direction: column; gap: 2px; padding-left: 16px; border-left: 3px solid var(--accent); }
 .proj-points span { color: var(--muted); font-size: 15px; }
+
+/* strony prawne (privacy.html, terms.html) */
+.legal { max-width: 46em; }
+.legal h2 { font-size: 20px; margin: 28px 0 8px; }
+.legal p, .legal li { line-height: 1.6; }
+.legal ul { padding-left: 1.2em; }
+.legal code { font-size: .9em; word-break: break-word; }
