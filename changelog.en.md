@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.25 – 2026-12-19
+
+- Google Calendar: a “Sync now” button in Account settings sends a space’s events to its Google calendar and moves them when the calendar assigned to the space changes.
+- Google Calendar: the class schedule (“Studies” tile) is sent to Google as separate events – every class and exam. Plan changes update the entries, new dates are added, outdated ones are removed.
+- Google Calendar: “Event” tiles now sync fully – new ones, edits, moving to another calendar and removal (Trash, completed).
+
 ## 0.3.24 – 2026-12-19
 
 - The study schedule and the course list are now two separate boxes: "Study schedule" (plan, draw cards, week) and the new "Courses" (all courses with statistics: progress, accuracy, streak, weekly minutes)

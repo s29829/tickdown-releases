@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.25 – 2026-12-19
+
+- Kalendarz Google: przycisk „Synchronizuj” w Ustawieniach konta – wysyła wydarzenia przestrzeni do jej kalendarza Google i przenosi je po zmianie kalendarza przypisanego do przestrzeni.
+- Kalendarz Google: plan zajęć (kafelek „Studia”) trafia do Google jako osobne wydarzenia – każde zajęcia i egzamin. Zmiany w planie poprawiają wpisy, nowe terminy są dodawane, nieaktualne usuwane.
+- Kalendarz Google: kafelki „Wydarzenie” synchronizują się w pełni – nowe, zmiany, przeniesienie do innego kalendarza oraz usunięcie (Kosz, zrealizowane).
+
 ## 0.3.24 – 2026-12-19
 
 - Harmonogram nauki i lista kursów to teraz dwa osobne boxy: „Harmonogram nauki” (plan, karty losowania, tydzień) oraz nowy „Kursy” (wszystkie kursy ze statystykami: postęp, skuteczność, seria, minuty tygodnia)

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.25",
+    "date": "2026-12-19",
+    "items": [
+      "Kalendarz Google: przycisk „Synchronizuj” w Ustawieniach konta – wysyła wydarzenia przestrzeni do jej kalendarza Google i przenosi je po zmianie kalendarza przypisanego do przestrzeni.",
+      "Kalendarz Google: plan zajęć (kafelek „Studia”) trafia do Google jako osobne wydarzenia – każde zajęcia i egzamin. Zmiany w planie poprawiają wpisy, nowe terminy są dodawane, nieaktualne usuwane.",
+      "Kalendarz Google: kafelki „Wydarzenie” synchronizują się w pełni – nowe, zmiany, przeniesienie do innego kalendarza oraz usunięcie (Kosz, zrealizowane)."
+    ],
+    "items_en": [
+      "Google Calendar: a “Sync now” button in Account settings sends a space’s events to its Google calendar and moves them when the calendar assigned to the space changes.",
+      "Google Calendar: the class schedule (“Studies” tile) is sent to Google as separate events – every class and exam. Plan changes update the entries, new dates are added, outdated ones are removed.",
+      "Google Calendar: “Event” tiles now sync fully – new ones, edits, moving to another calendar and removal (Trash, completed)."
+    ]
+  },
+  {
     "version": "0.3.24",
     "date": "2026-12-19",
     "items": [
