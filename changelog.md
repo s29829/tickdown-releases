@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.24 – 2026-12-19
+
+- Harmonogram nauki i lista kursów to teraz dwa osobne boxy: „Harmonogram nauki” (plan, karty losowania, tydzień) oraz nowy „Kursy” (wszystkie kursy ze statystykami: postęp, skuteczność, seria, minuty tygodnia)
+- Nowe, graficzne ustawienia harmonogramu: karty trybów z ikonami, przełączniki, okrągłe przyciski dni, kafle „Omijaj”; nad listą kursów ikony „zaznacz wszystkie / żadne”
+- Losowanie sugerowane: gdy inny kurs ma za sobą kilka lekcji, kursy jeszcze nieprzerabiane trafiają na początek
+- Moduł nauki pokazuje datę utworzenia i – dla modułów z AI – z jakich materiałów powstał
+- Poprawiony dwuklik na kafelkach: działa także po przerysowaniu kafelka, na harmonogramie nauki, boxie „Nauka” i kafelkach bez własnej obsługi (otwiera ustawienia)
+
 ## 0.3.23 – 2026-12-19
 
 - Kalendarz Google: synchronizowane są tylko kalendarze z wybranym słowem w nazwie (domyślnie „tick”, np. „Praca tick”); pozostałe są na liście oznaczone jako pominięte.

@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.24 – 2026-12-19
+
+- The study schedule and the course list are now two separate boxes: "Study schedule" (plan, draw cards, week) and the new "Courses" (all courses with statistics: progress, accuracy, streak, weekly minutes)
+- New graphical schedule settings: mode cards with icons, toggles, round day buttons, "Avoid" tiles; select-all / select-none icons above the course list
+- Suggested draw: when another course already has a few lessons behind it, courses not studied yet move to the top
+- A learning module shows its creation date and – for AI modules – the materials it was built from
+- Fixed double-click on tiles: it works after a tile redraw, on the study schedule, the "Learning" box and tiles without their own handling (opens settings)
+
 ## 0.3.23 – 2026-12-19
 
 - Google Calendar: only calendars with a chosen word in the name are synced (default “tick”, e.g. “Work tick”); the others are listed as skipped.

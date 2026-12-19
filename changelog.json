@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.24",
+    "date": "2026-12-19",
+    "items": [
+      "Harmonogram nauki i lista kursów to teraz dwa osobne boxy: „Harmonogram nauki” (plan, karty losowania, tydzień) oraz nowy „Kursy” (wszystkie kursy ze statystykami: postęp, skuteczność, seria, minuty tygodnia)",
+      "Nowe, graficzne ustawienia harmonogramu: karty trybów z ikonami, przełączniki, okrągłe przyciski dni, kafle „Omijaj”; nad listą kursów ikony „zaznacz wszystkie / żadne”",
+      "Losowanie sugerowane: gdy inny kurs ma za sobą kilka lekcji, kursy jeszcze nieprzerabiane trafiają na początek",
+      "Moduł nauki pokazuje datę utworzenia i – dla modułów z AI – z jakich materiałów powstał",
+      "Poprawiony dwuklik na kafelkach: działa także po przerysowaniu kafelka, na harmonogramie nauki, boxie „Nauka” i kafelkach bez własnej obsługi (otwiera ustawienia)"
+    ],
+    "items_en": [
+      "The study schedule and the course list are now two separate boxes: \"Study schedule\" (plan, draw cards, week) and the new \"Courses\" (all courses with statistics: progress, accuracy, streak, weekly minutes)",
+      "New graphical schedule settings: mode cards with icons, toggles, round day buttons, \"Avoid\" tiles; select-all / select-none icons above the course list",
+      "Suggested draw: when another course already has a few lessons behind it, courses not studied yet move to the top",
+      "A learning module shows its creation date and – for AI modules – the materials it was built from",
+      "Fixed double-click on tiles: it works after a tile redraw, on the study schedule, the \"Learning\" box and tiles without their own handling (opens settings)"
+    ]
+  },
+  {
     "version": "0.3.23",
     "date": "2026-12-19",
     "items": [
