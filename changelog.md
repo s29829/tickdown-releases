@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.37 – 2026-12-20
+
+- Monit AI: wiadomości pochodzą teraz ze wszystkich wybranych źródeł, nie tylko z najbogatszego; strony bez kanału RSS też są czytane; źródła, które nie odpowiadają, są zgłaszane do wyłączenia. Po zakończeniu sprawdzenia dostajesz komunikat (także przy zamkniętym oknie), a najmniejszy kafelek pokazuje pasek oczekiwania.
+
 ## 0.3.36 – 2026-12-20
 
 - Monit AI: pasek pokazuje, że serwer sprawdza źródła; możesz wybrać język komunikatów (polski / angielski / jak aplikacja); tytuły wiadomości mówią, czego dotyczą i której wersji, np. „PHP 8.3 – krytyczna podatność”. Nowy Monit przyjmuje nazwę od tematu zamiast numeru.

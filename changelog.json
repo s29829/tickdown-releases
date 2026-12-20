@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.37",
+    "date": "2026-12-20",
+    "items": [
+      "Monit AI: wiadomości pochodzą teraz ze wszystkich wybranych źródeł, nie tylko z najbogatszego; strony bez kanału RSS też są czytane; źródła, które nie odpowiadają, są zgłaszane do wyłączenia. Po zakończeniu sprawdzenia dostajesz komunikat (także przy zamkniętym oknie), a najmniejszy kafelek pokazuje pasek oczekiwania."
+    ]
+  },
+  {
     "version": "0.3.36",
     "date": "2026-12-20",
     "items": [
