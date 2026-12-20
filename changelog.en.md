@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.28 – 2026-12-20
+
+- The “New event” window uses the settings layout: categories (General, Date and time, Details) on the left, fields on the right. Unchanged on phones – a single form.
+- Test account: “Reset account content…” is no longer limited to 6 times per hour (the limit stays on regular accounts).
+
 ## 0.3.27 – 2026-12-19
 
 - Kalendarz Google: synchronizacja nie wysyła już lekcji kursów nauki do Google. W Ustawieniach konta → Kalendarz Google nowy przycisk „Sprawdź pozostałości po lekcjach” pokazuje wydarzenia „N. Lekcja: …” wysłane dawniej i usuwa je po potwierdzeniu.

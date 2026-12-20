@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.28",
+    "date": "2026-12-20",
+    "items": [
+      "Okno „Nowe wydarzenie” ma układ ustawień: kategorie (Ogólne, Termin, Szczegóły) po lewej, pola po prawej. Na telefonie bez zmian – jeden formularz.",
+      "Konto testowe: „Resetuj zawartość konta…” nie jest już ograniczane do 6 razy na godzinę (limit zostaje na zwykłych kontach)."
+    ],
+    "items_en": [
+      "The “New event” window uses the settings layout: categories (General, Date and time, Details) on the left, fields on the right. Unchanged on phones – a single form.",
+      "Test account: “Reset account content…” is no longer limited to 6 times per hour (the limit stays on regular accounts)."
+    ]
+  },
+  {
     "version": "0.3.27",
     "date": "2026-12-19",
     "items": [
