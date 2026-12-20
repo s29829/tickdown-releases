@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.33",
+    "date": "2026-12-20",
+    "items": [
+      "Monit AI: możesz wybrać model AI (albo zostawić automatyczny) i uruchomić pierwsze sprawdzenie źródeł od razu z okna Monitu."
+    ]
+  },
+  {
     "version": "0.3.32",
     "date": "2026-12-20",
     "items": [

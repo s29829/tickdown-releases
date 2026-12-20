@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.33 – 2026-12-20
+
+- Monit AI: możesz wybrać model AI (albo zostawić automatyczny) i uruchomić pierwsze sprawdzenie źródeł od razu z okna Monitu.
+
 ## 0.3.32 – 2026-12-20
 
 - Monit AI: przycisk „Wybierz wzorzec” znów otwiera okno z gotowymi wzorcami i ustawieniami zakresu.
