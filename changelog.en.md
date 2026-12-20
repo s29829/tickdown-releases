@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.36 – 2026-12-20
+
+- Monit AI: pasek pokazuje, że serwer sprawdza źródła; możesz wybrać język komunikatów (polski / angielski / jak aplikacja); tytuły wiadomości mówią, czego dotyczą i której wersji, np. „PHP 8.3 – krytyczna podatność”. Nowy Monit przyjmuje nazwę od tematu zamiast numeru.
+
 ## 0.3.35 – 2026-12-20
 
 - Naprawiono Monit AI w aplikacji na komputer: zapis ustawień i uruchomienie pierwszego sprawdzenia kończyły się komunikatem o niedostępnym serwerze.
