@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.30",
+    "date": "2026-12-20",
+    "items": [
+      "Nowy kafelek **Monit AI** (zakładka „Narzędzia”, wymaga konta): podajesz zakres (np. cyberbezpieczeństwo) i szczegóły (Apple, Linux, nginx, PHP), a Monit sam dobiera źródła, sprawdza je cyklicznie i wybiera to, co ważne. Wpisy mają poziom ważności, streszczenie, „dlaczego to ważne” i zalecane działanie.",
+      "Źródła proponuje AI, ale każdy adres jest sprawdzany; możesz je włączać, wyłączać i dodawać własne (tylko publiczne strony). Ponowny research podpowie nowe źródła i te, z których warto zrezygnować.",
+      "Historia z regulowanym okresem, podsumowanie ostatniego miesiąca i pół roku przy pierwszym uruchomieniu, alarm o ważnych wiadomościach.",
+      "Z wpisu utworzysz wydarzenie, termin, listę zadań albo notatkę.",
+      "Gotowe zakresy: cyberbezpieczeństwo, prawo, zdrowie, technologie, finanse, kariera, podróże i własny."
+    ],
+    "items_en": [
+      "New **Monit AI** tile (“Tools” tab, account required): give a scope (e.g. cybersecurity) and details (Apple, Linux, nginx, PHP) and Monit picks sources, checks them on a schedule and surfaces what matters. Entries carry an importance level, a summary, “why it matters” and a suggested action.",
+      "The AI proposes sources and every address is verified; you can switch them on or off and add your own (public pages only). Running research again suggests new sources and ones worth dropping.",
+      "History with an adjustable period, a summary of the last month and half-year on first run, and an alert for important news.",
+      "Turn an entry into an event, a deadline, a to-do list or a note.",
+      "Ready-made scopes: cybersecurity, law, health, technology, finance, career, travel and custom."
+    ]
+  },
+  {
     "version": "0.3.29",
     "date": "2026-12-20",
     "items": [

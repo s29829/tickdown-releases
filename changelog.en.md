@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.30 – 2026-12-20
+
+- New **Monit AI** tile (“Tools” tab, account required): give a scope (e.g. cybersecurity) and details (Apple, Linux, nginx, PHP) and Monit picks sources, checks them on a schedule and surfaces what matters. Entries carry an importance level, a summary, “why it matters” and a suggested action.
+- The AI proposes sources and every address is verified; you can switch them on or off and add your own (public pages only). Running research again suggests new sources and ones worth dropping.
+- History with an adjustable period, a summary of the last month and half-year on first run, and an alert for important news.
+- Turn an entry into an event, a deadline, a to-do list or a note.
+- Ready-made scopes: cybersecurity, law, health, technology, finance, career, travel and custom.
+
 ## 0.3.29 – 2026-12-20
 
 - Test accounts: encryption of files on the account (trial version) – files are encrypted on the device with an encryption password; the server sees neither their contents nor their names

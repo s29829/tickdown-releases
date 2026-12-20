@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.30 – 2026-12-20
+
+- Nowy kafelek **Monit AI** (zakładka „Narzędzia”, wymaga konta): podajesz zakres (np. cyberbezpieczeństwo) i szczegóły (Apple, Linux, nginx, PHP), a Monit sam dobiera źródła, sprawdza je cyklicznie i wybiera to, co ważne. Wpisy mają poziom ważności, streszczenie, „dlaczego to ważne” i zalecane działanie.
+- Źródła proponuje AI, ale każdy adres jest sprawdzany; możesz je włączać, wyłączać i dodawać własne (tylko publiczne strony). Ponowny research podpowie nowe źródła i te, z których warto zrezygnować.
+- Historia z regulowanym okresem, podsumowanie ostatniego miesiąca i pół roku przy pierwszym uruchomieniu, alarm o ważnych wiadomościach.
+- Z wpisu utworzysz wydarzenie, termin, listę zadań albo notatkę.
+- Gotowe zakresy: cyberbezpieczeństwo, prawo, zdrowie, technologie, finanse, kariera, podróże i własny.
+
 ## 0.3.29 – 2026-12-20
 
 - Konta testowe: szyfrowanie plików na koncie (wersja próbna) – pliki są szyfrowane na urządzeniu hasłem szyfrowania, serwer nie widzi ich zawartości ani nazwy
