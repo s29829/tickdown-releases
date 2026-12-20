@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.31 – 2026-12-20
+
+- Monit AI: a new, empty Monit now shows the ready-made templates right away (cybersecurity, law, health, technology, finance, career, travel, custom) – with descriptions, on the tile and in the window. After picking a template you go straight to choosing sources.
+
 ## 0.3.30 – 2026-12-20
 
 - New **Monit AI** tile (“Tools” tab, account required): give a scope (e.g. cybersecurity) and details (Apple, Linux, nginx, PHP) and Monit picks sources, checks them on a schedule and surfaces what matters. Entries carry an importance level, a summary, “why it matters” and a suggested action.

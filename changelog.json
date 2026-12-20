@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.31",
+    "date": "2026-12-20",
+    "items": [
+      "Monit AI: nowy, pusty Monit od razu pokazuje wybór gotowych wzorców (cyberbezpieczeństwo, prawo, zdrowie, technologie, finanse, kariera, podróże, własny) – z opisami, na kafelku i w oknie. Po wyborze wzorca przechodzisz do wyboru źródeł."
+    ],
+    "items_en": [
+      "Monit AI: a new, empty Monit now shows the ready-made templates right away (cybersecurity, law, health, technology, finance, career, travel, custom) – with descriptions, on the tile and in the window. After picking a template you go straight to choosing sources."
+    ]
+  },
+  {
     "version": "0.3.30",
     "date": "2026-12-20",
     "items": [

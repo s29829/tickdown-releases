@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.31 – 2026-12-20
+
+- Monit AI: nowy, pusty Monit od razu pokazuje wybór gotowych wzorców (cyberbezpieczeństwo, prawo, zdrowie, technologie, finanse, kariera, podróże, własny) – z opisami, na kafelku i w oknie. Po wyborze wzorca przechodzisz do wyboru źródeł.
+
 ## 0.3.30 – 2026-12-20
 
 - Nowy kafelek **Monit AI** (zakładka „Narzędzia”, wymaga konta): podajesz zakres (np. cyberbezpieczeństwo) i szczegóły (Apple, Linux, nginx, PHP), a Monit sam dobiera źródła, sprawdza je cyklicznie i wybiera to, co ważne. Wpisy mają poziom ważności, streszczenie, „dlaczego to ważne” i zalecane działanie.
