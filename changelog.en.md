@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.29 – 2026-12-20
+
+- Test accounts: encryption of files on the account (trial version) – files are encrypted on the device with an encryption password; the server sees neither their contents nor their names
+- Account settings → E-mail and password: turning file encryption on, unlocking and locking it (test accounts only)
+- Test accounts: resetting the account also removes the files and the encryption key
+
 ## 0.3.28 – 2026-12-20
 
 - The “New event” window uses the settings layout: categories (General, Date and time, Details) on the left, fields on the right. Unchanged on phones – a single form.

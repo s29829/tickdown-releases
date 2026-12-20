@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.29 – 2026-12-20
+
+- Konta testowe: szyfrowanie plików na koncie (wersja próbna) – pliki są szyfrowane na urządzeniu hasłem szyfrowania, serwer nie widzi ich zawartości ani nazwy
+- Ustawienia konta → E-mail i hasło: włączanie, odblokowanie i blokowanie szyfrowania plików (tylko konta testowe)
+- Konta testowe: reset konta usuwa też pliki i klucz szyfrowania
+
 ## 0.3.28 – 2026-12-20
 
 - Okno „Nowe wydarzenie” ma układ ustawień: kategorie (Ogólne, Termin, Szczegóły) po lewej, pola po prawej. Na telefonie bez zmian – jeden formularz.
