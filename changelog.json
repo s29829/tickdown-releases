@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.32",
+    "date": "2026-12-20",
+    "items": [
+      "Monit AI: przycisk „Wybierz wzorzec” znów otwiera okno z gotowymi wzorcami i ustawieniami zakresu."
+    ]
+  },
+  {
     "version": "0.3.31",
     "date": "2026-12-20",
     "items": [

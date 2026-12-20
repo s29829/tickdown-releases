@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.32 – 2026-12-20
+
+- Monit AI: przycisk „Wybierz wzorzec” znów otwiera okno z gotowymi wzorcami i ustawieniami zakresu.
+
 ## 0.3.31 – 2026-12-20
 
 - Monit AI: a new, empty Monit now shows the ready-made templates right away (cybersecurity, law, health, technology, finance, career, travel, custom) – with descriptions, on the tile and in the window. After picking a template you go straight to choosing sources.

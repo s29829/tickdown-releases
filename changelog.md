@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.32 – 2026-12-20
+
+- Monit AI: przycisk „Wybierz wzorzec” znów otwiera okno z gotowymi wzorcami i ustawieniami zakresu.
+
 ## 0.3.31 – 2026-12-20
 
 - Monit AI: nowy, pusty Monit od razu pokazuje wybór gotowych wzorców (cyberbezpieczeństwo, prawo, zdrowie, technologie, finanse, kariera, podróże, własny) – z opisami, na kafelku i w oknie. Po wyborze wzorca przechodzisz do wyboru źródeł.
