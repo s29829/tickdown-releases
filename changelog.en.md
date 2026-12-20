@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.35 – 2026-12-20
+
+- Naprawiono Monit AI w aplikacji na komputer: zapis ustawień i uruchomienie pierwszego sprawdzenia kończyły się komunikatem o niedostępnym serwerze.
+
 ## 0.3.34 – 2026-12-20
 
 - Monit AI: do wyboru tylko tanie modele (Claude Haiku i Gemini Flash), bez trybu myślenia – niższy koszt raportów. Komunikaty i błędy są teraz widoczne także nad otwartymi oknami.

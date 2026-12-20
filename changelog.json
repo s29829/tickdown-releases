@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.35",
+    "date": "2026-12-20",
+    "items": [
+      "Naprawiono Monit AI w aplikacji na komputer: zapis ustawień i uruchomienie pierwszego sprawdzenia kończyły się komunikatem o niedostępnym serwerze."
+    ]
+  },
+  {
     "version": "0.3.34",
     "date": "2026-12-20",
     "items": [
