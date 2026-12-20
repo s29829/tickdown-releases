@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.38 – 2026-12-20
+
+- Monit AI: pierwszy przegląd wybiera najważniejsze tematy z każdego źródła, a potem układa z nich ok. 20 pozycji (po 1–2 ze źródła); codziennie pokazuje najwyżej 10 nowych. Przyciski 👍 / 👎 przy źródłach zmieniają, ile pozycji z nich trafia do wyników. W Źródłach widać wynik ostatniego sprawdzenia każdego źródła i można ponownie przejrzeć historię.
+
 ## 0.3.37 – 2026-12-20
 
 - Monit AI: wiadomości pochodzą teraz ze wszystkich wybranych źródeł, nie tylko z najbogatszego; strony bez kanału RSS też są czytane; źródła, które nie odpowiadają, są zgłaszane do wyłączenia. Po zakończeniu sprawdzenia dostajesz komunikat (także przy zamkniętym oknie), a najmniejszy kafelek pokazuje pasek oczekiwania.
