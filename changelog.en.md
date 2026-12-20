@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.39 – 2026-12-20
+
+- New box type “Literature”: collect sources with a page address, name, thumbnail and description (name, description and thumbnail are fetched from the page in the desktop app).
+- Media player: a single TickDown skin; double-clicking no longer resizes the box.
+- Media player: progress bar and per-track markers while adding files and uploading them to your account, with retry on failure.
+
 ## 0.3.38 – 2026-12-20
 
 - Monit AI: pierwszy przegląd wybiera najważniejsze tematy z każdego źródła, a potem układa z nich ok. 20 pozycji (po 1–2 ze źródła); codziennie pokazuje najwyżej 10 nowych. Przyciski 👍 / 👎 przy źródłach zmieniają, ile pozycji z nich trafia do wyników. W Źródłach widać wynik ostatniego sprawdzenia każdego źródła i można ponownie przejrzeć historię.

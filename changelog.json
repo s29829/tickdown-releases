@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.39",
+    "date": "2026-12-20",
+    "items": [
+      "Nowy box „Literatura”: zbieranie źródeł – adres strony, nazwa, miniatura i opis (w aplikacji na komputerze nazwa, opis i miniatura pobierają się ze strony).",
+      "Odtwarzacz: jedna skórka TickDown; dwuklik nie zmienia już rozmiaru boxa.",
+      "Odtwarzacz: pasek i znaczniki postępu dodawania plików i wysyłki na konto, z ponawianiem po błędzie."
+    ],
+    "items_en": [
+      "New box type “Literature”: collect sources with a page address, name, thumbnail and description (name, description and thumbnail are fetched from the page in the desktop app).",
+      "Media player: a single TickDown skin; double-clicking no longer resizes the box.",
+      "Media player: progress bar and per-track markers while adding files and uploading them to your account, with retry on failure."
+    ]
+  },
+  {
     "version": "0.3.38",
     "date": "2026-12-20",
     "items": [
