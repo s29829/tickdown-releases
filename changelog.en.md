@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.34 – 2026-12-20
+
+- Monit AI: do wyboru tylko tanie modele (Claude Haiku i Gemini Flash), bez trybu myślenia – niższy koszt raportów. Komunikaty i błędy są teraz widoczne także nad otwartymi oknami.
+
 ## 0.3.33 – 2026-12-20
 
 - Monit AI: możesz wybrać model AI (albo zostawić automatyczny) i uruchomić pierwsze sprawdzenie źródeł od razu z okna Monitu.

@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.3.34",
+    "date": "2026-12-20",
+    "items": [
+      "Monit AI: do wyboru tylko tanie modele (Claude Haiku i Gemini Flash), bez trybu myślenia – niższy koszt raportów. Komunikaty i błędy są teraz widoczne także nad otwartymi oknami."
+    ]
+  },
+  {
     "version": "0.3.33",
     "date": "2026-12-20",
     "items": [
