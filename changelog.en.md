@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.40 – 2026-12-21
+
+- Media player: disk library – pick a music folder (mp3, flac, m4a…) and the tracks are catalogued on this device only, without uploading; import progress bar. “Send selected / all to server” buttons, icons tell disk tracks from account tracks.
+- Media player: write ID3 tags into the MP3 file after editing tags (manually or automatically).
+- Media player: playback history (pause time and track minute) and listening statistics; audiobooks (marked manually) resume 15 s earlier after a pause longer than 5 minutes.
+- Media player: fixed double-click – playing a track in the library window and opening the library from the tile (including its upper part).
+
 ## 0.3.39 – 2026-12-20
 
 - New box type “Literature”: collect sources with a page address, name, thumbnail and description (name, description and thumbnail are fetched from the page in the desktop app).

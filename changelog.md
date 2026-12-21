@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.40 – 2026-12-21
+
+- Odtwarzacz: biblioteka z dysku – wskaż folder z muzyką (mp3, flac, m4a…), a utwory zostaną skatalogowane tylko na tym urządzeniu, bez wysyłania na serwer; postęp katalogowania na pasku. Przyciski „Wyślij zaznaczone / wszystkie na serwer”, ikony odróżniają utwory z dysku od tych na koncie.
+- Odtwarzacz: zapis tagów ID3 w pliku MP3 po zmianie tagów (ręcznie lub automatycznie).
+- Odtwarzacz: historia odtwarzania (moment pauzy i minuta utworu) oraz statystyki słuchania; audiobooki (oznaczane ręcznie) po pauzie dłuższej niż 5 minut wznawiają się 15 s wcześniej.
+- Odtwarzacz: poprawiony dwuklik – odtwarzanie utworu w oknie biblioteki i otwieranie biblioteki z kafelka (także górna część).
+
 ## 0.3.39 – 2026-12-20
 
 - Nowy box „Literatura”: zbieranie źródeł – adres strony, nazwa, miniatura i opis (w aplikacji na komputerze nazwa, opis i miniatura pobierają się ze strony).
