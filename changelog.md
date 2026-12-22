@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.41 – 2026-12-22
+
+- „Dodaj nowy”: nowa zakładka „Narzędzia AI” (Monit AI, Konspekt, Moduł nauki, tłumacze); zakładki w nowej kolejności; okno otwiera się na ostatnio wybranej zakładce (na start – Narzędzia AI), a ostatnia zakładka „Struktura” zawiera nową grupę i przestrzeń.
+- Monit AI: nowy kreator – kroki po lewej (temat i zakres, ustawienia, źródła, uruchomienie), ustawienia jako przyciski, własny język komunikatów, do 3 dodatkowych wyszukiwań źródeł przez AI, wybór modelu na dole okna; box powstaje dopiero po „Uruchom pierwsze sprawdzenie” i pokazuje postęp.
+- Monit AI: okienko z nowymi wiadomościami (nowy poziom alarmu „wszystkich nowych”), przeczytane pozycje tylko wyszarzone, okno ustawień w tej samej kolejności co kreator.
+
 ## 0.3.40 – 2026-12-21
 
 - Odtwarzacz: biblioteka z dysku – wskaż folder z muzyką (mp3, flac, m4a…), a utwory zostaną skatalogowane tylko na tym urządzeniu, bez wysyłania na serwer; postęp katalogowania na pasku. Przyciski „Wyślij zaznaczone / wszystkie na serwer”, ikony odróżniają utwory z dysku od tych na koncie.

@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.41 – 2026-12-22
+
+- “Add new”: a new “AI tools” tab (Monit AI, Outline, Learning module, translators); tabs reordered; the window opens on the last tab you used (AI tools at first), and the last tab “Structure” holds a new group and space.
+- Monit AI: a new setup wizard – steps on the left (topic and scope, settings, sources, run), settings as buttons, custom message language, up to 3 extra AI source searches, model picker at the bottom; the box is created only after “Run the first check” and shows progress.
+- Monit AI: a pop-up with new news (new alert level “all new ones”), read items are only dimmed, and the settings window follows the wizard order.
+
 ## 0.3.40 – 2026-12-21
 
 - Media player: disk library – pick a music folder (mp3, flac, m4a…) and the tracks are catalogued on this device only, without uploading; import progress bar. “Send selected / all to server” buttons, icons tell disk tracks from account tracks.
