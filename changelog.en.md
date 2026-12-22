@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.43 – 2026-12-22
+
+- File encryption (test accounts): before every upload the app checks with the account whether encryption is on, also on a second device; a missing key on the account stops the upload.
+- Turning encryption on requires the account password, and the encryption password and recovery key must differ from it. Signing out removes the unlocked key from the device.
+- Clearer descriptions of what is and is not encrypted; a warning before encrypted files are sent to AI; a note when a link is e-mailed and in shared spaces.
+- Optional modules (Dances, Games, offline translator): the app installs only signed versions compatible with its release.
+- Self-hosted server: encryption of settings and database backups, plus a daily encrypted backup (see the web version documentation).
+
 ## 0.3.42 – 2026-12-22
 
 - File encryption (test accounts): choose a password (min. 12 characters), a generated recovery key, or both. The key can be saved as a .tdkey file, copied, printed on a card or shown as a QR code (with a warning – no image saving); it reaches the account only after you retype the last group of the code. The password prompt also accepts a key from a file, a photo or a PDF with the QR code.

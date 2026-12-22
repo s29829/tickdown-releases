@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.43",
+    "date": "2026-12-22",
+    "items": [
+      "Szyfrowanie plików (konta testowe): przed każdą wysyłką aplikacja sprawdza na koncie, czy szyfrowanie jest włączone, także na drugim urządzeniu; brak klucza na koncie wstrzymuje wysyłkę.",
+      "Włączenie szyfrowania wymaga hasła konta, a hasło szyfrowania i klucz odzyskiwania muszą się od niego różnić. Wylogowanie usuwa odblokowany klucz z urządzenia.",
+      "Dokładniejsze opisy: co jest szyfrowane, a co nie; ostrzeżenie przed wysłaniem zaszyfrowanych plików do AI; informacja przy wysyłaniu linku na e-mail i we wspólnych przestrzeniach.",
+      "Moduły dodatkowe (Tańce, Gry, tłumacz offline): aplikacja instaluje tylko podpisane wersje zgodne z jej wydaniem.",
+      "Własny serwer: szyfrowanie ustawień i kopii bazy oraz codzienna szyfrowana kopia (opis w dokumentacji wersji web)."
+    ],
+    "items_en": [
+      "File encryption (test accounts): before every upload the app checks with the account whether encryption is on, also on a second device; a missing key on the account stops the upload.",
+      "Turning encryption on requires the account password, and the encryption password and recovery key must differ from it. Signing out removes the unlocked key from the device.",
+      "Clearer descriptions of what is and is not encrypted; a warning before encrypted files are sent to AI; a note when a link is e-mailed and in shared spaces.",
+      "Optional modules (Dances, Games, offline translator): the app installs only signed versions compatible with its release.",
+      "Self-hosted server: encryption of settings and database backups, plus a daily encrypted backup (see the web version documentation)."
+    ]
+  },
+  {
     "version": "0.3.42",
     "date": "2026-12-22",
     "items": [

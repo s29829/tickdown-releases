@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.43 – 2026-12-22
+
+- Szyfrowanie plików (konta testowe): przed każdą wysyłką aplikacja sprawdza na koncie, czy szyfrowanie jest włączone, także na drugim urządzeniu; brak klucza na koncie wstrzymuje wysyłkę.
+- Włączenie szyfrowania wymaga hasła konta, a hasło szyfrowania i klucz odzyskiwania muszą się od niego różnić. Wylogowanie usuwa odblokowany klucz z urządzenia.
+- Dokładniejsze opisy: co jest szyfrowane, a co nie; ostrzeżenie przed wysłaniem zaszyfrowanych plików do AI; informacja przy wysyłaniu linku na e-mail i we wspólnych przestrzeniach.
+- Moduły dodatkowe (Tańce, Gry, tłumacz offline): aplikacja instaluje tylko podpisane wersje zgodne z jej wydaniem.
+- Własny serwer: szyfrowanie ustawień i kopii bazy oraz codzienna szyfrowana kopia (opis w dokumentacji wersji web).
+
 ## 0.3.42 – 2026-12-22
 
 - Szyfrowanie plików (konta testowe): do wyboru hasło (min. 12 znaków), wygenerowany klucz odzyskiwania albo oba naraz. Klucz można zapisać jako plik .tdkey, skopiować, wydrukować na karcie albo pokazać jako kod QR (z ostrzeżeniem – bez zapisu obrazu); klucz trafia na konto dopiero po przepisaniu ostatniej grupy kodu. Okno hasła przyjmuje też klucz z pliku, zdjęcia lub PDF z kodem QR.
