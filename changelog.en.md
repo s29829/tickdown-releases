@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.42 – 2026-12-22
+
+- File encryption (test accounts): choose a password (min. 12 characters), a generated recovery key, or both. The key can be saved as a .tdkey file, copied, printed on a card or shown as a QR code (with a warning – no image saving); it reaches the account only after you retype the last group of the code. The password prompt also accepts a key from a file, a photo or a PDF with the QR code.
+- Account settings: a new “File encryption” category with a large state badge (on / off / locked), a description of the protection and recommendations; a missing password or key can be added later (requires the account password).
+- Account settings: a new “File transfers” category – upload queue with progress and the reason for errors, history of recent uploads, “Upload now”, “Show”, “Replace file” (the tile stays, and so do its note and list) and “Delete file”.
+- File names are cleaned when added: accents and special characters are replaced with standard ones, 100-character limit, Windows reserved names get a prefix.
+- Upload fix: “Upload now” takes over a stuck run instead of waiting for a restart.
+- Monit AI: the list of AI models loads immediately in the new-Monit wizard too.
+
 ## 0.3.41 – 2026-12-22
 
 - “Add new”: a new “AI tools” tab (Monit AI, Outline, Learning module, translators); tabs reordered; the window opens on the last tab you used (AI tools at first), and the last tab “Structure” holds a new group and space.

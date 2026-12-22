@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.42 – 2026-12-22
+
+- Szyfrowanie plików (konta testowe): do wyboru hasło (min. 12 znaków), wygenerowany klucz odzyskiwania albo oba naraz. Klucz można zapisać jako plik .tdkey, skopiować, wydrukować na karcie albo pokazać jako kod QR (z ostrzeżeniem – bez zapisu obrazu); klucz trafia na konto dopiero po przepisaniu ostatniej grupy kodu. Okno hasła przyjmuje też klucz z pliku, zdjęcia lub PDF z kodem QR.
+- Ustawienia konta: nowa kategoria „Szyfrowanie plików” z dużym oznaczeniem stanu (włączone / wyłączone / zablokowane), opisem zabezpieczenia i zaleceniami; brakujące hasło lub klucz można dopisać później (wymaga hasła konta).
+- Ustawienia konta: nowa kategoria „Transfer plików” – kolejka wysyłki z postępem i powodem błędu, historia ostatnich wysyłek, „Wyślij teraz”, „Pokaż”, „Wymień plik” (kafelek zostaje, notatka i lista też) i „Usuń plik”.
+- Nazwy plików są poprawiane przy dodawaniu: ogonki i znaki specjalne zamieniane na standardowe, limit 100 znaków, nazwy zarezerwowane w Windows z przedrostkiem.
+- Poprawka wysyłki plików: „Wyślij teraz” przejmuje zawieszony bieg zamiast czekać do restartu.
+- Monit AI: lista modeli AI ładuje się od razu także w kreatorze nowego Monitu.
+
 ## 0.3.41 – 2026-12-22
 
 - „Dodaj nowy”: nowa zakładka „Narzędzia AI” (Monit AI, Konspekt, Moduł nauki, tłumacze); zakładki w nowej kolejności; okno otwiera się na ostatnio wybranej zakładce (na start – Narzędzia AI), a ostatnia zakładka „Struktura” zawiera nową grupę i przestrzeń.
