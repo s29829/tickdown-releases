@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.45 – 2026-12-23
+
+- Exercises: a new setup – mark parts of the spine, pick your need (relaxation, less pain, mobility, strength), then how often and how long. The app proposes “My series”.
+- Exercises: new figures – woman and man, plus a more detailed outline, spine with bones and stick figure.
+- Exercises: a new tile starts with a “Set up” button. You can get the new module version after updating the app.
+- “Add new”: a new “Health” tab with medication and exercises.
+- Module site: a guide (spaces, sync, sharing, backups) and screenshots.
+
 ## 0.3.44 – 2026-12-23
 
 - New downloadable module “Exercises”: 24 spine exercises in 7 areas (neck, upper and lower back, core, hips, at the desk, whole back). A drawn figure with the direction of movement, a guided series and a log of completed series.

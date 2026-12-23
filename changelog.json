@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.45",
+    "date": "2026-12-23",
+    "items": [
+      "Ćwiczenia: nowy konfigurator – zaznaczasz na kręgosłupie odcinki, wybierasz potrzebę (rozluźnienie, mniej bólu, ruchomość, wzmocnienie), a potem częstość i długość. Aplikacja proponuje „Moją serię”.",
+      "Ćwiczenia: nowe sylwetki – kobieta i mężczyzna, do tego dokładniejsze: obrys, kręgosłup z kośćmi i kreskowa.",
+      "Ćwiczenia: nowy kafelek zaczyna od przycisku „Konfiguruj”. Nową wersję modułu pobierzesz po aktualizacji aplikacji.",
+      "„Dodaj nowy”: nowa zakładka „Zdrowie” z lekami i ćwiczeniami.",
+      "Strona modułów: poradnik (przestrzenie, synchronizacja, udostępnianie, kopie) i zrzuty ekranu."
+    ],
+    "items_en": [
+      "Exercises: a new setup – mark parts of the spine, pick your need (relaxation, less pain, mobility, strength), then how often and how long. The app proposes “My series”.",
+      "Exercises: new figures – woman and man, plus a more detailed outline, spine with bones and stick figure.",
+      "Exercises: a new tile starts with a “Set up” button. You can get the new module version after updating the app.",
+      "“Add new”: a new “Health” tab with medication and exercises.",
+      "Module site: a guide (spaces, sync, sharing, backups) and screenshots."
+    ]
+  },
+  {
     "version": "0.3.44",
     "date": "2026-12-23",
     "items": [

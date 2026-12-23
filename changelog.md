@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.45 – 2026-12-23
+
+- Ćwiczenia: nowy konfigurator – zaznaczasz na kręgosłupie odcinki, wybierasz potrzebę (rozluźnienie, mniej bólu, ruchomość, wzmocnienie), a potem częstość i długość. Aplikacja proponuje „Moją serię”.
+- Ćwiczenia: nowe sylwetki – kobieta i mężczyzna, do tego dokładniejsze: obrys, kręgosłup z kośćmi i kreskowa.
+- Ćwiczenia: nowy kafelek zaczyna od przycisku „Konfiguruj”. Nową wersję modułu pobierzesz po aktualizacji aplikacji.
+- „Dodaj nowy”: nowa zakładka „Zdrowie” z lekami i ćwiczeniami.
+- Strona modułów: poradnik (przestrzenie, synchronizacja, udostępnianie, kopie) i zrzuty ekranu.
+
 ## 0.3.44 – 2026-12-23
 
 - Nowy moduł do pobrania „Ćwiczenia”: 24 ćwiczenia na kręgosłup w 7 obszarach (szyja, góra i dół pleców, mięśnie głębokie, biodra, przy biurku, całe plecy). Rysunek sylwetki z kierunkiem ruchu, seria krok po kroku i dziennik wykonanych serii.
