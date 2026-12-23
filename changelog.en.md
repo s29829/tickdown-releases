@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.44 – 2026-12-23
+
+- New downloadable module “Exercises”: 24 spine exercises in 7 areas (neck, upper and lower back, core, hips, at the desk, whole back). A drawn figure with the direction of movement, a guided series and a log of completed series.
+- Exercises: a plan with days and times, a series reminder and entries in the space calendar; the small tile shows the next exercise and its time. These are general exercises, not medical advice.
+- New “Quote” tile (“Projects” tab): a cost estimate for a client with categories, items, discount and VAT, in net prices, gross prices or both. Cost, margin and notes are visible to the author only.
+- Quote: client preview, print and PDF, Excel export, saved versions with comparison and restore, a copy for another client and a reminder before it expires.
+- Self-hosted server: an optional module site with descriptions, guides and change history (MODULES_DOMAIN, see the documentation).
+
 ## 0.3.43 – 2026-12-22
 
 - File encryption (test accounts): before every upload the app checks with the account whether encryption is on, also on a second device; a missing key on the account stops the upload.

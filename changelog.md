@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.44 – 2026-12-23
+
+- Nowy moduł do pobrania „Ćwiczenia”: 24 ćwiczenia na kręgosłup w 7 obszarach (szyja, góra i dół pleców, mięśnie głębokie, biodra, przy biurku, całe plecy). Rysunek sylwetki z kierunkiem ruchu, seria krok po kroku i dziennik wykonanych serii.
+- Ćwiczenia: plan z dniami i godzinami, przypomnienie o serii i wpisy w kalendarzu przestrzeni; mały kafelek pokazuje najbliższe ćwiczenie i godzinę. To ogólne ćwiczenia, a nie porada medyczna.
+- Nowy kafelek „Wycena” (zakładka „Projekty”): kosztorys dla klienta z kategoriami, pozycjami, rabatem i VAT, w cenach netto, brutto albo obu. Koszt, marża i notatki są widoczne tylko dla autora.
+- Wycena: podgląd dla klienta, wydruk i PDF, eksport do Excela, zapisane wersje z porównaniem i przywracaniem, kopia dla innego klienta oraz przypomnienie o końcu ważności.
+- Własny serwer: opcjonalna strona modułów z opisami, instrukcjami i historią zmian (MODULES_DOMAIN, opis w dokumentacji).
+
 ## 0.3.43 – 2026-12-22
 
 - Szyfrowanie plików (konta testowe): przed każdą wysyłką aplikacja sprawdza na koncie, czy szyfrowanie jest włączone, także na drugim urządzeniu; brak klucza na koncie wstrzymuje wysyłkę.

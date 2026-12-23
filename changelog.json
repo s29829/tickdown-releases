@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.44",
+    "date": "2026-12-23",
+    "items": [
+      "Nowy moduł do pobrania „Ćwiczenia”: 24 ćwiczenia na kręgosłup w 7 obszarach (szyja, góra i dół pleców, mięśnie głębokie, biodra, przy biurku, całe plecy). Rysunek sylwetki z kierunkiem ruchu, seria krok po kroku i dziennik wykonanych serii.",
+      "Ćwiczenia: plan z dniami i godzinami, przypomnienie o serii i wpisy w kalendarzu przestrzeni; mały kafelek pokazuje najbliższe ćwiczenie i godzinę. To ogólne ćwiczenia, a nie porada medyczna.",
+      "Nowy kafelek „Wycena” (zakładka „Projekty”): kosztorys dla klienta z kategoriami, pozycjami, rabatem i VAT, w cenach netto, brutto albo obu. Koszt, marża i notatki są widoczne tylko dla autora.",
+      "Wycena: podgląd dla klienta, wydruk i PDF, eksport do Excela, zapisane wersje z porównaniem i przywracaniem, kopia dla innego klienta oraz przypomnienie o końcu ważności.",
+      "Własny serwer: opcjonalna strona modułów z opisami, instrukcjami i historią zmian (MODULES_DOMAIN, opis w dokumentacji)."
+    ],
+    "items_en": [
+      "New downloadable module “Exercises”: 24 spine exercises in 7 areas (neck, upper and lower back, core, hips, at the desk, whole back). A drawn figure with the direction of movement, a guided series and a log of completed series.",
+      "Exercises: a plan with days and times, a series reminder and entries in the space calendar; the small tile shows the next exercise and its time. These are general exercises, not medical advice.",
+      "New “Quote” tile (“Projects” tab): a cost estimate for a client with categories, items, discount and VAT, in net prices, gross prices or both. Cost, margin and notes are visible to the author only.",
+      "Quote: client preview, print and PDF, Excel export, saved versions with comparison and restore, a copy for another client and a reminder before it expires.",
+      "Self-hosted server: an optional module site with descriptions, guides and change history (MODULES_DOMAIN, see the documentation)."
+    ]
+  },
+  {
     "version": "0.3.43",
     "date": "2026-12-22",
     "items": [
