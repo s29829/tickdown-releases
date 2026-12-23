@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.50",
+    "date": "2026-12-23",
+    "items": [
+      "Zaplecze: procedury odzyskiwania po awarii i dodatkowa kopia dokumentacji technicznej. Aplikacja działa bez zmian."
+    ],
+    "items_en": [
+      "Behind the scenes: disaster recovery procedures and an extra copy of the technical documentation. The app works as before."
+    ]
+  },
+  {
     "version": "0.3.49",
     "date": "2026-12-23",
     "items": [

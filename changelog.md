@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.50 – 2026-12-23
+
+- Zaplecze: procedury odzyskiwania po awarii i dodatkowa kopia dokumentacji technicznej. Aplikacja działa bez zmian.
+
 ## 0.3.49 – 2026-12-23
 
 - Moduły dodatkowe: część modułów może być dostępna od wyższego typu konta – lista w Ustawieniach pokazuje od którego.

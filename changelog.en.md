@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.50 – 2026-12-23
+
+- Behind the scenes: disaster recovery procedures and an extra copy of the technical documentation. The app works as before.
+
 ## 0.3.49 – 2026-12-23
 
 - Extra modules: some modules may require a higher account type – the list in Settings shows which one.
