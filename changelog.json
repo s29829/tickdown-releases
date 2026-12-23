@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.48",
+    "date": "2026-12-23",
+    "items": [
+      "Konta testowe: nowa funkcja próbna „Szyfrowanie treści” (Ustawienia konta → Szyfrowanie plików) – treść kafelków trafia na serwer zaszyfrowana. Na pozostałych kontach nic się nie zmienia.",
+      "Konta testowe: można zmienić hasło szyfrowania, wygenerować nowy klucz odzyskiwania i zablokować klucz na urządzeniu.",
+      "Po zmianie hasła konta przez e-mail aplikacja przypomina, że zaszyfrowane pliki nadal wymagają hasła szyfrowania albo klucza odzyskiwania."
+    ],
+    "items_en": [
+      "Test accounts: a new experimental “Content encryption” option (Account settings → File encryption) – tile content is stored encrypted on the server. Nothing changes for other accounts.",
+      "Test accounts: you can change the encryption password, create a new recovery key and lock the key on a device.",
+      "After resetting the account password by e-mail, the app reminds you that encrypted files still need the encryption password or recovery key."
+    ]
+  },
+  {
     "version": "0.3.47",
     "date": "2026-12-23",
     "items": [

@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.48 – 2026-12-23
+
+- Konta testowe: nowa funkcja próbna „Szyfrowanie treści” (Ustawienia konta → Szyfrowanie plików) – treść kafelków trafia na serwer zaszyfrowana. Na pozostałych kontach nic się nie zmienia.
+- Konta testowe: można zmienić hasło szyfrowania, wygenerować nowy klucz odzyskiwania i zablokować klucz na urządzeniu.
+- Po zmianie hasła konta przez e-mail aplikacja przypomina, że zaszyfrowane pliki nadal wymagają hasła szyfrowania albo klucza odzyskiwania.
+
 ## 0.3.47 – 2026-12-23
 
 - Więcej o TickDown: w Ustawieniach → Ogólne, na ekranie logowania, w menu i przy modułach są odnośniki do strony modułów i biblioteki nauki.

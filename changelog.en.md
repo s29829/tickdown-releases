@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.48 – 2026-12-23
+
+- Test accounts: a new experimental “Content encryption” option (Account settings → File encryption) – tile content is stored encrypted on the server. Nothing changes for other accounts.
+- Test accounts: you can change the encryption password, create a new recovery key and lock the key on a device.
+- After resetting the account password by e-mail, the app reminds you that encrypted files still need the encryption password or recovery key.
+
 ## 0.3.47 – 2026-12-23
 
 - More about TickDown: Settings → General, the sign-in screen, the menu and the extra modules section now link to the modules site and the learning library.
