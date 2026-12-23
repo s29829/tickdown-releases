@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.51 – 2026-12-23
+
+- Strona modułów: można proponować nowe moduły, oceniać propozycje innych i śledzić ich los (także z aplikacji: Pomysły → Moduł).
+- Strona modułów: „Moje sprawy” – Twoje testy, propozycje, zgłoszone błędy i obserwowane moduły w jednym miejscu.
+- Strona modułów: „Powiadom mnie” o premierze modułu, liczba dodań i kanał nowości.
+- Moduły dodatkowe: testerzy wersji testowych mogą zgłaszać błędy wprost z aplikacji i widzą odpowiedź zespołu.
+- Regulamin i polityka prywatności uzupełnione o propozycje modułów, zgłoszenia błędów i powiadomienia.
+
 ## 0.3.50 – 2026-12-23
 
 - Zaplecze: procedury odzyskiwania po awarii i dodatkowa kopia dokumentacji technicznej. Aplikacja działa bez zmian.

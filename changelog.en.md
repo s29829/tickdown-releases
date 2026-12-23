@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.51 – 2026-12-23
+
+- Module site: propose new modules, rate other proposals and follow what happens to them (also from the app: Ideas → Module).
+- Module site: “My things” – your testing, proposals, reported bugs and watched modules in one place.
+- Module site: “Notify me” about a module release, the number of additions and a news feed.
+- Extra modules: testers of test versions can report bugs straight from the app and see the team’s reply.
+- Terms and privacy policy now cover module proposals, bug reports and notifications.
+
 ## 0.3.50 – 2026-12-23
 
 - Behind the scenes: disaster recovery procedures and an extra copy of the technical documentation. The app works as before.
