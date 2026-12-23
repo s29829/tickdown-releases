@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.47",
+    "date": "2026-12-23",
+    "items": [
+      "Więcej o TickDown: w Ustawieniach → Ogólne, na ekranie logowania, w menu i przy modułach są odnośniki do strony modułów i biblioteki nauki.",
+      "Strony TickDown: można teraz przechodzić między stroną główną, stroną modułów i biblioteką nauki; na stronie głównej jest nowa sekcja „Dowiedz się więcej”."
+    ],
+    "items_en": [
+      "More about TickDown: Settings → General, the sign-in screen, the menu and the extra modules section now link to the modules site and the learning library.",
+      "TickDown sites: you can now move between the main site, the modules site and the learning library; the main site has a new “Find out more” section."
+    ]
+  },
+  {
     "version": "0.3.46",
     "date": "2026-12-23",
     "items": [

@@ -53,11 +53,16 @@
   };
   const t = (k) => T[lang][k];
 
+  // inny adres po angielsku (np. strona modułów /en/)
+  const linked = [...document.querySelectorAll('[data-en-href]')];
+  linked.forEach((n) => { n.dataset.plHref = n.getAttribute('href'); });
+
   const langBtn = $('lang');
   function applyLang() {
     document.documentElement.lang = lang;
     nodes.forEach((n) => { n.innerHTML = lang === 'en' ? n.dataset.en : n.dataset.pl; });
     titled.forEach((n) => { n.title = lang === 'en' ? n.dataset.enTitle : n.dataset.plTitle; });
+    linked.forEach((n) => { n.setAttribute('href', lang === 'en' ? n.dataset.enHref : n.dataset.plHref); });
     langBtn?.querySelectorAll('[data-l]').forEach((s) => s.classList.toggle('on', s.dataset.l === lang));
     renderAll();
   }

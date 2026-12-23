@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.47 – 2026-12-23
+
+- More about TickDown: Settings → General, the sign-in screen, the menu and the extra modules section now link to the modules site and the learning library.
+- TickDown sites: you can now move between the main site, the modules site and the learning library; the main site has a new “Find out more” section.
+
 ## 0.3.46 – 2026-12-23
 
 - Module site: sign in with your TickDown account and use “Add to TickDown” – the app asks whether to download the module. Adding from the site requires signing in; without an account, download it in Settings → General → Extra modules.

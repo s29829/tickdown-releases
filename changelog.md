@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.47 – 2026-12-23
+
+- Więcej o TickDown: w Ustawieniach → Ogólne, na ekranie logowania, w menu i przy modułach są odnośniki do strony modułów i biblioteki nauki.
+- Strony TickDown: można teraz przechodzić między stroną główną, stroną modułów i biblioteką nauki; na stronie głównej jest nowa sekcja „Dowiedz się więcej”.
+
 ## 0.3.46 – 2026-12-23
 
 - Strona modułów: logowanie kontem TickDown i przycisk „Dodaj do TickDown” – aplikacja zapyta, czy pobrać moduł. Ze strony moduł dodasz tylko po zalogowaniu; bez konta pobierzesz go w Ustawieniach → Ogólne → Moduły dodatkowe.
