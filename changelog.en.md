@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.46 – 2026-12-23
+
+- Module site: sign in with your TickDown account and use “Add to TickDown” – the app asks whether to download the module. Adding from the site requires signing in; without an account, download it in Settings → General → Extra modules.
+- Extra modules: when a newer version is available, the tile shows an update button, and after a version change TickDown offers to reload.
+
 ## 0.3.45 – 2026-12-23
 
 - Exercises: a new setup – mark parts of the spine, pick your need (relaxation, less pain, mobility, strength), then how often and how long. The app proposes “My series”.

@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.46",
+    "date": "2026-12-23",
+    "items": [
+      "Strona modułów: logowanie kontem TickDown i przycisk „Dodaj do TickDown” – aplikacja zapyta, czy pobrać moduł. Ze strony moduł dodasz tylko po zalogowaniu; bez konta pobierzesz go w Ustawieniach → Ogólne → Moduły dodatkowe.",
+      "Moduły dodatkowe: gdy jest nowsza wersja, na kafelku pojawia się przycisk aktualizacji, a po zmianie wersji TickDown proponuje przeładowanie."
+    ],
+    "items_en": [
+      "Module site: sign in with your TickDown account and use “Add to TickDown” – the app asks whether to download the module. Adding from the site requires signing in; without an account, download it in Settings → General → Extra modules.",
+      "Extra modules: when a newer version is available, the tile shows an update button, and after a version change TickDown offers to reload."
+    ]
+  },
+  {
     "version": "0.3.45",
     "date": "2026-12-23",
     "items": [

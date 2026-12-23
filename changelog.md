@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.46 – 2026-12-23
+
+- Strona modułów: logowanie kontem TickDown i przycisk „Dodaj do TickDown” – aplikacja zapyta, czy pobrać moduł. Ze strony moduł dodasz tylko po zalogowaniu; bez konta pobierzesz go w Ustawieniach → Ogólne → Moduły dodatkowe.
+- Moduły dodatkowe: gdy jest nowsza wersja, na kafelku pojawia się przycisk aktualizacji, a po zmianie wersji TickDown proponuje przeładowanie.
+
 ## 0.3.45 – 2026-12-23
 
 - Ćwiczenia: nowy konfigurator – zaznaczasz na kręgosłupie odcinki, wybierasz potrzebę (rozluźnienie, mniej bólu, ruchomość, wzmocnienie), a potem częstość i długość. Aplikacja proponuje „Moją serię”.
