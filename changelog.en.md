@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.49 – 2026-12-23
+
+- Extra modules: some modules may require a higher account type – the list in Settings shows which one.
+- Extra modules: you can test new versions – selected modules have a “Beta versions” switch.
+- Modules site: take part in module testing; the terms and privacy policy now cover testing.
+- Modules site: clicking a screenshot no longer opens the image on a separate page.
+
 ## 0.3.48 – 2026-12-23
 
 - Test accounts: a new experimental “Content encryption” option (Account settings → File encryption) – tile content is stored encrypted on the server. Nothing changes for other accounts.

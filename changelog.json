@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.49",
+    "date": "2026-12-23",
+    "items": [
+      "Moduły dodatkowe: część modułów może być dostępna od wyższego typu konta – lista w Ustawieniach pokazuje od którego.",
+      "Moduły dodatkowe: można testować nowe wersje – dla wybranych modułów przełącznik „Wersje beta”.",
+      "Strona modułów: udział w testach modułów; regulamin i politykę prywatności uzupełniliśmy o zasady testów.",
+      "Strona modułów: kliknięcie zrzutu ekranu nie otwiera już osobnej strony z obrazkiem."
+    ],
+    "items_en": [
+      "Extra modules: some modules may require a higher account type – the list in Settings shows which one.",
+      "Extra modules: you can test new versions – selected modules have a “Beta versions” switch.",
+      "Modules site: take part in module testing; the terms and privacy policy now cover testing.",
+      "Modules site: clicking a screenshot no longer opens the image on a separate page."
+    ]
+  },
+  {
     "version": "0.3.48",
     "date": "2026-12-23",
     "items": [

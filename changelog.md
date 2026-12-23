@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.49 – 2026-12-23
+
+- Moduły dodatkowe: część modułów może być dostępna od wyższego typu konta – lista w Ustawieniach pokazuje od którego.
+- Moduły dodatkowe: można testować nowe wersje – dla wybranych modułów przełącznik „Wersje beta”.
+- Strona modułów: udział w testach modułów; regulamin i politykę prywatności uzupełniliśmy o zasady testów.
+- Strona modułów: kliknięcie zrzutu ekranu nie otwiera już osobnej strony z obrazkiem.
+
 ## 0.3.48 – 2026-12-23
 
 - Konta testowe: nowa funkcja próbna „Szyfrowanie treści” (Ustawienia konta → Szyfrowanie plików) – treść kafelków trafia na serwer zaszyfrowana. Na pozostałych kontach nic się nie zmienia.
