@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.52 – 2026-12-24
+
+- Timers: new “When time is up” settings – a sound or melody of its own for each timer and the number of repeats, including ringing until you stop it (up to 2 minutes).
+- A large window with the message can appear when time is up: stop, remind me in 5 minutes or start again.
+- You can write your own alarm message and turn off the system notification for a chosen timer.
+
 ## 0.3.51 – 2026-12-23
 
 - Module site: propose new modules, rate other proposals and follow what happens to them (also from the app: Ideas → Module).

@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.52 – 2026-12-24
+
+- Liczniki: nowe ustawienia „Gdy czas minie” – własny dźwięk lub melodia dla każdego licznika i liczba powtórzeń, także dzwonienie, dopóki go nie wyłączysz (do 2 minut).
+- Po upływie czasu może pojawić się duże okno z komunikatem: wyłącz, przypomnij za 5 minut albo zacznij od nowa.
+- Możesz wpisać własny komunikat alarmu i wyłączyć powiadomienie systemowe dla wybranego licznika.
+
 ## 0.3.51 – 2026-12-23
 
 - Strona modułów: można proponować nowe moduły, oceniać propozycje innych i śledzić ich los (także z aplikacji: Pomysły → Moduł).

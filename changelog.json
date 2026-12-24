@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.52",
+    "date": "2026-12-24",
+    "items": [
+      "Liczniki: nowe ustawienia „Gdy czas minie” – własny dźwięk lub melodia dla każdego licznika i liczba powtórzeń, także dzwonienie, dopóki go nie wyłączysz (do 2 minut).",
+      "Po upływie czasu może pojawić się duże okno z komunikatem: wyłącz, przypomnij za 5 minut albo zacznij od nowa.",
+      "Możesz wpisać własny komunikat alarmu i wyłączyć powiadomienie systemowe dla wybranego licznika."
+    ],
+    "items_en": [
+      "Timers: new “When time is up” settings – a sound or melody of its own for each timer and the number of repeats, including ringing until you stop it (up to 2 minutes).",
+      "A large window with the message can appear when time is up: stop, remind me in 5 minutes or start again.",
+      "You can write your own alarm message and turn off the system notification for a chosen timer."
+    ]
+  },
+  {
     "version": "0.3.51",
     "date": "2026-12-23",
     "items": [
