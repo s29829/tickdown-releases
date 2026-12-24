@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.53 – 2026-12-24
+
+- Strony modułów i nauki mają nowy, wspólny układ: kategorie i filtry w panelu z boku, widok listy lub kafelków, wygodne menu na telefonie.
+- Nowości są na pierwszym miejscu: nowe moduły i ostatnio dodane kursy.
+- Strony modułów i nauki są dostępne po polsku, angielsku, niemiecku, francusku, włosku i hiszpańsku. Instrukcje i treść kursów w nowych językach są na razie po angielsku.
+
 ## 0.3.52 – 2026-12-24
 
 - Liczniki: nowe ustawienia „Gdy czas minie” – własny dźwięk lub melodia dla każdego licznika i liczba powtórzeń, także dzwonienie, dopóki go nie wyłączysz (do 2 minut).

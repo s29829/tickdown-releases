@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.53 – 2026-12-24
+
+- The module and learning sites have a new shared layout: categories and filters in a sidebar, list or tile view, and a handy menu on phones.
+- What’s new comes first: new modules and recently added courses.
+- The module and learning sites are now available in Polish, English, German, French, Italian and Spanish. Instructions and course content in the new languages are in English for now.
+
 ## 0.3.52 – 2026-12-24
 
 - Timers: new “When time is up” settings – a sound or melody of its own for each timer and the number of repeats, including ringing until you stop it (up to 2 minutes).
