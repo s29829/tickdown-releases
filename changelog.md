@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.58 – 2026-12-25
+
+- Wzmocnione zabezpieczenia aplikacji i serwera.
+- Eksport tabeli do CSV i jej kopiowanie: komórki zaczynające się jak formuła są osłaniane, żeby arkusz ich nie wykonał.
+- Tłumacz online: obowiązuje limit znaków na minutę; przy bardzo dużym boxie może pojawić się komunikat o limicie.
+- Monit AI: źródła sprawdzane osobno i odporniej na błędne kanały.
+
 ## 0.3.57 – 2026-12-25
 
 - Nauka z AI: poprawiony błąd, przez który gotowy moduł nie wstawiał się na tablicę („course.course.ai”). Jeśli taki kafelek nadal czeka, kliknij „Wstaw ponownie”.

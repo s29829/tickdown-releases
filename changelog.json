@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.58",
+    "date": "2026-12-25",
+    "items": [
+      "Wzmocnione zabezpieczenia aplikacji i serwera.",
+      "Eksport tabeli do CSV i jej kopiowanie: komórki zaczynające się jak formuła są osłaniane, żeby arkusz ich nie wykonał.",
+      "Tłumacz online: obowiązuje limit znaków na minutę; przy bardzo dużym boxie może pojawić się komunikat o limicie.",
+      "Monit AI: źródła sprawdzane osobno i odporniej na błędne kanały."
+    ],
+    "items_en": [
+      "Stronger security in the app and on the server.",
+      "Table CSV export and copying: cells that look like formulas are escaped so a spreadsheet will not run them.",
+      "Online translator: there is now a per-minute character limit; a very large box may show a limit message.",
+      "AI Monitor: sources are checked one by one and faulty feeds are handled better."
+    ]
+  },
+  {
     "version": "0.3.57",
     "date": "2026-12-25",
     "items": [

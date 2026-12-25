@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.58 – 2026-12-25
+
+- Stronger security in the app and on the server.
+- Table CSV export and copying: cells that look like formulas are escaped so a spreadsheet will not run them.
+- Online translator: there is now a per-minute character limit; a very large box may show a limit message.
+- AI Monitor: sources are checked one by one and faulty feeds are handled better.
+
 ## 0.3.57 – 2026-12-25
 
 - AI learning: fixed an error that stopped a finished module from being placed on the board ("course.course.ai"). If such a tile is still waiting, click "Insert again".
