@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.59 – 2026-12-25
+
+- Wzmocnione zabezpieczenia konta, wiadomości e-mail i zapisu danych na serwerze.
+- Rejestracja bez zaproszenia: obowiązuje limit zakładanych kont; po jego przekroczeniu spróbuj ponownie później.
+- Adres zapasowy: nowy link potwierdzający można wysłać po minucie, z limitem godzinowym i dziennym.
+- Zaproszenia, wysyłanie modułów, egzaminy i gry: przy bardzo wielu wiadomościach może pojawić się komunikat o limicie.
+
 ## 0.3.58 – 2026-12-25
 
 - Wzmocnione zabezpieczenia aplikacji i serwera.

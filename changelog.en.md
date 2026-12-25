@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.59 – 2026-12-25
+
+- Stronger protection of accounts, email messages and data saved on the server.
+- Sign-up without an invitation: the number of new accounts is limited; if the limit is reached, try again later.
+- Backup address: a new confirmation link can be sent after a minute, with hourly and daily limits.
+- Invitations, module sending, exams and games: a limit message may appear after very many messages.
+
 ## 0.3.58 – 2026-12-25
 
 - Stronger security in the app and on the server.

@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.59",
+    "date": "2026-12-25",
+    "items": [
+      "Wzmocnione zabezpieczenia konta, wiadomości e-mail i zapisu danych na serwerze.",
+      "Rejestracja bez zaproszenia: obowiązuje limit zakładanych kont; po jego przekroczeniu spróbuj ponownie później.",
+      "Adres zapasowy: nowy link potwierdzający można wysłać po minucie, z limitem godzinowym i dziennym.",
+      "Zaproszenia, wysyłanie modułów, egzaminy i gry: przy bardzo wielu wiadomościach może pojawić się komunikat o limicie."
+    ],
+    "items_en": [
+      "Stronger protection of accounts, email messages and data saved on the server.",
+      "Sign-up without an invitation: the number of new accounts is limited; if the limit is reached, try again later.",
+      "Backup address: a new confirmation link can be sent after a minute, with hourly and daily limits.",
+      "Invitations, module sending, exams and games: a limit message may appear after very many messages."
+    ]
+  },
+  {
     "version": "0.3.58",
     "date": "2026-12-25",
     "items": [
