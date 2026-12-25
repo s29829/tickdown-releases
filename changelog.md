@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.55 – 2026-12-25
+
+- Monit AI: w Nowościach i Historii można zaznaczyć lub odznaczyć wszystkie wiadomości i skopiować wybrane – same tytuły albo tytuły z treścią.
+
 ## 0.3.54 – 2026-12-25
 
 - Pliki potrzebne starszym wersjom boxa i wspólnych tablic nie są już usuwane przy sprzątaniu na serwerze – po przywróceniu wersji plik jest na miejscu. Wymieniony plik zajmuje miejsce na koncie, dopóki trzyma go któraś wersja.

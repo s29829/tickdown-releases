@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.55 – 2026-12-25
+
+- Monit AI: in News and History you can select or deselect all items and copy the selected ones – titles only, or titles with text.
+
 ## 0.3.54 – 2026-12-25
 
 - Files needed by older versions of a box or of shared boards are no longer removed by the server cleanup, so a restored version keeps its file. A replaced file counts towards your storage while a version still holds it.

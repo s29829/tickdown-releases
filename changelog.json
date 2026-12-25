@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.55",
+    "date": "2026-12-25",
+    "items": [
+      "Monit AI: w Nowościach i Historii można zaznaczyć lub odznaczyć wszystkie wiadomości i skopiować wybrane – same tytuły albo tytuły z treścią."
+    ],
+    "items_en": [
+      "Monit AI: in News and History you can select or deselect all items and copy the selected ones – titles only, or titles with text."
+    ]
+  },
+  {
     "version": "0.3.54",
     "date": "2026-12-25",
     "items": [
