@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.57 – 2026-12-25
+
+- Nauka z AI: poprawiony błąd, przez który gotowy moduł nie wstawiał się na tablicę („course.course.ai”). Jeśli taki kafelek nadal czeka, kliknij „Wstaw ponownie”.
+- Nauka z AI na koncie: modele Claude Opus 5.6 i Sonnet 5.6 zamiast 5.5.
+
 ## 0.3.56 – 2026-12-25
 
 - Wersja web: wzmocnione zabezpieczenia serwera. W aplikacji nic się nie zmienia.

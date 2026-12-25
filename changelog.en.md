@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.57 – 2026-12-25
+
+- AI learning: fixed an error that stopped a finished module from being placed on the board ("course.course.ai"). If such a tile is still waiting, click "Insert again".
+- AI learning with an account: Claude Opus 5.6 and Sonnet 5.6 models replace 5.5.
+
 ## 0.3.56 – 2026-12-25
 
 - Web version: stronger server security. Nothing changes in the app.
