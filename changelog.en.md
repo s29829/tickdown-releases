@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.60 – 2026-12-25
+
+- When an account limit is reached, a window lets you review the Trash, empty it or ask for a different account type.
+- AI Monitor: the same matter from several sources and replies in the same thread are now one item with an “Also reported” list, including reports that arrive with a later check.
+- AI Monitor: less noise in the list – minor information and permanent site pages are skipped, and entries from sites without an RSS feed take their date from the address when it has one.
+- Web addresses in names and messages inside emails sent by TickDown are replaced with […].
+- Stronger protection of accounts, sharing and the server.
+
 ## 0.3.59 – 2026-12-25
 
 - Stronger protection of accounts, email messages and data saved on the server.

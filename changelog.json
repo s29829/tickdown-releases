@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.60",
+    "date": "2026-12-25",
+    "items": [
+      "Po osiągnięciu limitu konta pojawia się okno: przejrzyj Kosz, opróżnij Kosz albo poproś o inny typ konta.",
+      "Monit AI: ta sama sprawa z wielu źródeł i kolejne odpowiedzi w tym samym wątku to jedna pozycja z listą „Także o tym”, także gdy nowe doniesienie przyjdzie przy późniejszym sprawdzeniu.",
+      "Monit AI: na liście jest mniej szumu – pomijane są mało istotne informacje i stałe strony serwisów, a wpisy ze stron bez kanału RSS mają datę z adresu, jeśli tam jest.",
+      "W nazwach i wiadomościach w mailach wysyłanych z TickDown adresy stron są zastępowane znakiem […].",
+      "Wzmocnione zabezpieczenia kont, udostępniania i serwera."
+    ],
+    "items_en": [
+      "When an account limit is reached, a window lets you review the Trash, empty it or ask for a different account type.",
+      "AI Monitor: the same matter from several sources and replies in the same thread are now one item with an “Also reported” list, including reports that arrive with a later check.",
+      "AI Monitor: less noise in the list – minor information and permanent site pages are skipped, and entries from sites without an RSS feed take their date from the address when it has one.",
+      "Web addresses in names and messages inside emails sent by TickDown are replaced with […].",
+      "Stronger protection of accounts, sharing and the server."
+    ]
+  },
+  {
     "version": "0.3.59",
     "date": "2026-12-25",
     "items": [

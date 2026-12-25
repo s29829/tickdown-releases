@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.60 – 2026-12-25
+
+- Po osiągnięciu limitu konta pojawia się okno: przejrzyj Kosz, opróżnij Kosz albo poproś o inny typ konta.
+- Monit AI: ta sama sprawa z wielu źródeł i kolejne odpowiedzi w tym samym wątku to jedna pozycja z listą „Także o tym”, także gdy nowe doniesienie przyjdzie przy późniejszym sprawdzeniu.
+- Monit AI: na liście jest mniej szumu – pomijane są mało istotne informacje i stałe strony serwisów, a wpisy ze stron bez kanału RSS mają datę z adresu, jeśli tam jest.
+- W nazwach i wiadomościach w mailach wysyłanych z TickDown adresy stron są zastępowane znakiem […].
+- Wzmocnione zabezpieczenia kont, udostępniania i serwera.
+
 ## 0.3.59 – 2026-12-25
 
 - Wzmocnione zabezpieczenia konta, wiadomości e-mail i zapisu danych na serwerze.
