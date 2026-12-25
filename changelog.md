@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.61 – 2026-12-26
+
+- „Tylko u mnie”: takie elementy nie trafiają już do linków do podglądu, a elementy dodane lub przeniesione później do grupy czy stosu „tylko u mnie” nie trafiają na tablicę zespołu.
+- Link do jednego boxa w przestrzeni Nauka udostępnia tylko ten box.
+- Przed włączeniem współpracy tabela pokazuje wszystko, co zostanie udostępnione.
+- Pomysły z załączonym układem publikują ustawienia, a treść tylko z zaznaczonych elementów, bez adresów e-mail.
+- W przestrzeni zespołu bez prawa kopiowania nie można już wynieść treści linkiem do modułu ani przez „tylko u mnie”.
+- Poprawiony błąd: wadliwa paczka nauki mogła blokować zapis i menu aplikacji.
+
 ## 0.3.60 – 2026-12-25
 
 - Po osiągnięciu limitu konta pojawia się okno: przejrzyj Kosz, opróżnij Kosz albo poproś o inny typ konta.

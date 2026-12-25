@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.61 – 2026-12-26
+
+- “Only me”: such items no longer go into view links, and items added or moved later into an “Only me” group or stack no longer reach the team board.
+- A link to a single box in the Learning space now shares only that box.
+- Before collaboration is turned on, the table shows everything that will be shared.
+- Ideas with an attached layout publish settings, and content only from the items you tick, without e-mail addresses.
+- In a team space without copy permission, content can no longer be taken out through a module link or “Only me”.
+- Fixed: a broken study pack could block saving and the app menu.
+
 ## 0.3.60 – 2026-12-25
 
 - When an account limit is reached, a window lets you review the Trash, empty it or ask for a different account type.
