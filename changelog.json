@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.56",
+    "date": "2026-12-25",
+    "items": [
+      "Wersja web: wzmocnione zabezpieczenia serwera. W aplikacji nic się nie zmienia."
+    ],
+    "items_en": [
+      "Web version: stronger server security. Nothing changes in the app."
+    ]
+  },
+  {
     "version": "0.3.55",
     "date": "2026-12-25",
     "items": [

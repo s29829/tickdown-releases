@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.56 – 2026-12-25
+
+- Web version: stronger server security. Nothing changes in the app.
+
 ## 0.3.55 – 2026-12-25
 
 - Monit AI: in News and History you can select or deselect all items and copy the selected ones – titles only, or titles with text.

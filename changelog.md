@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.56 – 2026-12-25
+
+- Wersja web: wzmocnione zabezpieczenia serwera. W aplikacji nic się nie zmienia.
+
 ## 0.3.55 – 2026-12-25
 
 - Monit AI: w Nowościach i Historii można zaznaczyć lub odznaczyć wszystkie wiadomości i skopiować wybrane – same tytuły albo tytuły z treścią.
