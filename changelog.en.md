@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.54 – 2026-12-25
+
+- Files needed by older versions of a box or of shared boards are no longer removed by the server cleanup, so a restored version keeps its file. A replaced file counts towards your storage while a version still holds it.
+
 ## 0.3.53 – 2026-12-24
 
 - The module and learning sites have a new shared layout: categories and filters in a sidebar, list or tile view, and a handy menu on phones.

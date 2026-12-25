@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.54 – 2026-12-25
+
+- Pliki potrzebne starszym wersjom boxa i wspólnych tablic nie są już usuwane przy sprzątaniu na serwerze – po przywróceniu wersji plik jest na miejscu. Wymieniony plik zajmuje miejsce na koncie, dopóki trzyma go któraś wersja.
+
 ## 0.3.53 – 2026-12-24
 
 - Strony modułów i nauki mają nowy, wspólny układ: kategorie i filtry w panelu z boku, widok listy lub kafelków, wygodne menu na telefonie.

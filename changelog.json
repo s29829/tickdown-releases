@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.54",
+    "date": "2026-12-25",
+    "items": [
+      "Pliki potrzebne starszym wersjom boxa i wspólnych tablic nie są już usuwane przy sprzątaniu na serwerze – po przywróceniu wersji plik jest na miejscu. Wymieniony plik zajmuje miejsce na koncie, dopóki trzyma go któraś wersja."
+    ],
+    "items_en": [
+      "Files needed by older versions of a box or of shared boards are no longer removed by the server cleanup, so a restored version keeps its file. A replaced file counts towards your storage while a version still holds it."
+    ]
+  },
+  {
     "version": "0.3.53",
     "date": "2026-12-24",
     "items": [
