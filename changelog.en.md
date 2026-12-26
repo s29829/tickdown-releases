@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.64 – 2026-12-26
+
+- New “Search…” field after the tabs on computers (⌘F / Ctrl+F): find boxes by name, type and content, in all spaces or in the current one. Set the scope below the field or in Settings → General.
+- Clicking a system notification opens the space or group and shows the tile it is about.
+- AI Monitor: each news item now starts with a plain explanation of what the subject is.
+
 ## 0.3.63 – 2026-12-26
 
 - “Open in app” now works only for safe file types (such as documents, images, recordings and archives); other files can be downloaded.

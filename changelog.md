@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.64 – 2026-12-26
+
+- Na komputerze nowe pole „Szukaj…” za zakładkami (⌘F / Ctrl+F): wyszukiwanie boxów po nazwie, typie i zawartości, we wszystkich przestrzeniach albo w bieżącej. Zakres ustawisz pod polem lub w Ustawieniach → Ogólne.
+- Kliknięcie powiadomienia systemowego otwiera przestrzeń lub grupę i pokazuje kafelek, którego dotyczy.
+- Monit AI: opis każdej nowości zaczyna się od prostego wyjaśnienia, czym jest to, o czym mowa.
+
 ## 0.3.63 – 2026-12-26
 
 - „Otwórz w aplikacji” działa teraz tylko dla bezpiecznych typów plików (np. dokumentów, obrazów, nagrań i archiwów); pozostałe można pobrać.
