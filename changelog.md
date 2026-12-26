@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.62 – 2026-12-26
+
+- Maile wysyłane przez TickDown (zaproszenia, przesyłki, egzaminy, linki) pokazują imię i adres nadawcy, a adresy stron wpisane w tytuły i wiadomości nie są w nich klikalne.
+- Nikt nie może wyczerpać cudzego limitu wiadomości przez wysyłki, które i tak się nie udają.
+- Typ konta Próbna dostaje tylko osoba, która zakłada konto z linku w mailu z modułami.
+- Przesyłki modułów nauki czekające na odbiorców mają łączny limit wielkości – wycofanie albo odpowiedź odbiorcy zwalnia miejsce.
+- Linki próbnej nauki pokazują wyłącznie próbkę nauki i mają limit zależny od typu konta.
+- Ostatnio używane adresy udostępniania są osobne dla każdego konta i w przeglądarce znikają po wylogowaniu.
+
 ## 0.3.61 – 2026-12-26
 
 - „Tylko u mnie”: takie elementy nie trafiają już do linków do podglądu, a elementy dodane lub przeniesione później do grupy czy stosu „tylko u mnie” nie trafiają na tablicę zespołu.

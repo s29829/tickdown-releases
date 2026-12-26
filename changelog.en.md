@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.62 – 2026-12-26
+
+- Emails sent by TickDown (invitations, parcels, exams, links) show the sender’s name and address, and web addresses typed into titles and messages are not clickable in them.
+- Nobody can use up someone else’s message limit with sends that fail anyway.
+- The Trial account type is given only to a person who creates the account from the link in the modules email.
+- Learning-module parcels waiting for their recipients have a combined size limit – withdrawing one or the recipient’s answer frees the space.
+- Trial learning links show only the learning sample and have a limit that depends on the account type.
+- Recently used sharing addresses are kept separately for each account and are removed in the browser after signing out.
+
 ## 0.3.61 – 2026-12-26
 
 - “Only me”: such items no longer go into view links, and items added or moved later into an “Only me” group or stack no longer reach the team board.

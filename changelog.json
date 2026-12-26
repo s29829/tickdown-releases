@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.3.62",
+    "date": "2026-12-26",
+    "items": [
+      "Maile wysyłane przez TickDown (zaproszenia, przesyłki, egzaminy, linki) pokazują imię i adres nadawcy, a adresy stron wpisane w tytuły i wiadomości nie są w nich klikalne.",
+      "Nikt nie może wyczerpać cudzego limitu wiadomości przez wysyłki, które i tak się nie udają.",
+      "Typ konta Próbna dostaje tylko osoba, która zakłada konto z linku w mailu z modułami.",
+      "Przesyłki modułów nauki czekające na odbiorców mają łączny limit wielkości – wycofanie albo odpowiedź odbiorcy zwalnia miejsce.",
+      "Linki próbnej nauki pokazują wyłącznie próbkę nauki i mają limit zależny od typu konta.",
+      "Ostatnio używane adresy udostępniania są osobne dla każdego konta i w przeglądarce znikają po wylogowaniu."
+    ],
+    "items_en": [
+      "Emails sent by TickDown (invitations, parcels, exams, links) show the sender’s name and address, and web addresses typed into titles and messages are not clickable in them.",
+      "Nobody can use up someone else’s message limit with sends that fail anyway.",
+      "The Trial account type is given only to a person who creates the account from the link in the modules email.",
+      "Learning-module parcels waiting for their recipients have a combined size limit – withdrawing one or the recipient’s answer frees the space.",
+      "Trial learning links show only the learning sample and have a limit that depends on the account type.",
+      "Recently used sharing addresses are kept separately for each account and are removed in the browser after signing out."
+    ]
+  },
+  {
     "version": "0.3.61",
     "date": "2026-12-26",
     "items": [
