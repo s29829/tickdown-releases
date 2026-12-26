@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.63",
+    "date": "2026-12-26",
+    "items": [
+      "„Otwórz w aplikacji” działa teraz tylko dla bezpiecznych typów plików (np. dokumentów, obrazów, nagrań i archiwów); pozostałe można pobrać.",
+      "Otwierane i pobierane kopie z kafelka „Plik” są oznaczane jako pochodzące z internetu, więc system może ostrzec przed uruchomieniem."
+    ],
+    "items_en": [
+      "“Open in app” now works only for safe file types (such as documents, images, recordings and archives); other files can be downloaded.",
+      "Copies opened or downloaded from the File tile are marked as coming from the internet, so your system can warn you before running them."
+    ]
+  },
+  {
     "version": "0.3.62",
     "date": "2026-12-26",
     "items": [

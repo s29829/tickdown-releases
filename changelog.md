@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.63 – 2026-12-26
+
+- „Otwórz w aplikacji” działa teraz tylko dla bezpiecznych typów plików (np. dokumentów, obrazów, nagrań i archiwów); pozostałe można pobrać.
+- Otwierane i pobierane kopie z kafelka „Plik” są oznaczane jako pochodzące z internetu, więc system może ostrzec przed uruchomieniem.
+
 ## 0.3.62 – 2026-12-26
 
 - Maile wysyłane przez TickDown (zaproszenia, przesyłki, egzaminy, linki) pokazują imię i adres nadawcy, a adresy stron wpisane w tytuły i wiadomości nie są w nich klikalne.

@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.63 – 2026-12-26
+
+- “Open in app” now works only for safe file types (such as documents, images, recordings and archives); other files can be downloaded.
+- Copies opened or downloaded from the File tile are marked as coming from the internet, so your system can warn you before running them.
+
 ## 0.3.62 – 2026-12-26
 
 - Emails sent by TickDown (invitations, parcels, exams, links) show the sender’s name and address, and web addresses typed into titles and messages are not clickable in them.
