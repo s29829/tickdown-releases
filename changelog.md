@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.66 – 2026-12-27
+
+- Nowe gry: Pięć liter (po polsku i angielsku, także wyścig) i Statki (z komputerem, we dwoje albo przez sieć).
+- Memory i Wisielec można teraz grać z drugą osobą przez sieć.
+- „Wynik dnia”: wszyscy zaproszeni dostają to samo zadanie, jedną próbę dziennie i wspólny ranking.
+- Pojedynek do 2, 3 albo 5 wygranych.
+- Robociki: 5 nowych plansz (razem 8), klasyczna oprawa 8-bit i wyścig przez sieć.
+- Każda gra ma obrazek w oknie „Dodaj nowy” oraz instrukcję pod znakiem „?” na kafelku.
+
 ## 0.3.65 – 2026-12-26
 
 - Nowe gry: Memory (pary z ikon albo z Twoich fiszek i słownika, solo lub we dwoje) i Wisielec.

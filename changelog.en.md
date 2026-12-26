@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.66 – 2026-12-27
+
+- New games: Five letters (Polish and English, also a race) and Battleships (vs computer, hot-seat or over the network).
+- Memory and Hangman can now be played with another person over the network.
+- “Daily score”: everyone you invite gets the same puzzle, one try a day and a shared ranking.
+- Matches to 2, 3 or 5 wins.
+- Tin March: 5 new levels (8 in total), a classic 8-bit look and a network race.
+- Every game has a picture in the “Add new” window and instructions behind the “?” on its tile.
+
 ## 0.3.65 – 2026-12-26
 
 - New games: Memory (pairs of icons or your own flashcards and dictionary, solo or for two) and Hangman.

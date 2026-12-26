@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.3.66",
+    "date": "2026-12-27",
+    "items": [
+      "Nowe gry: Pięć liter (po polsku i angielsku, także wyścig) i Statki (z komputerem, we dwoje albo przez sieć).",
+      "Memory i Wisielec można teraz grać z drugą osobą przez sieć.",
+      "„Wynik dnia”: wszyscy zaproszeni dostają to samo zadanie, jedną próbę dziennie i wspólny ranking.",
+      "Pojedynek do 2, 3 albo 5 wygranych.",
+      "Robociki: 5 nowych plansz (razem 8), klasyczna oprawa 8-bit i wyścig przez sieć.",
+      "Każda gra ma obrazek w oknie „Dodaj nowy” oraz instrukcję pod znakiem „?” na kafelku."
+    ],
+    "items_en": [
+      "New games: Five letters (Polish and English, also a race) and Battleships (vs computer, hot-seat or over the network).",
+      "Memory and Hangman can now be played with another person over the network.",
+      "“Daily score”: everyone you invite gets the same puzzle, one try a day and a shared ranking.",
+      "Matches to 2, 3 or 5 wins.",
+      "Tin March: 5 new levels (8 in total), a classic 8-bit look and a network race.",
+      "Every game has a picture in the “Add new” window and instructions behind the “?” on its tile."
+    ]
+  },
+  {
     "version": "0.3.65",
     "date": "2026-12-26",
     "items": [
