@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.65 – 2026-12-26
+
+- New games: Memory (pairs of icons or your own flashcards and dictionary, solo or for two) and Hangman.
+- New game Tin March: lead little tin robots to the lift by handing them tools (3 levels).
+- Study modules from the catalogue can now be rated and commented on; reviews show in the catalogue and on the modules site, and inappropriate ones can be reported.
+- Updated terms and privacy policy with rules for ratings and comments.
+
 ## 0.3.64 – 2026-12-26
 
 - New “Search…” field after the tabs on computers (⌘F / Ctrl+F): find boxes by name, type and content, in all spaces or in the current one. Set the scope below the field or in Settings → General.

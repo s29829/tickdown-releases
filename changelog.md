@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.65 – 2026-12-26
+
+- Nowe gry: Memory (pary z ikon albo z Twoich fiszek i słownika, solo lub we dwoje) i Wisielec.
+- Nowa gra Robociki: poprowadź blaszane roboty do windy, dając im narzędzia (3 poziomy).
+- Moduły nauki z katalogu można oceniać i komentować; opinie widać w katalogu i na stronie z modułami, a niestosowne można zgłosić.
+- Zaktualizowane warunki i polityka prywatności – dodane zasady ocen i komentarzy.
+
 ## 0.3.64 – 2026-12-26
 
 - Na komputerze nowe pole „Szukaj…” za zakładkami (⌘F / Ctrl+F): wyszukiwanie boxów po nazwie, typie i zawartości, we wszystkich przestrzeniach albo w bieżącej. Zakres ustawisz pod polem lub w Ustawieniach → Ogólne.

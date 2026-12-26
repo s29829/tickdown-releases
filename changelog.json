@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.65",
+    "date": "2026-12-26",
+    "items": [
+      "Nowe gry: Memory (pary z ikon albo z Twoich fiszek i słownika, solo lub we dwoje) i Wisielec.",
+      "Nowa gra Robociki: poprowadź blaszane roboty do windy, dając im narzędzia (3 poziomy).",
+      "Moduły nauki z katalogu można oceniać i komentować; opinie widać w katalogu i na stronie z modułami, a niestosowne można zgłosić.",
+      "Zaktualizowane warunki i polityka prywatności – dodane zasady ocen i komentarzy."
+    ],
+    "items_en": [
+      "New games: Memory (pairs of icons or your own flashcards and dictionary, solo or for two) and Hangman.",
+      "New game Tin March: lead little tin robots to the lift by handing them tools (3 levels).",
+      "Study modules from the catalogue can now be rated and commented on; reviews show in the catalogue and on the modules site, and inappropriate ones can be reported.",
+      "Updated terms and privacy policy with rules for ratings and comments."
+    ]
+  },
+  {
     "version": "0.3.64",
     "date": "2026-12-26",
     "items": [
