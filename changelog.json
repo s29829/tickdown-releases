@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.67",
+    "date": "2026-12-27",
+    "items": [
+      "Bezpieczniejszy i szybszy kafel „Dane” oraz podglądy plików (także przy bardzo dużych plikach).",
+      "Kafel „Dane”: gdy „Zamień na…” TOML albo INI wymaga obiektu na najwyższym poziomie, aplikacja sama proponuje uzupełnienie danych.",
+      "Pliki zapisane do Pobranych dostają od systemu oznaczenie „z internetu”.",
+      "Poprawki stabilności serwera: synchronizacja na żywo, publiczne listy i tłumacz online."
+    ],
+    "items_en": [
+      "Safer and faster “Data” tile and file previews (also with very large files).",
+      "“Data” tile: when converting to TOML or INI needs a top-level object, the app now offers to wrap the data for you.",
+      "Files saved to Downloads are marked by the system as coming from the internet.",
+      "Server stability improvements: live sync, public lists and the online translator."
+    ]
+  },
+  {
     "version": "0.3.66",
     "date": "2026-12-27",
     "items": [

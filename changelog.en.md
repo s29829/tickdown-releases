@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.67 – 2026-12-27
+
+- Safer and faster “Data” tile and file previews (also with very large files).
+- “Data” tile: when converting to TOML or INI needs a top-level object, the app now offers to wrap the data for you.
+- Files saved to Downloads are marked by the system as coming from the internet.
+- Server stability improvements: live sync, public lists and the online translator.
+
 ## 0.3.66 – 2026-12-27
 
 - New games: Five letters (Polish and English, also a race) and Battleships (vs computer, hot-seat or over the network).

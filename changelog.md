@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.67 – 2026-12-27
+
+- Bezpieczniejszy i szybszy kafel „Dane” oraz podglądy plików (także przy bardzo dużych plikach).
+- Kafel „Dane”: gdy „Zamień na…” TOML albo INI wymaga obiektu na najwyższym poziomie, aplikacja sama proponuje uzupełnienie danych.
+- Pliki zapisane do Pobranych dostają od systemu oznaczenie „z internetu”.
+- Poprawki stabilności serwera: synchronizacja na żywo, publiczne listy i tłumacz online.
+
 ## 0.3.66 – 2026-12-27
 
 - Nowe gry: Pięć liter (po polsku i angielsku, także wyścig) i Statki (z komputerem, we dwoje albo przez sieć).
