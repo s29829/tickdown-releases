@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.68",
+    "date": "2026-12-27",
+    "items": [
+      "Bezpieczniejsze podglądy plików: odnośnik w podglądzie Markdown otwiera się w przeglądarce, a wartości w plikach .env i podobnych są zamaskowane.",
+      "Kafel „Dane”: bardzo rozbudowane pliki YAML nie zawieszają aplikacji – pojawia się komunikat.",
+      "Moduły dodatkowe: pewniejsze zastępowanie wycofanych wersji, także bez internetu."
+    ],
+    "items_en": [
+      "Safer file previews: a link in a Markdown preview opens in the browser, and values in .env and similar files are masked.",
+      "“Data” tile: very complex YAML files no longer freeze the app – a message is shown instead.",
+      "Optional modules: withdrawn versions are replaced more reliably, also when offline."
+    ]
+  },
+  {
     "version": "0.3.67",
     "date": "2026-12-27",
     "items": [

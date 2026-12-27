@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.68 – 2026-12-27
+
+- Bezpieczniejsze podglądy plików: odnośnik w podglądzie Markdown otwiera się w przeglądarce, a wartości w plikach .env i podobnych są zamaskowane.
+- Kafel „Dane”: bardzo rozbudowane pliki YAML nie zawieszają aplikacji – pojawia się komunikat.
+- Moduły dodatkowe: pewniejsze zastępowanie wycofanych wersji, także bez internetu.
+
 ## 0.3.67 – 2026-12-27
 
 - Bezpieczniejszy i szybszy kafel „Dane” oraz podglądy plików (także przy bardzo dużych plikach).

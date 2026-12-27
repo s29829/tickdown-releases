@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.68 – 2026-12-27
+
+- Safer file previews: a link in a Markdown preview opens in the browser, and values in .env and similar files are masked.
+- “Data” tile: very complex YAML files no longer freeze the app – a message is shown instead.
+- Optional modules: withdrawn versions are replaced more reliably, also when offline.
+
 ## 0.3.67 – 2026-12-27
 
 - Safer and faster “Data” tile and file previews (also with very large files).
