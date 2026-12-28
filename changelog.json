@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.69",
+    "date": "2026-12-28",
+    "items": [
+      "Bezpieczeństwo kont: wylogowanie w przeglądarce usuwa także pobrane pliki i historię wysyłek, i obejmuje wszystkie otwarte karty.",
+      "Bezpieczeństwo kont: zmiana konta nie miesza danych, a ponowne logowanie trafia na serwer właściwego konta.",
+      "Szyfrowanie treści (etap testowy): aplikacja nie przyjmuje niezaszyfrowanej treści w miejsce zaszyfrowanej.",
+      "Bezpieczeństwo aplikacji na komputerze: ostrzejsze zasady dla skórek, okien i pobierania z adresów internetowych.",
+      "Transfer plików: historia wysyłek jest osobna dla każdego konta (dawne wpisy nie są już pokazywane)."
+    ],
+    "items_en": [
+      "Account security: signing out in the browser also removes downloaded files and upload history, and applies to all open tabs.",
+      "Account security: switching accounts no longer mixes data, and signing in again goes to the server of that account.",
+      "Content encryption (test stage): the app no longer accepts unencrypted content where encrypted content is expected.",
+      "Desktop app security: stricter rules for skins, windows and downloads from web addresses.",
+      "File transfers: upload history is now kept separately for each account (older entries are no longer shown)."
+    ]
+  },
+  {
     "version": "0.3.68",
     "date": "2026-12-27",
     "items": [

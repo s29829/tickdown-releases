@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.69 – 2026-12-28
+
+- Bezpieczeństwo kont: wylogowanie w przeglądarce usuwa także pobrane pliki i historię wysyłek, i obejmuje wszystkie otwarte karty.
+- Bezpieczeństwo kont: zmiana konta nie miesza danych, a ponowne logowanie trafia na serwer właściwego konta.
+- Szyfrowanie treści (etap testowy): aplikacja nie przyjmuje niezaszyfrowanej treści w miejsce zaszyfrowanej.
+- Bezpieczeństwo aplikacji na komputerze: ostrzejsze zasady dla skórek, okien i pobierania z adresów internetowych.
+- Transfer plików: historia wysyłek jest osobna dla każdego konta (dawne wpisy nie są już pokazywane).
+
 ## 0.3.68 – 2026-12-27
 
 - Bezpieczniejsze podglądy plików: odnośnik w podglądzie Markdown otwiera się w przeglądarce, a wartości w plikach .env i podobnych są zamaskowane.

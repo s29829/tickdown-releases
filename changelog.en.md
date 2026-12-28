@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.69 – 2026-12-28
+
+- Account security: signing out in the browser also removes downloaded files and upload history, and applies to all open tabs.
+- Account security: switching accounts no longer mixes data, and signing in again goes to the server of that account.
+- Content encryption (test stage): the app no longer accepts unencrypted content where encrypted content is expected.
+- Desktop app security: stricter rules for skins, windows and downloads from web addresses.
+- File transfers: upload history is now kept separately for each account (older entries are no longer shown).
+
 ## 0.3.68 – 2026-12-27
 
 - Safer file previews: a link in a Markdown preview opens in the browser, and values in .env and similar files are masked.
