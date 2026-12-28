@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.70 – 2026-12-28
+
+- Edytor blokowy: przycisk „Zapisz” w dużym oknie znów działa.
+- Edytory blokowy, hex i tekstowy: okno wyjścia z niezapisanymi zmianami ma przycisk „Zapisz”.
+- Edytor blokowy: „1.” i spacja nie tworzy już grupy; listę z nazwą tworzy menu „/”, a Enter w nazwie dodaje pierwszy punkt.
+- Otwieranie stron: przed otwarciem aplikacja pokazuje pełny adres i prosi o potwierdzenie (⌘ / Ctrl + kliknięcie – bez pytania).
+- Bezpieczeństwo: pobieranie danych z adresu w sieci lokalnej wymaga zgody, a ochrona przed przekierowaniem na takie adresy jest mocniejsza.
+- Wersja web: uzupełnione limity zapytań na serwerze.
+
 ## 0.3.69 – 2026-12-28
 
 - Bezpieczeństwo kont: wylogowanie w przeglądarce usuwa także pobrane pliki i historię wysyłek, i obejmuje wszystkie otwarte karty.

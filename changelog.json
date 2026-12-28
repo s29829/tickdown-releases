@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.3.70",
+    "date": "2026-12-28",
+    "items": [
+      "Edytor blokowy: przycisk „Zapisz” w dużym oknie znów działa.",
+      "Edytory blokowy, hex i tekstowy: okno wyjścia z niezapisanymi zmianami ma przycisk „Zapisz”.",
+      "Edytor blokowy: „1.” i spacja nie tworzy już grupy; listę z nazwą tworzy menu „/”, a Enter w nazwie dodaje pierwszy punkt.",
+      "Otwieranie stron: przed otwarciem aplikacja pokazuje pełny adres i prosi o potwierdzenie (⌘ / Ctrl + kliknięcie – bez pytania).",
+      "Bezpieczeństwo: pobieranie danych z adresu w sieci lokalnej wymaga zgody, a ochrona przed przekierowaniem na takie adresy jest mocniejsza.",
+      "Wersja web: uzupełnione limity zapytań na serwerze."
+    ],
+    "items_en": [
+      "Block editor: the “Save” button in the large window works again.",
+      "Block, hex and text editors: the unsaved changes dialog now has a “Save” button.",
+      "Block editor: typing “1.” and a space no longer creates a group; the “/” menu creates a named list, and Enter on its name adds the first item.",
+      "Opening websites: the app shows the full address and asks before opening it (⌘ / Ctrl + click skips the question).",
+      "Security: fetching data from a local network address needs your consent, and protection against redirects to such addresses is stronger.",
+      "Web version: request limits on the server have been completed."
+    ]
+  },
+  {
     "version": "0.3.69",
     "date": "2026-12-28",
     "items": [

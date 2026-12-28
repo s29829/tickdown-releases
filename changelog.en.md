@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.70 – 2026-12-28
+
+- Block editor: the “Save” button in the large window works again.
+- Block, hex and text editors: the unsaved changes dialog now has a “Save” button.
+- Block editor: typing “1.” and a space no longer creates a group; the “/” menu creates a named list, and Enter on its name adds the first item.
+- Opening websites: the app shows the full address and asks before opening it (⌘ / Ctrl + click skips the question).
+- Security: fetching data from a local network address needs your consent, and protection against redirects to such addresses is stronger.
+- Web version: request limits on the server have been completed.
+
 ## 0.3.69 – 2026-12-28
 
 - Account security: signing out in the browser also removes downloaded files and upload history, and applies to all open tabs.
