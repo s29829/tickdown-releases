@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.71",
+    "date": "2026-12-28",
+    "items": [
+      "Bezpieczeństwo: mocniejsza ochrona treści i kluczy na kontach z włączonym szyfrowaniem (etap testowy).",
+      "Bezpieczeństwo: lepsza ochrona plików i linków we wspólnych przestrzeniach.",
+      "„Zablokuj na tym urządzeniu” działa teraz we wszystkich otwartych kartach."
+    ],
+    "items_en": [
+      "Security: stronger protection of content and keys on accounts with encryption turned on (testing stage).",
+      "Security: better protection of files and links in shared spaces.",
+      "“Lock on this device” now works in all open tabs."
+    ]
+  },
+  {
     "version": "0.3.70",
     "date": "2026-12-28",
     "items": [

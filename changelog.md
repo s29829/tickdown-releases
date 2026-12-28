@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.71 – 2026-12-28
+
+- Bezpieczeństwo: mocniejsza ochrona treści i kluczy na kontach z włączonym szyfrowaniem (etap testowy).
+- Bezpieczeństwo: lepsza ochrona plików i linków we wspólnych przestrzeniach.
+- „Zablokuj na tym urządzeniu” działa teraz we wszystkich otwartych kartach.
+
 ## 0.3.70 – 2026-12-28
 
 - Edytor blokowy: przycisk „Zapisz” w dużym oknie znów działa.

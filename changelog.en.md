@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.71 – 2026-12-28
+
+- Security: stronger protection of content and keys on accounts with encryption turned on (testing stage).
+- Security: better protection of files and links in shared spaces.
+- “Lock on this device” now works in all open tabs.
+
 ## 0.3.70 – 2026-12-28
 
 - Block editor: the “Save” button in the large window works again.
