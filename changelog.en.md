@@ -1,5 +1,9 @@
 # TickDown – changelog
 
+## 0.3.72 – 2026-12-28
+
+- Files: a hidden file (e.g. .env) dragged onto the board is now added – before, it could vanish without any message in the app.
+
 ## 0.3.71 – 2026-12-28
 
 - Security: stronger protection of content and keys on accounts with encryption turned on (testing stage).

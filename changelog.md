@@ -1,5 +1,9 @@
 # TickDown – historia zmian
 
+## 0.3.72 – 2026-12-28
+
+- Pliki: ukryty plik (np. .env) przeciągnięty na tablicę znów się dodaje – wcześniej w aplikacji mógł zniknąć bez komunikatu.
+
 ## 0.3.71 – 2026-12-28
 
 - Bezpieczeństwo: mocniejsza ochrona treści i kluczy na kontach z włączonym szyfrowaniem (etap testowy).

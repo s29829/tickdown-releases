@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.3.72",
+    "date": "2026-12-28",
+    "items": [
+      "Pliki: ukryty plik (np. .env) przeciągnięty na tablicę znów się dodaje – wcześniej w aplikacji mógł zniknąć bez komunikatu."
+    ],
+    "items_en": [
+      "Files: a hidden file (e.g. .env) dragged onto the board is now added – before, it could vanish without any message in the app."
+    ]
+  },
+  {
     "version": "0.3.71",
     "date": "2026-12-28",
     "items": [
