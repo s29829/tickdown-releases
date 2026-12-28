@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.73",
+    "date": "2026-12-28",
+    "items": [
+      "Dźwięk: efekty w nauce i sygnały znów działają po uśpieniu komputera lub zmianie słuchawek / głośników, bez restartu aplikacji.",
+      "Bezpieczeństwo: „Tylko u mnie”, linki w listach i nauka z plików lepiej chronią prywatne dane we wspólnych przestrzeniach.",
+      "Bezpieczeństwo: treści od innych osób (tabele, Markdown, listy wewnętrzne) nie mogą już zawiesić ani zatrzymać aplikacji.",
+      "Błąd w jednym boxie nie zatrzymuje już rysowania pozostałych ani ich alarmów."
+    ],
+    "items_en": [
+      "Sound: study effects and signals work again after the computer sleeps or you switch headphones / speakers, without restarting the app.",
+      "Security: “Only mine”, links in lists and learning from files now protect private data in shared spaces better.",
+      "Security: content from other people (tables, Markdown, nested lists) can no longer freeze or stop the app.",
+      "A fault in one box no longer stops the others from being drawn or their alarms from ringing."
+    ]
+  },
+  {
     "version": "0.3.72",
     "date": "2026-12-28",
     "items": [

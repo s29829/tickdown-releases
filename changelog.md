@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.73 – 2026-12-28
+
+- Dźwięk: efekty w nauce i sygnały znów działają po uśpieniu komputera lub zmianie słuchawek / głośników, bez restartu aplikacji.
+- Bezpieczeństwo: „Tylko u mnie”, linki w listach i nauka z plików lepiej chronią prywatne dane we wspólnych przestrzeniach.
+- Bezpieczeństwo: treści od innych osób (tabele, Markdown, listy wewnętrzne) nie mogą już zawiesić ani zatrzymać aplikacji.
+- Błąd w jednym boxie nie zatrzymuje już rysowania pozostałych ani ich alarmów.
+
 ## 0.3.72 – 2026-12-28
 
 - Pliki: ukryty plik (np. .env) przeciągnięty na tablicę znów się dodaje – wcześniej w aplikacji mógł zniknąć bez komunikatu.
