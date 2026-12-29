@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.74 – 2026-12-29
+
+- Short exam with a time limit: the server counts the time from the start, answers are sent automatically when it runs out, and late ones are marked in the results.
+- Quotes: the seller in a new quote comes only from your own quotes, and saved versions no longer change when other quotes are edited.
+- Security: the no-copying rule of a shared space now also covers quotes and the block and hex editors.
+- Security: file imports and content from other people are checked more thoroughly and can no longer freeze or stop the app.
+
 ## 0.3.73 – 2026-12-28
 
 - Sound: study effects and signals work again after the computer sleeps or you switch headphones / speakers, without restarting the app.

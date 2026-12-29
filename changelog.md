@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.74 – 2026-12-29
+
+- Krótki egzamin z limitem czasu: czas liczy serwer od rozpoczęcia, po jego upływie odpowiedzi wysyłają się same, a spóźnione są oznaczone w wynikach.
+- Wyceny: w nowej wycenie dostawca pochodzi tylko z Twoich wycen, a zapisane wersje nie zmieniają się po edycji innych wycen.
+- Bezpieczeństwo: zakaz kopiowania we wspólnej przestrzeni obejmuje też wyceny oraz edytory blokowy i hex.
+- Bezpieczeństwo: import z pliku oraz treści od innych osób są dokładniej sprawdzane i nie mogą zawiesić ani zatrzymać aplikacji.
+
 ## 0.3.73 – 2026-12-28
 
 - Dźwięk: efekty w nauce i sygnały znów działają po uśpieniu komputera lub zmianie słuchawek / głośników, bez restartu aplikacji.

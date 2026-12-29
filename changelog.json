@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.74",
+    "date": "2026-12-29",
+    "items": [
+      "Krótki egzamin z limitem czasu: czas liczy serwer od rozpoczęcia, po jego upływie odpowiedzi wysyłają się same, a spóźnione są oznaczone w wynikach.",
+      "Wyceny: w nowej wycenie dostawca pochodzi tylko z Twoich wycen, a zapisane wersje nie zmieniają się po edycji innych wycen.",
+      "Bezpieczeństwo: zakaz kopiowania we wspólnej przestrzeni obejmuje też wyceny oraz edytory blokowy i hex.",
+      "Bezpieczeństwo: import z pliku oraz treści od innych osób są dokładniej sprawdzane i nie mogą zawiesić ani zatrzymać aplikacji."
+    ],
+    "items_en": [
+      "Short exam with a time limit: the server counts the time from the start, answers are sent automatically when it runs out, and late ones are marked in the results.",
+      "Quotes: the seller in a new quote comes only from your own quotes, and saved versions no longer change when other quotes are edited.",
+      "Security: the no-copying rule of a shared space now also covers quotes and the block and hex editors.",
+      "Security: file imports and content from other people are checked more thoroughly and can no longer freeze or stop the app."
+    ]
+  },
+  {
     "version": "0.3.73",
     "date": "2026-12-28",
     "items": [
