@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.3.75",
+    "date": "2026-12-30",
+    "items": [
+      "Bezpieczeństwo: limit zgadywania kodów gier obejmuje wszystkie działania w pokoju, a jedno konto ma ograniczoną liczbę jednoczesnych połączeń na żywo.",
+      "Bezpieczeństwo: duże lub celowo spreparowane pliki z danymi (YAML, liczby w tabeli) nie zawieszają podglądu, a za duży plik .env nie pokazuje wartości na kafelku.",
+      "Zestawienia wycen: zapisana wersja nie pobiera bieżącej treści innych wycen, także po imporcie uszkodzonych danych.",
+      "Kalendarz: eksport .ics poprawnie zapisuje łamanie wiersza w opisach.",
+      "Strona z modułami do nauki: moderator nie może odrzucić zgłoszeń dotyczących własnego modułu."
+    ],
+    "items_en": [
+      "Security: the limit on guessing game codes now covers every room action, and one account has a limited number of simultaneous live connections.",
+      "Security: large or specially crafted data files (YAML, numbers in tables) no longer freeze the preview, and an oversized .env file does not show its values on the card.",
+      "Quote summaries: a saved version no longer reads the current content of other quotes, also after importing damaged data.",
+      "Calendar: .ics export writes line breaks in descriptions correctly.",
+      "Study modules website: a moderator cannot dismiss reports about their own module."
+    ]
+  },
+  {
     "version": "0.3.74",
     "date": "2026-12-29",
     "items": [

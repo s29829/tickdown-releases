@@ -1,5 +1,13 @@
 # TickDown – historia zmian
 
+## 0.3.75 – 2026-12-30
+
+- Bezpieczeństwo: limit zgadywania kodów gier obejmuje wszystkie działania w pokoju, a jedno konto ma ograniczoną liczbę jednoczesnych połączeń na żywo.
+- Bezpieczeństwo: duże lub celowo spreparowane pliki z danymi (YAML, liczby w tabeli) nie zawieszają podglądu, a za duży plik .env nie pokazuje wartości na kafelku.
+- Zestawienia wycen: zapisana wersja nie pobiera bieżącej treści innych wycen, także po imporcie uszkodzonych danych.
+- Kalendarz: eksport .ics poprawnie zapisuje łamanie wiersza w opisach.
+- Strona z modułami do nauki: moderator nie może odrzucić zgłoszeń dotyczących własnego modułu.
+
 ## 0.3.74 – 2026-12-29
 
 - Krótki egzamin z limitem czasu: czas liczy serwer od rozpoczęcia, po jego upływie odpowiedzi wysyłają się same, a spóźnione są oznaczone w wynikach.

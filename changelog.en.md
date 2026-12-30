@@ -1,5 +1,13 @@
 # TickDown – changelog
 
+## 0.3.75 – 2026-12-30
+
+- Security: the limit on guessing game codes now covers every room action, and one account has a limited number of simultaneous live connections.
+- Security: large or specially crafted data files (YAML, numbers in tables) no longer freeze the preview, and an oversized .env file does not show its values on the card.
+- Quote summaries: a saved version no longer reads the current content of other quotes, also after importing damaged data.
+- Calendar: .ics export writes line breaks in descriptions correctly.
+- Study modules website: a moderator cannot dismiss reports about their own module.
+
 ## 0.3.74 – 2026-12-29
 
 - Short exam with a time limit: the server counts the time from the start, answers are sent automatically when it runs out, and late ones are marked in the results.
