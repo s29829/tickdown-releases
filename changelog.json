@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.76",
+    "date": "2026-12-31",
+    "items": [
+      "Konta: logowanie, rejestracja i dodanie kolejnego konta nie łączą się już z pracą lokalną. Przestrzenie z konta lokalnego można w Ustawieniach konta → Synchronizacja połączyć z wybranym kontem albo na nie przenieść; przeniesione trafiają do lokalnego Kosza dopiero po wysłaniu.",
+      "Bezpieczeństwo: w aplikacji na komputer klucz logowania nie jest już dostępny dla interfejsu, a okno mini nie ma dostępu do konta.",
+      "Bezpieczeństwo: dodatkowe zabezpieczenia usług serwera (Monit AI, nauka z AI, tłumacz online).",
+      "Bezpieczeństwo: celowo spreparowane treści (luki i pary w nauce, powiązania w Gantcie, wydarzenia cykliczne) nie zawieszają aplikacji."
+    ],
+    "items_en": [
+      "Accounts: signing in, registering and adding another account no longer merge with local work. Spaces from the local account can be merged into or moved to a chosen account in Account settings → Sync; moved ones go to the local Trash only after they have been uploaded.",
+      "Security: in the desktop app the sign-in token is no longer accessible to the interface, and the mini window has no access to the account.",
+      "Security: additional protection of server services (AI Monit, AI study materials, online translator).",
+      "Security: specially crafted content (study gaps and pairs, Gantt links, recurring events) no longer freezes the app."
+    ]
+  },
+  {
     "version": "0.3.75",
     "date": "2026-12-30",
     "items": [

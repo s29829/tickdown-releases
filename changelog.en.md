@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.76 – 2026-12-31
+
+- Accounts: signing in, registering and adding another account no longer merge with local work. Spaces from the local account can be merged into or moved to a chosen account in Account settings → Sync; moved ones go to the local Trash only after they have been uploaded.
+- Security: in the desktop app the sign-in token is no longer accessible to the interface, and the mini window has no access to the account.
+- Security: additional protection of server services (AI Monit, AI study materials, online translator).
+- Security: specially crafted content (study gaps and pairs, Gantt links, recurring events) no longer freezes the app.
+
 ## 0.3.75 – 2026-12-30
 
 - Security: the limit on guessing game codes now covers every room action, and one account has a limited number of simultaneous live connections.

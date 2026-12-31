@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.76 – 2026-12-31
+
+- Konta: logowanie, rejestracja i dodanie kolejnego konta nie łączą się już z pracą lokalną. Przestrzenie z konta lokalnego można w Ustawieniach konta → Synchronizacja połączyć z wybranym kontem albo na nie przenieść; przeniesione trafiają do lokalnego Kosza dopiero po wysłaniu.
+- Bezpieczeństwo: w aplikacji na komputer klucz logowania nie jest już dostępny dla interfejsu, a okno mini nie ma dostępu do konta.
+- Bezpieczeństwo: dodatkowe zabezpieczenia usług serwera (Monit AI, nauka z AI, tłumacz online).
+- Bezpieczeństwo: celowo spreparowane treści (luki i pary w nauce, powiązania w Gantcie, wydarzenia cykliczne) nie zawieszają aplikacji.
+
 ## 0.3.75 – 2026-12-30
 
 - Bezpieczeństwo: limit zgadywania kodów gier obejmuje wszystkie działania w pokoju, a jedno konto ma ograniczoną liczbę jednoczesnych połączeń na żywo.
