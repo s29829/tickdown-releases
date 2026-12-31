@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.77",
+    "date": "2026-12-31",
+    "items": [
+      "Bezpieczeństwo: kopie wydarzeń i wydarzenia z importowanego pliku nie przejmują powiązania z Kalendarzem Google, więc usunięcie kopii nie rusza oryginału.",
+      "Gry: link do partii albo „Wyniku dnia” pyta przed dołączeniem.",
+      "Bezpieczeństwo: „Literatura” nie pobiera cudzych adresów prowadzących do sieci lokalnej bez Twojej zgody."
+    ],
+    "items_en": [
+      "Security: copied events and events from an imported file no longer take over the Google Calendar link, so deleting a copy leaves the original untouched.",
+      "Games: a link to a game or a daily score asks before joining.",
+      "Security: Literature no longer fetches other people's addresses that lead to the local network without your consent."
+    ]
+  },
+  {
     "version": "0.3.76",
     "date": "2026-12-31",
     "items": [

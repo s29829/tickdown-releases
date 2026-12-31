@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.77 – 2026-12-31
+
+- Bezpieczeństwo: kopie wydarzeń i wydarzenia z importowanego pliku nie przejmują powiązania z Kalendarzem Google, więc usunięcie kopii nie rusza oryginału.
+- Gry: link do partii albo „Wyniku dnia” pyta przed dołączeniem.
+- Bezpieczeństwo: „Literatura” nie pobiera cudzych adresów prowadzących do sieci lokalnej bez Twojej zgody.
+
 ## 0.3.76 – 2026-12-31
 
 - Konta: logowanie, rejestracja i dodanie kolejnego konta nie łączą się już z pracą lokalną. Przestrzenie z konta lokalnego można w Ustawieniach konta → Synchronizacja połączyć z wybranym kontem albo na nie przenieść; przeniesione trafiają do lokalnego Kosza dopiero po wysłaniu.

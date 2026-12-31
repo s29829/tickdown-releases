@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.77 – 2026-12-31
+
+- Security: copied events and events from an imported file no longer take over the Google Calendar link, so deleting a copy leaves the original untouched.
+- Games: a link to a game or a daily score asks before joining.
+- Security: Literature no longer fetches other people's addresses that lead to the local network without your consent.
+
 ## 0.3.76 – 2026-12-31
 
 - Accounts: signing in, registering and adding another account no longer merge with local work. Spaces from the local account can be merged into or moved to a chosen account in Account settings → Sync; moved ones go to the local Trash only after they have been uploaded.
