@@ -1,5 +1,10 @@
 # TickDown – changelog
 
+## 0.3.79 – 2027-01-01
+
+- AI Monitor: a new “What's going on in the sources” section – up to 3 latest headlines from each source plus the number of new and picked entries, so you can see why there is no news.
+- AI Monitor: entries that a source publishes with a date before the previous check (up to 2 days) are no longer skipped.
+
 ## 0.3.78 – 2027-01-01
 
 - Security: exam results in a shared space are created as “Only for me”, so other people don't see the addresses or grades. Boxes created earlier can be switched in the box menu.

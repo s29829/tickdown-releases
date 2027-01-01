@@ -1,5 +1,10 @@
 # TickDown – historia zmian
 
+## 0.3.79 – 2027-01-01
+
+- Monit AI: nowa sekcja „Co słychać w źródłach” – do 3 ostatnich nagłówków z każdego źródła oraz liczba nowych i wybranych wpisów, więc widać, dlaczego nie ma nowości.
+- Monit AI: wpisy, które źródło publikuje z datą sprzed poprzedniego sprawdzenia (do 2 dni), nie są już pomijane.
+
 ## 0.3.78 – 2027-01-01
 
 - Bezpieczeństwo: wyniki egzaminu we wspólnej przestrzeni powstają jako „Tylko u mnie”, więc inne osoby nie widzą adresów ani ocen. Boxy utworzone wcześniej można przełączyć z menu kafelka.
