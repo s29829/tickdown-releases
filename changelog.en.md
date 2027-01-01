@@ -1,5 +1,14 @@
 # TickDown – changelog
 
+## 0.3.81 – 2027-01-01
+
+- AI Monitor: a separate large reading window – Current (full articles), Article list and Archive. Monitor settings are now behind the settings icon.
+- AI Monitor: copy the text of a news item straight from the box or the reading window.
+- AI Monitor: 6×2 and 6×3 boxes have a third column with the latest articles from the sources.
+- AI Monitor: a “Refresh” button on the box, with the time of the last and next check.
+- AI Monitor: news is grouped by day (newest first); the box is now at least 2×2.
+- AI Monitor: fixed the 👍 / 👎 ratings and the article buttons.
+
 ## 0.3.80 – 2027-01-01
 
 - AI Monitor: a “Check now” button in the Monitor window and in the box header, with the time of the next check.

@@ -1,5 +1,14 @@
 # TickDown – historia zmian
 
+## 0.3.81 – 2027-01-01
+
+- Monit AI: osobne, duże okno do czytania wiadomości – Bieżące (całe artykuły), Lista artykułów i Archiwum. Ustawienia Monitu są teraz pod ikoną ustawień.
+- Monit AI: kopiowanie treści wiadomości wprost z kafelka i z okna czytania.
+- Monit AI: kafelki 6×2 i 6×3 mają trzecią kolumnę z ostatnimi artykułami ze źródeł.
+- Monit AI: przycisk „Odśwież” na kafelku oraz godzina ostatniego i następnego sprawdzenia.
+- Monit AI: wiadomości ułożone dniami (najnowsze na górze); kafelek ma teraz co najmniej 2×2.
+- Monit AI: poprawione działanie ocen 👍 / 👎 i przycisków artykułu.
+
 ## 0.3.80 – 2027-01-01
 
 - Monit AI: przycisk „Sprawdź teraz” w oknie Monitu i w nagłówku kafelka, obok termin następnego sprawdzenia.

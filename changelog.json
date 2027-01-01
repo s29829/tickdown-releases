@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.3.81",
+    "date": "2027-01-01",
+    "items": [
+      "Monit AI: osobne, duże okno do czytania wiadomości – Bieżące (całe artykuły), Lista artykułów i Archiwum. Ustawienia Monitu są teraz pod ikoną ustawień.",
+      "Monit AI: kopiowanie treści wiadomości wprost z kafelka i z okna czytania.",
+      "Monit AI: kafelki 6×2 i 6×3 mają trzecią kolumnę z ostatnimi artykułami ze źródeł.",
+      "Monit AI: przycisk „Odśwież” na kafelku oraz godzina ostatniego i następnego sprawdzenia.",
+      "Monit AI: wiadomości ułożone dniami (najnowsze na górze); kafelek ma teraz co najmniej 2×2.",
+      "Monit AI: poprawione działanie ocen 👍 / 👎 i przycisków artykułu."
+    ],
+    "items_en": [
+      "AI Monitor: a separate large reading window – Current (full articles), Article list and Archive. Monitor settings are now behind the settings icon.",
+      "AI Monitor: copy the text of a news item straight from the box or the reading window.",
+      "AI Monitor: 6×2 and 6×3 boxes have a third column with the latest articles from the sources.",
+      "AI Monitor: a “Refresh” button on the box, with the time of the last and next check.",
+      "AI Monitor: news is grouped by day (newest first); the box is now at least 2×2.",
+      "AI Monitor: fixed the 👍 / 👎 ratings and the article buttons."
+    ]
+  },
+  {
     "version": "0.3.80",
     "date": "2027-01-01",
     "items": [
