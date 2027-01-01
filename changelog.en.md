@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.78 – 2027-01-01
+
+- Security: exam results in a shared space are created as “Only for me”, so other people don't see the addresses or grades. Boxes created earlier can be switched in the box menu.
+- Online games: a move from the opponent that breaks the rules now ends the board with a message instead of freezing it.
+- Offline translator: after an error or a timeout, the next translation works without restarting the app.
+- Security: extra checks for theme colors from an imported file and for the game link limit.
+
 ## 0.3.77 – 2026-12-31
 
 - Security: copied events and events from an imported file no longer take over the Google Calendar link, so deleting a copy leaves the original untouched.

@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.78 – 2027-01-01
+
+- Bezpieczeństwo: wyniki egzaminu we wspólnej przestrzeni powstają jako „Tylko u mnie”, więc inne osoby nie widzą adresów ani ocen. Boxy utworzone wcześniej można przełączyć z menu kafelka.
+- Gry przez sieć: ruch przeciwnika niezgodny z zasadami kończy planszę komunikatem zamiast ją zawieszać.
+- Tłumacz offline: po błędzie albo przekroczeniu czasu następne tłumaczenie działa bez restartu aplikacji.
+- Bezpieczeństwo: dodatkowe sprawdzanie kolorów motywu z importowanego pliku i limitu linków do gier.
+
 ## 0.3.77 – 2026-12-31
 
 - Bezpieczeństwo: kopie wydarzeń i wydarzenia z importowanego pliku nie przejmują powiązania z Kalendarzem Google, więc usunięcie kopii nie rusza oryginału.

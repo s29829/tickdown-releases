@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.78",
+    "date": "2027-01-01",
+    "items": [
+      "Bezpieczeństwo: wyniki egzaminu we wspólnej przestrzeni powstają jako „Tylko u mnie”, więc inne osoby nie widzą adresów ani ocen. Boxy utworzone wcześniej można przełączyć z menu kafelka.",
+      "Gry przez sieć: ruch przeciwnika niezgodny z zasadami kończy planszę komunikatem zamiast ją zawieszać.",
+      "Tłumacz offline: po błędzie albo przekroczeniu czasu następne tłumaczenie działa bez restartu aplikacji.",
+      "Bezpieczeństwo: dodatkowe sprawdzanie kolorów motywu z importowanego pliku i limitu linków do gier."
+    ],
+    "items_en": [
+      "Security: exam results in a shared space are created as “Only for me”, so other people don't see the addresses or grades. Boxes created earlier can be switched in the box menu.",
+      "Online games: a move from the opponent that breaks the rules now ends the board with a message instead of freezing it.",
+      "Offline translator: after an error or a timeout, the next translation works without restarting the app.",
+      "Security: extra checks for theme colors from an imported file and for the game link limit."
+    ]
+  },
+  {
     "version": "0.3.77",
     "date": "2026-12-31",
     "items": [
