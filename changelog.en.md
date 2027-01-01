@@ -1,5 +1,11 @@
 # TickDown – changelog
 
+## 0.3.80 – 2027-01-01
+
+- AI Monitor: a “Check now” button in the Monitor window and in the box header, with the time of the next check.
+- AI Monitor: after a manual check an every-few-hours cycle starts over; daily and weekly checks keep the planned time unless it falls within a quarter of the period.
+- AI Monitor: a manual check no longer moves the day of the weekly check.
+
 ## 0.3.79 – 2027-01-01
 
 - AI Monitor: a new “What's going on in the sources” section – up to 3 latest headlines from each source plus the number of new and picked entries, so you can see why there is no news.

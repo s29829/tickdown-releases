@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.80",
+    "date": "2027-01-01",
+    "items": [
+      "Monit AI: przycisk „Sprawdź teraz” w oknie Monitu i w nagłówku kafelka, obok termin następnego sprawdzenia.",
+      "Monit AI: po ręcznym sprawdzeniu cykl co kilka godzin liczy się od nowa; codzienny i tygodniowy zostaje o zaplanowanej porze, chyba że wypada wcześniej niż po 1/4 okresu.",
+      "Monit AI: ręczne sprawdzenie nie przesuwa już dnia cotygodniowego sprawdzania."
+    ],
+    "items_en": [
+      "AI Monitor: a “Check now” button in the Monitor window and in the box header, with the time of the next check.",
+      "AI Monitor: after a manual check an every-few-hours cycle starts over; daily and weekly checks keep the planned time unless it falls within a quarter of the period.",
+      "AI Monitor: a manual check no longer moves the day of the weekly check."
+    ]
+  },
+  {
     "version": "0.3.79",
     "date": "2027-01-01",
     "items": [

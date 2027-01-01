@@ -1,5 +1,11 @@
 # TickDown – historia zmian
 
+## 0.3.80 – 2027-01-01
+
+- Monit AI: przycisk „Sprawdź teraz” w oknie Monitu i w nagłówku kafelka, obok termin następnego sprawdzenia.
+- Monit AI: po ręcznym sprawdzeniu cykl co kilka godzin liczy się od nowa; codzienny i tygodniowy zostaje o zaplanowanej porze, chyba że wypada wcześniej niż po 1/4 okresu.
+- Monit AI: ręczne sprawdzenie nie przesuwa już dnia cotygodniowego sprawdzania.
+
 ## 0.3.79 – 2027-01-01
 
 - Monit AI: nowa sekcja „Co słychać w źródłach” – do 3 ostatnich nagłówków z każdego źródła oraz liczba nowych i wybranych wpisów, więc widać, dlaczego nie ma nowości.
