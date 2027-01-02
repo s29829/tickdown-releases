@@ -1,5 +1,12 @@
 # TickDown – changelog
 
+## 0.3.83 – 2027-01-02
+
+- AI Monitor: Current shows the article list on the left and the text on the right; an article is marked as read only after you click it.
+- AI Monitor: “Article list” shows the latest headlines from your sources.
+- AI Monitor: the Archive is now a table with the date read and article removal, with the text alongside.
+- AI Monitor: action buttons replaced with icons with tooltips.
+
 ## 0.3.82 – 2027-01-02
 
 - Space appearance: new app styles – Swiss, Editorial, Technical and Terracotta (replacing Minimal and Soft), next to Classic, Glass and Bento.

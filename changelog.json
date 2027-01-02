@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.83",
+    "date": "2027-01-02",
+    "items": [
+      "Monit AI: w Bieżących spis artykułów po lewej, treść po prawej; artykuł jest oznaczany jako przeczytany dopiero po kliknięciu.",
+      "Monit AI: „Lista artykułów” pokazuje najnowsze nagłówki z Twoich źródeł.",
+      "Monit AI: Archiwum w formie tabeli z datą przeczytania i usuwaniem artykułów, treść obok.",
+      "Monit AI: przyciski działań zastąpione ikonami z podpowiedziami."
+    ],
+    "items_en": [
+      "AI Monitor: Current shows the article list on the left and the text on the right; an article is marked as read only after you click it.",
+      "AI Monitor: “Article list” shows the latest headlines from your sources.",
+      "AI Monitor: the Archive is now a table with the date read and article removal, with the text alongside.",
+      "AI Monitor: action buttons replaced with icons with tooltips."
+    ]
+  },
+  {
     "version": "0.3.82",
     "date": "2027-01-02",
     "items": [

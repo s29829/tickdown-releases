@@ -1,5 +1,12 @@
 # TickDown – historia zmian
 
+## 0.3.83 – 2027-01-02
+
+- Monit AI: w Bieżących spis artykułów po lewej, treść po prawej; artykuł jest oznaczany jako przeczytany dopiero po kliknięciu.
+- Monit AI: „Lista artykułów” pokazuje najnowsze nagłówki z Twoich źródeł.
+- Monit AI: Archiwum w formie tabeli z datą przeczytania i usuwaniem artykułów, treść obok.
+- Monit AI: przyciski działań zastąpione ikonami z podpowiedziami.
+
 ## 0.3.82 – 2027-01-02
 
 - Wygląd przestrzeni: nowe style aplikacji – Szwajcarski, Redakcyjny, Techniczny i Terakota (zastępują Minimalistyczny i Miękki), obok Classic, Szkła i Bento.
