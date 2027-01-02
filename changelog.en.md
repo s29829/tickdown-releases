@@ -1,5 +1,15 @@
 # TickDown – changelog
 
+## 0.3.82 – 2027-01-02
+
+- Space appearance: new app styles – Swiss, Editorial, Technical and Terracotta (replacing Minimal and Soft), next to Classic, Glass and Bento.
+- Your own appearance schemes (“Custom”): colours, fonts, corners, borders, shadows and spacing – save, export and import them, and choose which styles are listed.
+- New colour themes, arranged in pairs: every light theme has a dark counterpart.
+- 30 new tile skins. Skins come in light and dark versions – the tile picks the one matching the theme.
+- Shorter skin lists: 6 chosen skins plus “Custom”, where you set up your own selection.
+- Fonts are now changed in an appearance scheme, for the whole app or a space; old per-tile fonts are no longer applied.
+- Starter sets now default to the Classic style and a dark theme.
+
 ## 0.3.81 – 2027-01-01
 
 - AI Monitor: a separate large reading window – Current (full articles), Article list and Archive. Monitor settings are now behind the settings icon.

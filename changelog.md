@@ -1,5 +1,15 @@
 # TickDown – historia zmian
 
+## 0.3.82 – 2027-01-02
+
+- Wygląd przestrzeni: nowe style aplikacji – Szwajcarski, Redakcyjny, Techniczny i Terakota (zastępują Minimalistyczny i Miękki), obok Classic, Szkła i Bento.
+- Własne schematy wyglądu („Custom”): kolory, czcionki, zaokrąglenia, ramki, cienie i odstępy – z zapisem, eksportem i importem oraz wyborem, które style pokazywać.
+- Nowe motywy kolorystyczne, ułożone w pary: każdy jasny ma swój ciemny odpowiednik.
+- 30 nowych skórek kafelków. Skórki mają wersje jasną i ciemną – kafelek dobiera ją do motywu.
+- Listy skórek są krótsze: 6 wybranych i „Custom”, w którym ustawiasz własny zestaw.
+- Czcionkę zmienia się teraz w schemacie wyglądu, dla całej aplikacji albo przestrzeni; dawne czcionki pojedynczych kafelków nie są stosowane.
+- Zestawy startowe domyślnie w stylu Classic i w ciemnym motywie.
+
 ## 0.3.81 – 2027-01-01
 
 - Monit AI: osobne, duże okno do czytania wiadomości – Bieżące (całe artykuły), Lista artykułów i Archiwum. Ustawienia Monitu są teraz pod ikoną ustawień.
